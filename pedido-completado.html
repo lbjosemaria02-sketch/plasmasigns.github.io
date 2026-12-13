@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedido Completado | PLASMA SIGNS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans antialiased flex flex-col min-h-screen">
+
+    <!-- Cabecera fija superior -->
+    <header class="sticky top-0 z-30 w-full shadow-lg">
+        <div class="bg-slate-900 text-yellow-500 text-center py-2 px-3 text-xs md:text-sm font-bold uppercase tracking-wider border-b border-yellow-500/20">
+            <div class="max-w-7xl mx-auto flex flex-col sm:flex-row flex-wrap items-center justify-center gap-x-2 gap-y-0.5 leading-snug">
+                <span>🚚 ENVÍO GRATIS A TODA LA PENÍNSULA</span>
+                <span id="barra-fase-texto-desktop" class="hidden sm:inline-flex items-center"></span>
+                <span id="barra-fase-texto-movil" class="sm:hidden text-white transition-opacity duration-500 text-[11px] font-semibold"></span>
+            </div>
+        </div>
+        <nav class="bg-black border-b border-gray-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between h-20 items-center">
+                    <a href="index.html" class="flex-shrink-0 flex items-center justify-center w-full md:w-auto h-full py-2 hover:opacity-80 transition-opacity">
+                        <img src="imagenes-web/Logo plasma signs.png" alt="PLASMA SIGNS" class="h-12 md:h-14 object-contain">
+                    </a>
+                    <div class="hidden md:flex space-x-8">
+                        <a href="index.html" class="text-gray-300 hover:text-white px-3 py-2 text-sm font-medium uppercase tracking-wider">Volver al Inicio</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="flex-1 py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mx-auto bg-white rounded-xl border border-gray-200 shadow-xl p-6 sm:p-10 text-center">
+            <div class="w-16 h-16 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-5 text-3xl">
+                ✅
+            </div>
+            <h1 class="text-2xl sm:text-3xl font-extrabold text-gray-900 uppercase tracking-wide mb-3">
+                ¡Gracias por tu pedido!
+            </h1>
+            <p class="text-gray-600 text-base mb-6 leading-relaxed">
+                Tu pago se ha completado correctamente. En tu correo electrónico recibirás el recibo de Stripe con los detalles de la compra.
+            </p>
+
+            <!-- Bloque específico si la foto quedó pendiente por WhatsApp -->
+            <div id="bloque-foto-pendiente" class="hidden bg-green-50 border-2 border-green-500 rounded-xl p-6 mb-6 text-left">
+                <h2 class="text-lg sm:text-xl font-extrabold text-gray-900 mb-2">
+                    📸 Último paso: mándanos la foto por WhatsApp
+                </h2>
+                <p class="text-sm text-gray-700 leading-relaxed mb-3">
+                    Como elegiste enviarnos la foto después de pagar, solo tienes que pulsar el botón verde de abajo y adjuntar la foto de <span id="texto-vehiculo-foto">tu coche</span> (vale del móvil o de redes, mientras se vea entero).
+                </p>
+                <p id="plazo-foto-completado" class="hidden text-xs sm:text-sm font-bold text-amber-900 bg-amber-100 border border-amber-300 rounded px-3 py-2 mb-4"></p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+                    <div>
+                        <label for="pc-nombre" class="block text-xs font-bold text-gray-700 uppercase mb-1">Tu nombre</label>
+                        <input type="text" id="pc-nombre" class="w-full bg-white border border-gray-300 rounded p-2.5 text-sm text-gray-900 focus:border-green-600 focus:outline-none">
+                    </div>
+                    <div>
+                        <label for="pc-numero" class="block text-xs font-bold text-gray-700 uppercase mb-1">Número de pedido</label>
+                        <input type="text" id="pc-numero" placeholder="Ej: cs_live_... o el del correo" class="w-full bg-white border border-gray-300 rounded p-2.5 text-sm text-gray-900 focus:border-green-600 focus:outline-none">
+                    </div>
+                </div>
+
+                <a id="btn-whatsapp-foto" href="https://wa.me/34633936692" target="_blank" class="w-full flex items-center justify-center px-6 py-4 bg-[#25D366] hover:bg-[#20bd5a] text-white font-extrabold text-base sm:text-lg uppercase tracking-wide rounded-lg shadow-lg transition-colors text-center">
+                    <svg class="w-6 h-6 mr-2.5 fill-current shrink-0" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.031 0C5.385 0 0 5.385 0 12.031c0 2.115.55 4.175 1.597 5.996L.103 23.473l5.59-1.464c1.745.952 3.714 1.455 5.742 1.455h.005c6.645 0 12.03-5.384 12.03-12.03S18.675 0 12.031 0zm0 21.439c-1.802 0-3.564-.484-5.111-1.401l-.367-.217-3.799.996.985-3.705-.238-.378C2.568 15.178 2.02 13.626 2.02 12.033c0-5.526 4.498-10.024 10.027-10.024 2.678 0 5.197 1.042 7.09 2.936 1.892 1.893 2.935 4.412 2.935 7.089 0 5.527-4.497 10.024-10.025 10.024h-.005zm5.498-7.514c-.302-.15-1.787-.881-2.064-.982-.278-.1-.479-.15-.681.15-.202.3-.778.982-.954 1.183-.177.201-.354.226-.656.076-1.512-.751-2.585-1.472-3.568-3.136-.207-.35-.02-.538.13-.688.134-.135.302-.351.453-.526.15-.176.202-.302.302-.503.1-.202.05-.378-.026-.527-.076-.15-.681-1.642-.932-2.247-.245-.589-.493-.509-.681-.518-.176-.008-.378-.01-.579-.01-.2 0-.528.075-.805.376-.277.301-1.057 1.031-1.057 2.513 0 1.483 1.082 2.915 1.233 3.116.151.201 2.122 3.238 5.14 4.54.718.309 1.278.494 1.714.633.72.228 1.375.196 1.893.119.58-.087 1.787-.73 2.04-1.436.252-.705.252-1.309.176-1.436-.076-.126-.278-.202-.58-.352z"></path></svg>
+                    Enviar foto por WhatsApp ahora
+                </a>
+                <p id="preview-mensaje-wa" class="mt-3 text-xs text-gray-600 text-center italic"></p>
+            </div>
+
+            <!-- Bloque normal cuando ya subió la foto -->
+            <div id="bloque-foto-recibida" class="bg-gray-50 border border-gray-200 rounded-lg p-5 mb-6 text-sm text-gray-700 leading-relaxed">
+                <p class="font-semibold text-gray-900 mb-1">Ya tenemos tu foto en el taller.</p>
+                <p>Revisaremos tu diseño antes de fabricar. La fabricamos y la enviamos en 2–3 días laborables (Península).</p>
+                <p class="mt-2 text-xs text-gray-500">Si quieres añadir matrícula, nombre o hacernos cualquier consulta, escríbenos por <a href="https://wa.me/34633936692" target="_blank" class="underline text-green-700 font-semibold">WhatsApp al +34 633 936 692</a>.</p>
+            </div>
+
+            <a href="index.html" class="inline-block px-8 py-3 bg-black text-white font-bold uppercase tracking-wider text-sm rounded hover:bg-gray-800 transition-colors">
+                Volver a la tienda
+            </a>
+        </div>
+    </main>
+
+    <footer class="bg-black py-10 border-t border-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center">
+            <img src="imagenes-web/Logo plasma signs.png" alt="PLASMA SIGNS" class="h-12 opacity-90 mb-4">
+            <div class="flex flex-wrap justify-center gap-4 md:gap-8 text-xs text-gray-400 mb-4 font-medium">
+                <a href="aviso-legal.html" class="hover:text-white transition-colors">Aviso Legal</a>
+                <a href="privacidad.html" class="hover:text-white transition-colors">Política de Privacidad</a>
+                <a href="cookies.html" class="hover:text-white transition-colors">Política de Cookies</a>
+                <a href="condiciones.html" class="hover:text-white transition-colors">Condiciones de Venta</a>
+            </div>
+            <p class="text-gray-600 text-sm">&copy; 2026 PLASMA SIGNS. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="campana.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const params = new URLSearchParams(window.location.search);
+            let guardado = null;
+            try {
+                const raw = localStorage.getItem('plasma_ultimo_pedido');
+                if (raw) guardado = JSON.parse(raw);
+            } catch (e) {}
+
+            const fotoPendienteUrl = params.get('pendiente');
+            const esFotoPendiente = fotoPendienteUrl === '1' || fotoPendienteUrl === 'true' || (guardado && guardado.fotoPendiente);
+
+            const nombreInicial = params.get('nombre') || (guardado && guardado.nombre) || 'Cliente';
+            const vehiculo = params.get('vehiculo') || (guardado && guardado.vehiculo) || 'coche';
+            const sessionId = params.get('session_id') || params.get('pedido') || '';
+            const numeroInicial = sessionId ? sessionId.slice(-10).toUpperCase() : (guardado && guardado.refId ? guardado.refId : '');
+
+            const bloquePendiente = document.getElementById('bloque-foto-pendiente');
+            const bloqueRecibida = document.getElementById('bloque-foto-recibida');
+
+            if (esFotoPendiente) {
+                bloquePendiente.classList.remove('hidden');
+                bloqueRecibida.classList.add('hidden');
+
+                const textoVehiculo = document.getElementById('texto-vehiculo-foto');
+                if (textoVehiculo) {
+                    textoVehiculo.textContent = vehiculo === 'moto' ? 'tu moto' : 'tu coche';
+                }
+
+                const plazoEl = document.getElementById('plazo-foto-completado');
+                if (plazoEl && window.PLASMA_CAMPANA && window.PLASMA_CAMPANA.fechaLimiteFase) {
+                    plazoEl.textContent = `Para que llegue a tiempo, mándala antes del ${window.PLASMA_CAMPANA.fechaLimiteFase}.`;
+                    plazoEl.classList.remove('hidden');
+                }
+
+                const inputNombre = document.getElementById('pc-nombre');
+                const inputNumero = document.getElementById('pc-numero');
+                const btnWa = document.getElementById('btn-whatsapp-foto');
+                const previewWa = document.getElementById('preview-mensaje-wa');
+
+                if (inputNombre) inputNombre.value = nombreInicial;
+                if (inputNumero) inputNumero.value = numeroInicial;
+
+                function actualizarEnlaceWa() {
+                    const n = (inputNombre && inputNombre.value.trim()) ? inputNombre.value.trim() : 'Cliente';
+                    const num = (inputNumero && inputNumero.value.trim()) ? inputNumero.value.trim() : '(ver correo de Stripe)';
+                    const sustantivo = vehiculo === 'moto' ? 'de la moto' : 'del coche';
+                    const mensaje = `Hola, soy ${n}. Mi pedido es el ${num}. Os mando la foto ${sustantivo}`;
+                    if (btnWa) {
+                        btnWa.href = `https://wa.me/34633936692?text=${encodeURIComponent(mensaje)}`;
+                    }
+                    if (previewWa) {
+                        previewWa.textContent = `Mensaje preparado: "${mensaje}"`;
+                    }
+                }
+
+                actualizarEnlaceWa();
+                if (inputNombre) inputNombre.addEventListener('input', actualizarEnlaceWa);
+                if (inputNumero) inputNumero.addEventListener('input', actualizarEnlaceWa);
+            }
+        });
+    </script>
+</body>
+</html>

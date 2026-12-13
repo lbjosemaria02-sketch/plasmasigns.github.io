@@ -1,4 +1,4 @@
-﻿?<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="es" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
@@ -10,45 +10,152 @@
         .logo-font { font-family: 'Arial Black', Impact, sans-serif; letter-spacing: 0.1em; }
         .carousel-inner { transition: transform 0.5s ease-in-out; }
     </style>
+    <script id="faq-jsonld" type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué foto sirve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Una en la que se vea la moto entera y con buena luz. Vale una del móvil o de sus redes. Si no nos sirve, te escribimos antes de fabricar. ¿Tienes dudas? Mándanosla por WhatsApp antes de comprar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Llega a tiempo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La fabricamos y la enviamos en 2–3 días laborables, con envío gratis a la Península. Si pides antes del 18 de diciembre, llega para Navidad, y antes del 28, para Reyes. Las fechas de Navidad y Reyes son para la Península. Baleares y Canarias: consúltanos el precio y el plazo por WhatsApp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Y si es un regalo sorpresa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Puedes pagar ahora y mandarnos la foto después por WhatsApp, sin que se entere."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué tamaño elijo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El de 80 cm es el más vendido y queda bien en casi cualquier pared. El de 90 cm es el que mejor luce en paredes grandes, y el de 70 cm va bien en espacios más pequeños. La medida es el largo de la silueta; en siluetas muy altas o cuadradas, es la diagonal mayor del diseño."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo se cuelga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Llega lista para colgar como un cuadro: lleva un soporte que se atornilla a la pieza con 2 tornillitos y se cuelga directamente en la pared. El kit de montaje va incluido."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué viene en la caja?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La silueta, el kit de montaje, un llavero de metacrilato de regalo (al azar) y un pack de pegatinas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo añadir la matrícula o un nombre?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Después de comprar, escríbenos por WhatsApp con tu número de pedido y dinos qué quieres poner."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿De qué material es?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MDF negro mate de 4 mm, diseñada a mano y cortada con láser. Es para interior."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Y si llega dañada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Escríbenos por WhatsApp con una foto y te lo solucionamos. Además, tienes 3 años de garantía legal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo devolverla?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Al ser un producto personalizado, no admite devolución por desistimiento. Si llega con algún defecto, te lo solucionamos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Enviáis a Baleares y Canarias?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Escríbenos por WhatsApp y te decimos el precio y el plazo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo puedo pagar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Con tarjeta, Apple Pay, Klarna y los demás métodos que verás al pagar."
+          }
+        }
+      ]
+    }
+    </script>
 </head>
 <body class="bg-gray-50 text-gray-900 font-sans antialiased">
 
-        <!-- Banner de Envío Gratis y Aviso de Navidad -->
-    <div class="bg-slate-900 text-yellow-500 text-center py-2 px-4 text-xs md:text-sm font-bold uppercase tracking-widest fixed w-full z-30 top-0 shadow-lg border-b border-yellow-500/20 flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
-        <span>🚚 ENVÍO GRATIS A TODA LA PENÍNSULA</span>
-        <span id="aviso-navidad" class="hidden text-white flex items-center">
-            <span class="mx-2 text-yellow-500/50 hidden md:inline">|</span>
-            <span>🎄 Pide antes del <span id="fecha-limite-texto" class="text-yellow-400 underline decoration-yellow-400">18 de diciembre</span> y llega para Navidad</span>
-        </span>
-    </div>
-
-    <!-- Navegación -->
-    <nav class="bg-black border-b border-gray-200 fixed w-full z-20 top-8 md:top-9">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between h-20 items-center">
-                <a href="index.html" class="flex-shrink-0 flex items-center justify-center w-full md:w-auto h-full py-2 hover:opacity-80 transition-opacity">
-                    <img src="imagenes-web/Logo plasma signs.png" alt="PLASMA SIGNS" class="h-12 md:h-14 object-contain">
-                </a>
-                <div class="hidden md:flex space-x-8">
-                    <a href="index.html" class="text-gray-700 hover:text-white px-3 py-2 text-sm font-medium uppercase tracking-wider">Volver al Inicio</a>
-                </div>
+    <!-- Cabecera fija superior: Barra de campaña + Navegación -->
+    <header class="sticky top-0 z-30 w-full shadow-lg">
+        <!-- Barra superior -->
+        <div class="bg-slate-900 text-yellow-500 text-center py-2 px-3 text-xs md:text-sm font-bold uppercase tracking-wider border-b border-yellow-500/20">
+            <div class="max-w-7xl mx-auto flex flex-col sm:flex-row flex-wrap items-center justify-center gap-x-2 gap-y-0.5 leading-snug">
+                <span>🚚 ENVÍO GRATIS A TODA LA PENÍNSULA</span>
+                <span id="barra-fase-texto-desktop" class="hidden sm:inline-flex items-center"></span>
+                <span id="barra-fase-texto-movil" class="sm:hidden text-white transition-opacity duration-500 text-[11px] font-semibold"></span>
             </div>
         </div>
-    </nav>
+
+        <!-- Navegación -->
+        <nav class="bg-black border-b border-gray-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between h-20 items-center">
+                    <a href="index.html" class="flex-shrink-0 flex items-center justify-center w-full md:w-auto h-full py-2 hover:opacity-80 transition-opacity">
+                        <img src="imagenes-web/Logo plasma signs.png" alt="PLASMA SIGNS" class="h-12 md:h-14 object-contain">
+                    </a>
+                    <div class="hidden md:flex space-x-8">
+                        <a href="index.html" class="text-gray-300 hover:text-white px-3 py-2 text-sm font-medium uppercase tracking-wider">Volver al Inicio</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
 
     <!-- Detalles del Producto -->
-    <div class="pt-40 pb-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+    <div class="py-8 lg:py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
             
-            <!-- Izquierda: Slider de Imágenes -->
-            <div class="flex flex-col">
+            <!-- Izquierda: Slider de Imágenes + Características en Desktop -->
+            <div class="flex flex-col gap-8">
                 <div class="relative w-full overflow-hidden rounded-lg shadow-2xl border border-gray-200 group aspect-[3/4]">
                     <div id="slider" class="carousel-inner flex h-full w-full" style="width: 200%;">
                         <div class="w-1/2 h-full flex-shrink-0">
-                            <img src="imagenes-web/Foto producto para pedido personalizado moto a partir de imagen.jfif" alt="Silueta Moto 1" class="w-full h-full object-cover">
+                            <img src="imagenes-web/Foto producto para pedido personalizado moto a partir de imagen.jfif" alt="Silueta de moto personalizada en MDF negro mate" class="w-full h-full object-cover object-top">
                         </div>
                         <div class="w-1/2 h-full flex-shrink-0">
-                            <img src="imagenes-web/Foto 2 pedido moto personalizado.jpg" alt="Silueta Moto 2" class="w-full h-full object-cover">
+                            <img src="imagenes-web/Foto 2 pedido moto personalizado.jpg" alt="Detalle de silueta de moto cortada con láser" class="w-full h-full object-cover">
                         </div>
                     </div>
                     <button onclick="prevSlide()" class="absolute top-1/2 left-4 -translate-y-1/2 bg-black/40 text-white w-10 h-10 flex items-center justify-center rounded-full hover:bg-black/90 transition-all opacity-75 group-hover:opacity-100 z-10 text-xl font-bold">&#10094;</button>
@@ -58,66 +165,74 @@
                         <span id="dot1" class="w-3 h-3 rounded-full bg-white opacity-50 cursor-pointer shadow-lg" onclick="goToSlide(1)"></span>
                     </div>
                 </div>
+
+                <!-- Características en escritorio -->
+                <div class="hidden lg:block bg-white p-6 rounded-lg border border-gray-200 shadow-md">
+                    <h3 class="text-xl font-bold border-b border-gray-200 pb-2 mb-4">Características del Producto</h3>
+                    <ul class="space-y-3 text-gray-700 text-sm sm:text-base">
+                        <li class="flex items-start">
+                            <span class="text-gray-900 mr-2">✔️</span>
+                            <span><strong>Material Premium:</strong> Fabricado en MDF negro mate de <strong>4 mm de espesor</strong> (Solo para interiores).</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gray-900 mr-2">✔️</span>
+                            <span><strong>Efecto 3D Espectacular:</strong> El diseño queda ligeramente separado de la pared, creando un juego de sombras y una estética visual increíble.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gray-900 mr-2">✔️</span>
+                            <span><strong>Fácil Instalación:</strong> Se cuelga de forma directa y sencilla, ¡igual de fácil que colgar un cuadro!</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gray-900 mr-2">✔️</span>
+                            <span><strong>Medidas Exactas:</strong> En siluetas con proporciones muy altas o cuadradas, la medida indicada corresponde a la diagonal máxima del diseño.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2">✔️</span>
+                            <span><strong>Envío Rápido y GRATIS:</strong> Se fabrica y envía en 2 a 3 días laborables (Península). Baleares y Canarias: <a href="https://wa.me/34633936692" target="_blank" class="underline text-gray-900 hover:text-red-600">consúltanos el precio y el plazo por WhatsApp</a>.</span>
+                        </li>
+                    </ul>
+                </div>
             </div>
 
-            <!-- Derecha: Especificaciones y Compra -->
-            <div class="flex flex-col justify-center">
-                <h1 class="text-4xl font-extrabold uppercase tracking-wide text-gray-900 mb-2">Silueta de Moto a Medida</h1>
-                <div class="mb-4">
+            <!-- Derecha: Título, Bloque Regalo y Zona de Compra -->
+            <div class="flex flex-col">
+                <h1 class="text-3xl sm:text-4xl font-extrabold uppercase tracking-wide text-gray-900 mb-1.5">Silueta de Moto a Medida</h1>
+                <div class="mb-3">
                     <a href="#opiniones-clientes" class="inline-flex items-center gap-1.5 text-sm font-medium text-gray-600 hover:text-red-600 transition-colors cursor-pointer group">
                         <span class="text-yellow-400 text-base">★★★★★</span>
                         <span class="underline decoration-gray-300 group-hover:decoration-red-600">Valorado con 5 estrellas por nuestros clientes</span>
                     </a>
                 </div>
-                <p class="text-gray-600 text-lg mb-6 leading-relaxed">
-                    Da un aspecto muy personal a cualquier lugar y llévate una parte de tu pasión contigo. Inmortaliza tu moto y conviértela en el centro de todas las miradas.
-                </p>
-                
-                <h3 class="text-xl font-bold border-b border-gray-200 pb-2 mb-4">Características del Producto</h3>
-                <ul class="space-y-3 mb-8 text-gray-700">
-                    <li class="flex items-start">
-                        <span class="text-gray-900 mr-2">✔️</span>
-                        <span><strong>Material Premium:</strong> Fabricado en MDF negro mate de <strong>4 mm de espesor</strong> (Solo para interiores).</span>
-                    </li>
-                    <li class="flex items-start">
-                        <span class="text-gray-900 mr-2">✔️</span>
-                        <span><strong>Efecto 3D Espectacular:</strong> El diseño queda ligeramente separado de la pared, creando un juego de sombras y una estética visual increíble.</span>
-                    </li>
-                    <li class="flex items-start">
-                        <span class="text-gray-900 mr-2">✔️</span>
-                        <span><strong>Fácil Instalación:</strong> Se cuelga de forma directa y sencilla, ¡igual de fácil que colgar un cuadro!</span>
-                    </li>
-                    <li class="flex items-start">
-                        <span class="text-gray-900 mr-2">✔️</span>
-                        <span><strong>Medidas Exactas:</strong> En siluetas con proporciones muy altas o cuadradas, la medida indicada corresponde a la diagonal máxima del diseño.</span>
-                    </li>
-                    <li class="flex items-start">
-                        <span class="text-green-600 mr-2">✔️</span>
-                        <span><strong>Envío Rápido y GRATIS:</strong> Se fabrica y envía en 2 a 3 días laborables (Península).</span>
-                    </li>
-                </ul>
+
+                <!-- Bloque para quien regala (gestionado por campana.js) -->
+                <div id="bloque-regalo-titulo" data-vehiculo="moto" class="bg-blue-50 border border-blue-200 rounded-lg p-3.5 mb-5 text-sm text-gray-800 font-medium leading-snug shadow-sm">
+                    🎁 ¿Para tu novio, tu padre o tu hijo? Mándanos una foto de su moto y te llega lista para regalar en Navidad o en Reyes.
+                </div>
 
                 <!-- Zona de Compra -->
                 <div class="bg-white p-6 rounded-lg border border-gray-200 shadow-xl relative z-10">
-                    <div class="bg-blue-50 border border-blue-200 rounded p-3 mb-6 text-center">
-                        <span class="text-blue-700 font-bold uppercase text-sm tracking-wider">🎁 El regalo perfecto</span>
-                        <p class="text-xs text-gray-700 mt-1">Acertarás seguro ✅ El detalle definitivo para cualquier amante de las motos y la velocidad.</p>
-                    </div>
-
-                    <h3 class="font-bold text-2xl text-gray-900 mb-6">Realiza tu pedido</h3>
+                    <h3 class="font-bold text-2xl text-gray-900 mb-5">Realiza tu pedido</h3>
 
                     <!-- PASO 1: Elegir Tamaño -->
                     <p class="mb-3 text-gray-700 text-sm font-bold uppercase tracking-widest">
                         Paso 1: Elige el tamaño
                     </p>
-                    <div class="grid grid-cols-3 gap-2 sm:gap-3 mb-3">
-                        <button type="button" class="size-btn border-2 border-red-500 bg-red-500 text-white rounded py-2.5 px-1 text-center font-bold text-xs sm:text-sm md:text-base transition-all duration-300 hover:scale-105 shadow-md" data-size="70" data-price="49,99">70 cm · 49,99 €</button>
-                        <button type="button" class="size-btn border-2 border-gray-300 bg-white text-gray-900 hover:border-gray-900 rounded py-2.5 px-1 text-center font-bold text-xs sm:text-sm md:text-base transition-all duration-300 hover:scale-105 shadow-sm hover:shadow-md" data-size="80" data-price="54,99">80 cm · 54,99 €</button>
-                        <button type="button" class="size-btn border-2 border-gray-300 bg-white text-gray-900 hover:border-gray-900 rounded py-2.5 px-1 text-center font-bold text-xs sm:text-sm md:text-base transition-all duration-300 hover:scale-105 shadow-sm hover:shadow-md" data-size="90" data-price="74,99">90 cm · 74,99 €</button>
+                    <div class="grid grid-cols-3 gap-2 sm:gap-3 mb-3 items-stretch">
+                        <button type="button" class="size-btn border-2 border-gray-300 bg-white text-gray-900 hover:border-gray-900 rounded py-2.5 px-1.5 text-center transition-all duration-200 shadow-sm hover:shadow-md flex flex-col items-center justify-center" data-size="70" data-price="49,99">
+                            <span class="font-bold text-xs sm:text-sm md:text-base">70 cm · 49,99 €</span>
+                        </button>
+                        <button type="button" class="size-btn border-2 border-red-500 bg-red-500 text-white rounded py-2.5 px-1.5 text-center transition-all duration-200 shadow-md flex flex-col items-center justify-center" data-size="80" data-price="54,99">
+                            <span class="font-bold text-xs sm:text-sm md:text-base">80 cm · 54,99 €</span>
+                            <span class="mt-1 inline-block text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wide bg-yellow-300 text-black px-1.5 py-0.5 rounded leading-tight">⭐ El más vendido</span>
+                        </button>
+                        <button type="button" class="size-btn border-2 border-gray-300 bg-white text-gray-900 hover:border-gray-900 rounded py-2.5 px-1.5 text-center transition-all duration-200 shadow-sm hover:shadow-md flex flex-col items-center justify-center" data-size="90" data-price="74,99">
+                            <span class="font-bold text-xs sm:text-sm md:text-base">90 cm · 74,99 €</span>
+                            <span class="size-sub mt-1 block text-[10px] sm:text-[11px] font-semibold text-gray-500 leading-tight">Ideal para paredes grandes</span>
+                        </button>
                     </div>
-                    <div class="mb-8 flex items-baseline gap-2">
-                        <span class="text-4xl font-extrabold text-gray-900" id="price_display">49,99 €</span>
-                        <span class="text-sm text-gray-500 font-medium">IVA y envío incluido</span>
+                    <div class="mb-6 flex flex-wrap items-baseline gap-x-2 gap-y-1">
+                        <span class="text-4xl font-extrabold text-gray-900" id="price_display">54,99 €</span>
+                        <span class="text-sm text-gray-500 font-medium">IVA y envío incluido (Península)</span>
                     </div>
 
                     <!-- PASO 2: Datos del Pedido -->
@@ -148,15 +263,30 @@
                             Consultar foto
                         </a>
                     </div>
-                    <button id="upload_widget" class="w-full py-4 bg-black text-white font-bold uppercase tracking-wide rounded-sm hover:bg-gray-200 transition-colors mb-4">
+
+                    <button id="upload_widget" class="w-full py-4 bg-black text-white font-bold uppercase tracking-wide rounded-sm hover:bg-gray-800 transition-colors mb-4">
                         📸 Subir Foto de mi Moto
                     </button>
 
+                    <!-- Opción: Pagar sin tener la foto todavía -->
+                    <div id="opcion_sin_foto_box" class="mb-4 bg-amber-50 border border-amber-200 rounded-lg p-3.5 text-left">
+                        <label class="flex items-start gap-2.5 cursor-pointer select-none">
+                            <input type="checkbox" id="foto_pendiente_whatsapp" class="mt-0.5 w-4 h-4 text-red-600 rounded border-gray-300 focus:ring-red-500 cursor-pointer shrink-0">
+                            <span class="text-xs sm:text-sm font-semibold text-gray-800 leading-snug">
+                                Aún no tengo la foto: la mando por WhatsApp después de pagar
+                            </span>
+                        </label>
+                        <div id="aviso_foto_pendiente" class="hidden mt-2.5 text-xs text-gray-700 leading-relaxed pl-6 border-t border-amber-200/80 pt-2">
+                            <p>Perfecto si es una sorpresa: vale una foto de su móvil o de sus redes, mientras se vea la moto entera. Mándanosla por WhatsApp con tu número de pedido.</p>
+                            <p id="foto-pendiente-plazo" class="mt-1 font-bold text-amber-900"></p>
+                        </div>
+                    </div>
+
                     <div id="success_message" class="hidden text-center w-full">
-                        <div class="bg-green-900 border border-green-500 text-green-100 px-4 py-3 rounded mb-4 shadow-inner">
+                        <div id="foto_subida_banner" class="bg-green-900 border border-green-500 text-green-100 px-4 py-3 rounded mb-4 shadow-inner">
                             ✅ ¡Foto subida con éxito! Lista para el taller.
                         </div>
-                        <p class="mb-4 text-gray-700 text-sm font-bold uppercase tracking-widest text-left mt-6">Paso 4: Finalizar Compra</p>
+                        <p class="mb-4 text-gray-700 text-sm font-bold uppercase tracking-widest text-left mt-4">Paso 4: Finalizar Compra</p>
                         
                         <!-- Casilla obligatoria de condiciones y privacidad -->
                         <div class="mb-4 text-left bg-gray-50 p-3 rounded border border-gray-200">
@@ -170,24 +300,202 @@
                         </div>
 
                         <button id="checkout_button" class="w-full py-4 bg-blue-600 text-white font-bold uppercase tracking-wide rounded-sm hover:bg-blue-700 transition-colors shadow-lg">
-                            💳 Pagar <span id="btn_price_display">49,99 €</span>
+                            💳 Pagar <span id="btn_price_display">54,99 €</span>
                         </button>
                         <!-- Línea de confianza -->
-                        <p class="mt-2 text-xs text-gray-500 font-normal text-center">
+                        <p class="mt-2.5 text-xs text-gray-500 font-normal text-center">
                             🔒 Pago seguro con Stripe · Revisamos tu diseño antes de fabricar
                         </p>
-                        <p class="mt-3 text-xs text-gray-500 text-center leading-relaxed">
+                        <p id="nota-envio-pagar" class="mt-2 text-xs text-gray-600 text-center leading-relaxed">
+                            📦 La fabricamos y la enviamos en 2–3 días laborables.
+                        </p>
+                        <p class="mt-1.5 text-[11px] text-gray-500 text-center leading-relaxed">
+                            <span data-campana-solo-fases="1,2" class="hidden">Las fechas de Navidad y Reyes son para la Península. </span>Baleares y Canarias: <a href="https://wa.me/34633936692" target="_blank" class="underline hover:text-gray-800">consúltanos el precio y el plazo por WhatsApp</a>.
+                        </p>
+                        <p class="mt-2.5 text-xs text-gray-500 text-center leading-relaxed">
                             Producto personalizado: no admite devolución por desistimiento. Si llega con algún defecto, te lo solucionamos.
                         </p>
                     </div>
-
                 </div>
 
+                <!-- Características en móvil -->
+                <div class="lg:hidden mt-8 bg-white p-6 rounded-lg border border-gray-200 shadow-md">
+                    <p class="text-gray-600 text-base mb-5 leading-relaxed">
+                        Da un aspecto muy personal a cualquier lugar y llévate una parte de tu pasión contigo. Inmortaliza tu moto y conviértela en el centro de todas las miradas.
+                    </p>
+                    <h3 class="text-xl font-bold border-b border-gray-200 pb-2 mb-4">Características del Producto</h3>
+                    <ul class="space-y-3 text-gray-700 text-sm">
+                        <li class="flex items-start">
+                            <span class="text-gray-900 mr-2">✔️</span>
+                            <span><strong>Material Premium:</strong> Fabricado en MDF negro mate de <strong>4 mm de espesor</strong> (Solo para interiores).</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gray-900 mr-2">✔️</span>
+                            <span><strong>Efecto 3D Espectacular:</strong> El diseño queda ligeramente separado de la pared, creando un juego de sombras y una estética visual increíble.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gray-900 mr-2">✔️</span>
+                            <span><strong>Fácil Instalación:</strong> Se cuelga de forma directa y sencilla, ¡igual de fácil que colgar un cuadro!</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gray-900 mr-2">✔️</span>
+                            <span><strong>Medidas Exactas:</strong> En siluetas con proporciones muy altas o cuadradas, la medida indicada corresponde a la diagonal máxima del diseño.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2">✔️</span>
+                            <span><strong>Envío Rápido y GRATIS:</strong> Se fabrica y envía en 2 a 3 días laborables (Península). Baleares y Canarias: <a href="https://wa.me/34633936692" target="_blank" class="underline text-gray-900">consúltanos el precio y el plazo por WhatsApp</a>.</span>
+                        </li>
+                    </ul>
                 </div>
+            </div>
         </div>
 
-                <!-- Nueva sección de regalos -->
-        <div class="mt-12 max-w-4xl mx-auto bg-white shadow-xl p-8 rounded-lg border border-gray-200 shadow-xl">
+        <!-- Decoración de Reyes (Fases 1 y 2) encima de Preguntas frecuentes -->
+        <div data-campana-solo-fases="1,2" class="hidden mt-14 mb-2 flex justify-center">
+            <picture>
+                <source srcset="imagenes-web/decoracion_reyes_negro.webp" type="image/webp">
+                <img src="imagenes-web/decoracion_reyes_negro.png" alt="Decoración de Reyes Magos" class="w-full max-w-[300px] h-auto mx-auto opacity-90">
+            </picture>
+        </div>
+
+        <!-- Preguntas Frecuentes (Acordeón) -->
+        <section id="preguntas-frecuentes" class="mt-8 bg-white rounded-xl border border-gray-200 shadow-xl p-6 sm:p-8 md:p-12">
+            <h3 class="text-2xl md:text-4xl font-extrabold text-gray-900 text-center uppercase tracking-wide mb-8">
+                Preguntas frecuentes
+            </h3>
+            <div class="max-w-4xl mx-auto divide-y divide-gray-200 border-t border-b border-gray-200">
+                <!-- FAQ 1 -->
+                <div class="faq-item">
+                    <button type="button" class="faq-toggle w-full py-4 text-left flex items-center justify-between gap-4 font-bold text-gray-900 hover:text-red-600 transition-colors" aria-expanded="false">
+                        <span>¿Qué foto sirve?</span>
+                        <span class="faq-icon text-xl font-bold text-gray-500 transition-transform duration-200 shrink-0">+</span>
+                    </button>
+                    <div class="faq-answer hidden pb-4 text-sm sm:text-base text-gray-700 leading-relaxed">
+                        Una en la que se vea la moto entera y con buena luz. Vale una del móvil o de sus redes. Si no nos sirve, te escribimos antes de fabricar. ¿Tienes dudas? <a href="https://wa.me/34633936692?text=Hola%2C%20%C2%BFme%20valdr%C3%ADa%20esta%20foto%20para%20una%20silueta%3F" target="_blank" class="text-green-700 font-semibold underline hover:text-green-800">Mándanosla por WhatsApp antes de comprar</a>.
+                    </div>
+                </div>
+                <!-- FAQ 2 -->
+                <div class="faq-item">
+                    <button type="button" class="faq-toggle w-full py-4 text-left flex items-center justify-between gap-4 font-bold text-gray-900 hover:text-red-600 transition-colors" aria-expanded="false">
+                        <span>¿Llega a tiempo?</span>
+                        <span class="faq-icon text-xl font-bold text-gray-500 transition-transform duration-200 shrink-0">+</span>
+                    </button>
+                    <div class="faq-answer hidden pb-4 text-sm sm:text-base text-gray-700 leading-relaxed">
+                        La fabricamos y la enviamos en 2–3 días laborables, con envío gratis a la Península.<span id="faq-plazo-campana" class="font-semibold text-gray-900"></span>
+                        <span data-campana-solo-fases="1,2" class="hidden"> Las fechas de Navidad y Reyes son para la Península.</span> Baleares y Canarias: <a href="https://wa.me/34633936692" target="_blank" class="underline text-gray-900 hover:text-red-600">consúltanos el precio y el plazo por WhatsApp</a>.
+                    </div>
+                </div>
+                <!-- FAQ 3 -->
+                <div class="faq-item">
+                    <button type="button" class="faq-toggle w-full py-4 text-left flex items-center justify-between gap-4 font-bold text-gray-900 hover:text-red-600 transition-colors" aria-expanded="false">
+                        <span>¿Y si es un regalo sorpresa?</span>
+                        <span class="faq-icon text-xl font-bold text-gray-500 transition-transform duration-200 shrink-0">+</span>
+                    </button>
+                    <div class="faq-answer hidden pb-4 text-sm sm:text-base text-gray-700 leading-relaxed">
+                        Puedes pagar ahora y mandarnos la foto después por WhatsApp, sin que se entere.
+                    </div>
+                </div>
+                <!-- FAQ 4 -->
+                <div class="faq-item">
+                    <button type="button" class="faq-toggle w-full py-4 text-left flex items-center justify-between gap-4 font-bold text-gray-900 hover:text-red-600 transition-colors" aria-expanded="false">
+                        <span>¿Qué tamaño elijo?</span>
+                        <span class="faq-icon text-xl font-bold text-gray-500 transition-transform duration-200 shrink-0">+</span>
+                    </button>
+                    <div class="faq-answer hidden pb-4 text-sm sm:text-base text-gray-700 leading-relaxed">
+                        El de 80 cm es el más vendido y queda bien en casi cualquier pared. El de 90 cm es el que mejor luce en paredes grandes, y el de 70 cm va bien en espacios más pequeños. La medida es el largo de la silueta; en siluetas muy altas o cuadradas, es la diagonal mayor del diseño.
+                    </div>
+                </div>
+                <!-- FAQ 5 -->
+                <div class="faq-item">
+                    <button type="button" class="faq-toggle w-full py-4 text-left flex items-center justify-between gap-4 font-bold text-gray-900 hover:text-red-600 transition-colors" aria-expanded="false">
+                        <span>¿Cómo se cuelga?</span>
+                        <span class="faq-icon text-xl font-bold text-gray-500 transition-transform duration-200 shrink-0">+</span>
+                    </button>
+                    <div class="faq-answer hidden pb-4 text-sm sm:text-base text-gray-700 leading-relaxed">
+                        Llega lista para colgar como un cuadro: lleva un soporte que se atornilla a la pieza con 2 tornillitos y se cuelga directamente en la pared. El kit de montaje va incluido.
+                    </div>
+                </div>
+                <!-- FAQ 6 -->
+                <div class="faq-item">
+                    <button type="button" class="faq-toggle w-full py-4 text-left flex items-center justify-between gap-4 font-bold text-gray-900 hover:text-red-600 transition-colors" aria-expanded="false">
+                        <span>¿Qué viene en la caja?</span>
+                        <span class="faq-icon text-xl font-bold text-gray-500 transition-transform duration-200 shrink-0">+</span>
+                    </button>
+                    <div class="faq-answer hidden pb-4 text-sm sm:text-base text-gray-700 leading-relaxed">
+                        <p class="mb-3">La silueta, el kit de montaje, un llavero de metacrilato de regalo (al azar) y un pack de pegatinas.</p>
+                        <div class="max-w-sm rounded-lg overflow-hidden border border-gray-200 shadow-sm">
+                            <picture>
+                                <source srcset="imagenes-web/que_viene_en_la_caja.webp" type="image/webp">
+                                <img src="imagenes-web/que_viene_en_la_caja.jpg" loading="lazy" alt="Silueta personalizada con kit de montaje, llavero de regalo y pegatinas Plasma Signs" class="w-full h-auto object-cover">
+                            </picture>
+                        </div>
+                    </div>
+                </div>
+                <!-- FAQ 7 -->
+                <div class="faq-item">
+                    <button type="button" class="faq-toggle w-full py-4 text-left flex items-center justify-between gap-4 font-bold text-gray-900 hover:text-red-600 transition-colors" aria-expanded="false">
+                        <span>¿Puedo añadir la matrícula o un nombre?</span>
+                        <span class="faq-icon text-xl font-bold text-gray-500 transition-transform duration-200 shrink-0">+</span>
+                    </button>
+                    <div class="faq-answer hidden pb-4 text-sm sm:text-base text-gray-700 leading-relaxed">
+                        Sí. Después de comprar, escríbenos por WhatsApp con tu número de pedido y dinos qué quieres poner.
+                    </div>
+                </div>
+                <!-- FAQ 8 -->
+                <div class="faq-item">
+                    <button type="button" class="faq-toggle w-full py-4 text-left flex items-center justify-between gap-4 font-bold text-gray-900 hover:text-red-600 transition-colors" aria-expanded="false">
+                        <span>¿De qué material es?</span>
+                        <span class="faq-icon text-xl font-bold text-gray-500 transition-transform duration-200 shrink-0">+</span>
+                    </button>
+                    <div class="faq-answer hidden pb-4 text-sm sm:text-base text-gray-700 leading-relaxed">
+                        MDF negro mate de 4 mm, diseñada a mano y cortada con láser. Es para interior.
+                    </div>
+                </div>
+                <!-- FAQ 9 -->
+                <div class="faq-item">
+                    <button type="button" class="faq-toggle w-full py-4 text-left flex items-center justify-between gap-4 font-bold text-gray-900 hover:text-red-600 transition-colors" aria-expanded="false">
+                        <span>¿Y si llega dañada?</span>
+                        <span class="faq-icon text-xl font-bold text-gray-500 transition-transform duration-200 shrink-0">+</span>
+                    </button>
+                    <div class="faq-answer hidden pb-4 text-sm sm:text-base text-gray-700 leading-relaxed">
+                        Escríbenos por WhatsApp con una foto y te lo solucionamos. Además, tienes 3 años de garantía legal.
+                    </div>
+                </div>
+                <!-- FAQ 10 -->
+                <div class="faq-item">
+                    <button type="button" class="faq-toggle w-full py-4 text-left flex items-center justify-between gap-4 font-bold text-gray-900 hover:text-red-600 transition-colors" aria-expanded="false">
+                        <span>¿Puedo devolverla?</span>
+                        <span class="faq-icon text-xl font-bold text-gray-500 transition-transform duration-200 shrink-0">+</span>
+                    </button>
+                    <div class="faq-answer hidden pb-4 text-sm sm:text-base text-gray-700 leading-relaxed">
+                        Al ser un producto personalizado, no admite devolución por desistimiento. Si llega con algún defecto, te lo solucionamos.
+                    </div>
+                </div>
+                <!-- FAQ 11 -->
+                <div class="faq-item">
+                    <button type="button" class="faq-toggle w-full py-4 text-left flex items-center justify-between gap-4 font-bold text-gray-900 hover:text-red-600 transition-colors" aria-expanded="false">
+                        <span>¿Enviáis a Baleares y Canarias?</span>
+                        <span class="faq-icon text-xl font-bold text-gray-500 transition-transform duration-200 shrink-0">+</span>
+                    </button>
+                    <div class="faq-answer hidden pb-4 text-sm sm:text-base text-gray-700 leading-relaxed">
+                        Sí. Baleares y Canarias: <a href="https://wa.me/34633936692" target="_blank" class="underline font-semibold text-gray-900 hover:text-red-600">consúltanos el precio y el plazo por WhatsApp</a>.
+                    </div>
+                </div>
+                <!-- FAQ 12 -->
+                <div class="faq-item">
+                    <button type="button" class="faq-toggle w-full py-4 text-left flex items-center justify-between gap-4 font-bold text-gray-900 hover:text-red-600 transition-colors" aria-expanded="false">
+                        <span>¿Cómo puedo pagar?</span>
+                        <span class="faq-icon text-xl font-bold text-gray-500 transition-transform duration-200 shrink-0">+</span>
+                    </button>
+                    <div class="faq-answer hidden pb-4 text-sm sm:text-base text-gray-700 leading-relaxed">
+                        Con tarjeta, Apple Pay, Klarna y los demás métodos que verás al pagar.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nueva sección de regalos -->
+        <div class="mt-12 max-w-4xl mx-auto bg-white shadow-xl p-8 rounded-lg border border-gray-200">
             <h3 class="font-bold text-2xl text-gray-900 mb-6 text-center uppercase tracking-wide">🎁 ¿Qué incluye cada pedido?</h3>
             <div class="flex flex-col md:flex-row gap-8 items-center">
                 <div class="flex-1 text-gray-700 space-y-4">
@@ -212,7 +520,7 @@
         </div>
 
         <!-- Lo que dicen nuestros clientes -->
-        <div id="opiniones-clientes" class="mt-16 bg-white rounded-xl border border-gray-200 shadow-xl p-8 md:p-12 scroll-mt-6">
+        <div id="opiniones-clientes" class="mt-12 bg-white rounded-xl border border-gray-200 shadow-xl p-8 md:p-12 scroll-mt-28">
             <div class="text-center mb-10">
                 <h3 class="text-2xl md:text-4xl font-extrabold text-gray-900 uppercase tracking-wide">
                     Lo que dicen nuestros clientes
@@ -229,7 +537,7 @@
                         <p class="text-gray-600 text-xs mt-3">- Patxi G.</p>
                     </div>
                     <div class="w-24 h-24 shrink-0 rounded-md overflow-hidden border border-gray-300 bg-white">
-                        <img src="imagenes-web/valoracion citroen c15.jpg" alt="Citroën C15" class="w-full h-full object-cover">
+                        <img src="imagenes-web/valoracion citroen c15.jpg" alt="Silueta de Citroën C15 en pared de cliente" class="w-full h-full object-cover">
                     </div>
                 </div>
 
@@ -242,7 +550,7 @@
                         <p class="text-gray-600 text-xs mt-3">- Daniel.</p>
                     </div>
                     <div class="w-24 h-24 shrink-0 rounded-md overflow-hidden border border-gray-300 bg-white">
-                        <img src="imagenes-web/valoración gr yaris.jpg" alt="Toyota GR Yaris" class="w-full h-full object-cover">
+                        <img src="imagenes-web/valoración gr yaris.jpg" alt="Silueta de Toyota GR Yaris colgada en pared" class="w-full h-full object-cover">
                     </div>
                 </div>
 
@@ -255,7 +563,7 @@
                         <p class="text-gray-600 text-xs mt-3">- Juan Antonio R.</p>
                     </div>
                     <div class="w-24 h-24 shrink-0 rounded-md overflow-hidden border border-gray-300 bg-white">
-                        <img src="imagenes-web/valoracion bmw e28.jpg" alt="BMW E28" class="w-full h-full object-cover">
+                        <img src="imagenes-web/valoracion bmw e28.jpg" alt="Silueta de BMW E28 enviada a cliente" class="w-full h-full object-cover">
                     </div>
                 </div>
             </div>
@@ -266,22 +574,22 @@
             <h3 class="text-2xl md:text-4xl font-extrabold text-gray-900 text-center uppercase tracking-wide mb-8">
                 Así queda en casa de nuestros clientes
             </h3>
-            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
-                <img src="imagenes-web/foto decoracion 1.PNG" alt="Pieza en pared 1" class="w-full h-40 object-cover rounded-lg border border-gray-200 shadow-md hover:scale-105 transition-transform duration-300">
-                <img src="imagenes-web/foto decoración 2.PNG" alt="Pieza en pared 2" class="w-full h-40 object-cover rounded-lg border border-gray-200 shadow-md hover:scale-105 transition-transform duration-300">
-                <img src="imagenes-web/foto decoracion 3.PNG" alt="Pieza en pared 3" class="w-full h-40 object-cover rounded-lg border border-gray-200 shadow-md hover:scale-105 transition-transform duration-300">
-                <img src="imagenes-web/Foto decoración 4.png" alt="Pieza en pared 4" class="w-full h-40 object-cover rounded-lg border border-gray-200 shadow-md hover:scale-105 transition-transform duration-300">
-                <img src="imagenes-web/valoración gr yaris.jpg" alt="Pieza en pared 5" class="w-full h-40 object-cover rounded-lg border border-gray-200 shadow-md hover:scale-105 transition-transform duration-300">
-                <img src="imagenes-web/Foto siluet motocicleta.jpg" alt="Pieza en pared 6" class="w-full h-40 object-cover rounded-lg border border-gray-200 shadow-md hover:scale-105 transition-transform duration-300">
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+                <img src="imagenes-web/foto decoracion 1.PNG" alt="Silueta de Volkswagen Golf GTI colgada en la pared del garaje" class="w-full h-40 object-cover rounded-lg border border-gray-200 shadow-md hover:scale-105 transition-transform duration-300">
+                <img src="imagenes-web/foto decoración 2.PNG" alt="Silueta de Subaru Impreza WRX STI colgada sobre el coche en el garaje" class="w-full h-40 object-cover rounded-lg border border-gray-200 shadow-md hover:scale-105 transition-transform duration-300">
+                <img src="imagenes-web/foto decoracion 3.PNG" alt="Silueta de BMW clásico colgada encima de un simulador de conducción" class="w-full h-40 object-cover rounded-lg border border-gray-200 shadow-md hover:scale-105 transition-transform duration-300">
+                <img src="imagenes-web/Foto decoración 4.png" alt="Detalle cercano de silueta en MDF negro mate con soportes y pegatinas" class="w-full h-40 object-cover rounded-lg border border-gray-200 shadow-md hover:scale-105 transition-transform duration-300">
+                <img src="imagenes-web/Foto siluet motocicleta.jpg" alt="Silueta de motocicleta trail cortada con láser en pared blanca" class="w-full h-40 object-cover rounded-lg border border-gray-200 shadow-md hover:scale-105 transition-transform duration-300">
             </div>
-        </div></div>
+        </div>
+    </div>
 
     <!-- Footer de Contacto Completo -->
     <footer class="bg-black py-12 border-t border-gray-900 mt-4">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center">
             <img src="imagenes-web/Logo plasma signs.png" alt="PLASMA SIGNS" class="h-14 opacity-90 mb-8">
             
-            <div class="flex flex-col md:flex-row gap-6 md:gap-12 items-center text-gray-700 mb-8 font-medium">
+            <div class="flex flex-col md:flex-row gap-6 md:gap-12 items-center text-gray-300 mb-8 font-medium">
                 <a href="https://wa.me/34633936692" target="_blank" class="flex items-center hover:text-white transition-colors text-lg">
                     <svg class="w-6 h-6 mr-3 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                       <path d="M12.031 0C5.385 0 0 5.385 0 12.031c0 2.115.55 4.175 1.597 5.996L.103 23.473l5.59-1.464c1.745.952 3.714 1.455 5.742 1.455h.005c6.645 0 12.03-5.384 12.03-12.03S18.675 0 12.031 0zm0 21.439c-1.802 0-3.564-.484-5.111-1.401l-.367-.217-3.799.996.985-3.705-.238-.378C2.568 15.178 2.02 13.626 2.02 12.033c0-5.526 4.498-10.024 10.027-10.024 2.678 0 5.197 1.042 7.09 2.936 1.892 1.893 2.935 4.412 2.935 7.089 0 5.527-4.497 10.024-10.025 10.024h-.005zm5.498-7.514c-.302-.15-1.787-.881-2.064-.982-.278-.1-.479-.15-.681.15-.202.3-.778.982-.954 1.183-.177.201-.354.226-.656.076-1.512-.751-2.585-1.472-3.568-3.136-.207-.35-.02-.538.13-.688.134-.135.302-.351.453-.526.15-.176.202-.302.302-.503.1-.202.05-.378-.026-.527-.076-.15-.681-1.642-.932-2.247-.245-.589-.493-.509-.681-.518-.176-.008-.378-.01-.579-.01-.2 0-.528.075-.805.376-.277.301-1.057 1.031-1.057 2.513 0 1.483 1.082 2.915 1.233 3.116.151.201 2.122 3.238 5.14 4.54.718.309 1.278.494 1.714.633.72.228 1.375.196 1.893.119.58-.087 1.787-.73 2.04-1.436.252-.705.252-1.309.176-1.436-.076-.126-.278-.202-.58-.352z"></path>
@@ -296,7 +604,7 @@
                 </a>
             </div>
 
-                        <!-- Enlaces Legales -->
+            <!-- Enlaces Legales -->
             <div class="flex flex-wrap justify-center gap-4 md:gap-8 text-xs text-gray-400 mb-6 font-medium">
                 <a href="aviso-legal.html" class="hover:text-white transition-colors">Aviso Legal</a>
                 <a href="privacidad.html" class="hover:text-white transition-colors">Política de Privacidad</a>
@@ -308,7 +616,7 @@
         </div>
     </footer>
 
-    <!-- Scripts (Carrusel, Tamaños y Cloudinary) -->
+    <!-- Scripts (Carrusel, Tamaños, Cloudinary, Acordeón y Stripe) -->
     <script>
         // Lógica del Slider Visual
         let currentSlide = 0; const totalSlides = 2; const slider = document.getElementById('slider');
@@ -324,13 +632,13 @@
         function nextSlide() { currentSlide = (currentSlide + 1) % totalSlides; goToSlide(currentSlide); }
         function prevSlide() { currentSlide = (currentSlide - 1 + totalSlides) % totalSlides; goToSlide(currentSlide); }
 
-        // Lógica de Selección de Precios y Stripe Links
+        // Lógica de Selección de Precios y Stripe Links (80 cm seleccionado por defecto)
         const sizeBtns = document.querySelectorAll('.size-btn');
         const priceDisplay = document.getElementById('price_display');
         const btnPriceDisplay = document.getElementById('btn_price_display');
-        let selectedSize = '70';
+        let selectedSize = '80';
 
-        // ENLACES DE STRIPE (AQUÍ DEBES PONER LOS 3 ENLACES DIFERENTES SEGÚN EL PRECIO)
+        // ENLACES DE STRIPE (UN ENLACE POR CADA TAMAÑO)
         const stripeLinks = {
             '70': 'https://buy.stripe.com/28EeVea7h1nTeZkgNJejK04',
             '80': 'https://buy.stripe.com/eVq7sMdjtaYtaJ42WTejK05',
@@ -341,10 +649,20 @@
             btn.addEventListener('click', () => {
                 // Quitar estilo activo a todos
                 sizeBtns.forEach(b => {
-                    b.className = 'size-btn border-2 border-gray-300 bg-white text-gray-900 hover:border-gray-900 rounded py-2.5 px-1 text-center font-bold text-xs sm:text-sm md:text-base transition-all duration-300 hover:scale-105 shadow-sm hover:shadow-md';
+                    b.className = 'size-btn border-2 border-gray-300 bg-white text-gray-900 hover:border-gray-900 rounded py-2.5 px-1.5 text-center transition-all duration-200 shadow-sm hover:shadow-md flex flex-col items-center justify-center';
+                    const sub = b.querySelector('.size-sub');
+                    if (sub) {
+                        sub.classList.remove('text-red-100');
+                        sub.classList.add('text-gray-500');
+                    }
                 });
                 // Poner estilo activo al clickeado
-                btn.className = 'size-btn border-2 border-red-500 bg-red-500 text-white rounded py-2.5 px-1 text-center font-bold text-xs sm:text-sm md:text-base transition-all duration-300 hover:scale-105 shadow-md';
+                btn.className = 'size-btn border-2 border-red-500 bg-red-500 text-white rounded py-2.5 px-1.5 text-center transition-all duration-200 shadow-md flex flex-col items-center justify-center';
+                const activeSub = btn.querySelector('.size-sub');
+                if (activeSub) {
+                    activeSub.classList.remove('text-gray-500');
+                    activeSub.classList.add('text-red-100');
+                }
                 
                 selectedSize = btn.dataset.size;
                 const newPrice = btn.dataset.price + ' €';
@@ -358,6 +676,12 @@
         const CLOUDINARY_CLOUD_NAME = 'eno3mepx'; const CLOUDINARY_UPLOAD_PRESET = 'wz0o1bdv'; 
         let fotoIdParaStripe = '';
         let fotoNombreOriginal = '';
+        const uploadBtn = document.getElementById('upload_widget');
+        const successMessage = document.getElementById('success_message');
+        const fotoSubidaBanner = document.getElementById('foto_subida_banner');
+        const fotoPendienteCheck = document.getElementById('foto_pendiente_whatsapp');
+        const avisoFotoPendiente = document.getElementById('aviso_foto_pendiente');
+
         var myWidget = cloudinary.createUploadWidget({
             cloudName: CLOUDINARY_CLOUD_NAME, uploadPreset: CLOUDINARY_UPLOAD_PRESET, sources: ['local', 'camera'], multiple: false, language: "es",
             styles: { palette: { window: "#111111", sourceBg: "#111111", windowBorder: "#333333", tabIcon: "#FFFFFF", inactiveTabIcon: "#888888", menuIcons: "#FFFFFF", link: "#FFFFFF", action: "#FFFFFF", inProgress: "#444444", complete: "#22c55e", error: "#ef4444", textDark: "#000000", textLight: "#FFFFFF" } },
@@ -368,12 +692,15 @@
                 if (result.info.original_filename) {
                     fotoNombreOriginal = result.info.original_filename.replace(/[^a-zA-Z0-9_-]/g, '_');
                 }
-                document.getElementById('upload_widget').classList.add('hidden');
-                document.getElementById('success_message').classList.remove('hidden');
+                if (fotoPendienteCheck) fotoPendienteCheck.checked = false;
+                if (avisoFotoPendiente) avisoFotoPendiente.classList.add('hidden');
+                if (uploadBtn) uploadBtn.classList.add('hidden');
+                if (fotoSubidaBanner) fotoSubidaBanner.classList.remove('hidden');
+                if (successMessage) successMessage.classList.remove('hidden');
             }
         });
 
-                document.getElementById("upload_widget").addEventListener("click", () => {
+        uploadBtn.addEventListener("click", () => {
             const nombreVal = document.getElementById('nombre_cliente').value.trim();
             const telInput = document.getElementById('telefono_cliente');
             const telVal = telInput ? telInput.value.trim() : '';
@@ -405,6 +732,29 @@
 
             myWidget.open();
         }, false);
+
+        // Opción: pagar sin foto todavía (mandarla por WhatsApp después)
+        if (fotoPendienteCheck) {
+            fotoPendienteCheck.addEventListener('change', () => {
+                if (fotoPendienteCheck.checked) {
+                    if (avisoFotoPendiente) avisoFotoPendiente.classList.remove('hidden');
+                    if (uploadBtn) uploadBtn.classList.add('hidden');
+                    if (fotoSubidaBanner && fotoIdParaStripe === '') {
+                        fotoSubidaBanner.classList.add('hidden');
+                    }
+                    if (successMessage) successMessage.classList.remove('hidden');
+                } else {
+                    if (avisoFotoPendiente) avisoFotoPendiente.classList.add('hidden');
+                    if (fotoIdParaStripe !== '') {
+                        if (fotoSubidaBanner) fotoSubidaBanner.classList.remove('hidden');
+                        if (successMessage) successMessage.classList.remove('hidden');
+                    } else {
+                        if (uploadBtn) uploadBtn.classList.remove('hidden');
+                        if (successMessage) successMessage.classList.add('hidden');
+                    }
+                }
+            });
+        }
         
         // Validación de checkbox y pago con Stripe
         const checkboxEl = document.getElementById('acepto_condiciones');
@@ -428,21 +778,51 @@
             }
             if (errorMsg) errorMsg.classList.add('hidden');
 
-            if(fotoIdParaStripe !== '') {
-                let nombreInput = document.getElementById('nombre_cliente').value.trim();
+            const esFotoPendiente = fotoPendienteCheck && fotoPendienteCheck.checked;
+            if (fotoIdParaStripe !== '' || esFotoPendiente) {
+                const nombreInput = document.getElementById('nombre_cliente').value.trim();
                 let nombreLimpio = nombreInput.replace(/[^a-zA-Z0-9]/g, '_'); 
                 if (nombreLimpio === '') nombreLimpio = 'Cliente';
 
-                let refParts = [nombreLimpio];
-                if (fotoNombreOriginal) refParts.push(fotoNombreOriginal);
-                refParts.push(fotoIdParaStripe);
-                const finalRefId = refParts.join('__');
+                let finalRefId = '';
+                if (esFotoPendiente && fotoIdParaStripe === '') {
+                    finalRefId = nombreLimpio + '__Foto_pendiente_por_WhatsApp';
+                } else {
+                    let refParts = [nombreLimpio];
+                    if (fotoNombreOriginal) refParts.push(fotoNombreOriginal);
+                    refParts.push(fotoIdParaStripe);
+                    finalRefId = refParts.join('__');
+                }
+                finalRefId = finalRefId.slice(0, 200);
+
+                try {
+                    localStorage.setItem('plasma_ultimo_pedido', JSON.stringify({
+                        nombre: nombreInput || 'Cliente',
+                        vehiculo: 'moto',
+                        tamano: selectedSize + ' cm',
+                        fotoPendiente: esFotoPendiente && fotoIdParaStripe === '',
+                        refId: finalRefId,
+                        fecha: new Date().toISOString()
+                    }));
+                } catch (e) {}
 
                 const finalStripeLink = stripeLinks[selectedSize];
-                window.location.href = finalStripeLink + '?client_reference_id=' + finalRefId; 
+                window.location.href = finalStripeLink + '?client_reference_id=' + encodeURIComponent(finalRefId); 
             }
         }, false);
+
+        // Acordeón de Preguntas Frecuentes
+        document.querySelectorAll('.faq-toggle').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const expanded = btn.getAttribute('aria-expanded') === 'true';
+                const answer = btn.nextElementSibling;
+                const icon = btn.querySelector('.faq-icon');
+                btn.setAttribute('aria-expanded', String(!expanded));
+                if (answer) answer.classList.toggle('hidden', expanded);
+                if (icon) icon.textContent = expanded ? '+' : '−';
+            });
+        });
     </script>
-    <script src="navidad.js"></script>
+    <script src="campana.js"></script>
 </body>
 </html>
