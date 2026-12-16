@@ -1,34 +1,28 @@
 // ============================================================
-// CONFIGURACIÓN DE CAMPAÑA DE NAVIDAD - PLASMA SIGNS
-// Cambia la fecha en este ÚNICO sitio del código.
-// El aviso desaparecerá automáticamente al pasar la fecha límite.
+// CONFIGURACIÓN DE CAMPAÑA DE REYES (Páginas legales) - PLASMA SIGNS
+// Cambia la fecha límite aquí también si cambias reyesLimite en campana.js
 // ============================================================
-const FECHA_LIMITE_NAVIDAD = {
-    // Fecha y hora límite en formato ISO (AAAA-MM-DDTHH:mm:ss)
-    // Ejemplo: '2026-12-18T23:59:59' (hasta el 18 de diciembre a las 23:59:59)
-    fechaLimite: '2026-12-18T23:59:59',
-    
-    // Texto visible que aparecerá en el aviso de la web
-    textoFecha: '18 de diciembre'
+const FECHA_LIMITE_REYES = {
+    fechaLimite: '2026-12-28',
+    textoFecha: '28 de diciembre'
 };
 
 document.addEventListener('DOMContentLoaded', () => {
     const bannerEl = document.getElementById('aviso-navidad');
-    const fechaTextoEl = document.getElementById('fecha-limite-texto');
-    
     if (!bannerEl) return;
-    
-    const ahora = new Date();
-    const fechaLimite = new Date(FECHA_LIMITE_NAVIDAD.fechaLimite);
-    
-    // Si la fecha actual aún no ha superado la fecha límite, se muestra el aviso
-    if (ahora <= fechaLimite) {
-        if (fechaTextoEl) {
-            fechaTextoEl.textContent = FECHA_LIMITE_NAVIDAD.textoFecha;
-        }
+
+    const parts = new Intl.DateTimeFormat('es-ES', {
+        timeZone: 'Europe/Madrid',
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit'
+    }).formatToParts(new Date());
+    const hoy = `${parts.find(p => p.type === 'year').value}-${parts.find(p => p.type === 'month').value}-${parts.find(p => p.type === 'day').value}`;
+
+    if (hoy <= FECHA_LIMITE_REYES.fechaLimite) {
+        bannerEl.innerHTML = `<span class="mx-2 text-yellow-500/50 hidden md:inline">|</span><span>👑 Pide antes del <span class="text-yellow-400 underline decoration-yellow-400">${FECHA_LIMITE_REYES.textoFecha}</span> y llega para Reyes ✨</span>`;
         bannerEl.classList.remove('hidden');
     } else {
-        // Al pasar la fecha límite, desaparece automáticamente
         bannerEl.remove();
     }
 });
