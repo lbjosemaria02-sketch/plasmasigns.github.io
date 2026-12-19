@@ -28,7 +28,7 @@
           "name": "¿Llega a tiempo?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "La fabricamos y la enviamos en 2–3 días laborables, con envío gratis a la Península. Si pides antes del 28 de diciembre, llega para Reyes. La fecha de Reyes es para la Península. Baleares y Canarias: consúltanos el precio y el plazo por WhatsApp."
+            "text": "La fabricamos y la enviamos en 2–3 días laborables, con envío gratis a la Península. Si pides antes del 28 de diciembre, llega para Reyes. La fecha de Reyes es para la Península. Península gratis · Baleares 5 € · Canarias 20 €."
           }
         },
         {
@@ -100,7 +100,7 @@
           "name": "¿Enviáis a Baleares y Canarias?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sí. Escríbenos por WhatsApp y te decimos el precio y el plazo."
+            "text": "Sí. Península gratis, Baleares 5 € y Canarias 20 €. Para consultar el plazo en las islas, escríbenos por WhatsApp."
           }
         },
         {
@@ -108,7 +108,7 @@
           "name": "¿Cómo puedo pagar?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Con tarjeta, Apple Pay, Klarna y los demás métodos que verás al pagar."
+            "text": "Con tarjeta, Apple Pay y Google Pay."
           }
         }
       ]
@@ -192,7 +192,7 @@
                         </li>
                         <li class="flex items-start">
                             <span class="text-green-600 mr-2">✔️</span>
-                            <span><strong>Envío Rápido y GRATIS:</strong> Se fabrica y envía en 2 a 3 días laborables (Península). Baleares y Canarias: <a href="https://wa.me/34633936692" target="_blank" class="underline text-gray-900 hover:text-red-600">consúltanos el precio y el plazo por WhatsApp</a>.</span>
+                            <span><strong>Envío Rápido y GRATIS:</strong> Se fabrica y envía en 2 a 3 días laborables (Península). Península gratis · Baleares 5 € · Canarias 20 €.</span>
                         </li>
                     </ul>
                 </div>
@@ -241,12 +241,13 @@
 
                     <!-- PASO 2: Datos del Pedido -->
                     <p class="mb-2 text-gray-700 text-sm font-bold uppercase tracking-widest">Paso 2: Datos del Pedido</p>
-                    <label for="nombre_cliente" class="block mb-1 text-xs font-bold text-gray-700 uppercase">Tu Nombre (Para el envío)</label>
-                    <input type="text" id="nombre_cliente" placeholder="Ej: Juan Pérez..." class="w-full bg-white text-gray-900 border border-gray-300 shadow-sm rounded p-3 mb-4 focus:border-red-500 focus:outline-none transition-colors">
+                    <label for="nombre_cliente" class="block mb-1 text-xs font-bold text-gray-700 uppercase">Tu Nombre (Para el envío) *</label>
+                    <input type="text" id="nombre_cliente" required placeholder="Ej: Juan Pérez..." class="w-full bg-white text-gray-900 border border-gray-300 shadow-sm rounded p-3 mb-4 focus:border-red-500 focus:outline-none transition-colors">
 
-                    <label for="telefono_cliente" class="block mb-1 text-xs font-bold text-gray-700 uppercase">Teléfono (WhatsApp)</label>
-                    <input type="tel" id="telefono_cliente" placeholder="Ej: 612 345 678" class="w-full bg-white text-gray-900 border border-gray-300 shadow-sm rounded p-3 focus:border-red-500 focus:outline-none transition-colors">
-                    <p class="mt-1 text-xs text-gray-500 mb-3">Opcional: te escribimos para enseñarte cómo quedará tu diseño</p>
+                    <label for="telefono_cliente" class="block mb-1 text-xs font-bold text-gray-700 uppercase">Teléfono (WhatsApp) *</label>
+                    <input type="tel" id="telefono_cliente" required placeholder="Ej: 612 345 678" class="w-full bg-white text-gray-900 border border-gray-300 shadow-sm rounded p-3 focus:border-red-500 focus:outline-none transition-colors">
+                    <p class="mt-1 text-xs text-gray-500 mb-3">Obligatorio para vincular tu foto con tu pedido y avisarte si hace falta</p>
+                    <p id="error_datos_cliente" class="hidden text-xs text-red-600 font-bold mb-3">⚠️ Introduce tu nombre y un teléfono válido antes de continuar.</p>
 
                     <label class="flex items-start gap-2 mb-6 cursor-pointer select-none">
                         <input type="checkbox" id="acepto_whatsapp" class="mt-0.5 w-4 h-4 text-red-600 rounded border-gray-300 focus:ring-red-500 cursor-pointer shrink-0">
@@ -308,13 +309,13 @@
                         </button>
                         <!-- Línea de confianza -->
                         <p class="mt-2.5 text-xs text-gray-500 font-normal text-center">
-                            🔒 Pago seguro con Stripe · Revisamos tu diseño antes de fabricar
+                            🔒 Pago seguro con Square · Revisamos tu diseño antes de fabricar
                         </p>
                         <p id="nota-envio-pagar" class="mt-2 text-xs text-gray-600 text-center leading-relaxed">
                             📦 La fabricamos y la enviamos en 2–3 días laborables.
                         </p>
                         <p class="mt-1.5 text-[11px] text-gray-500 text-center leading-relaxed">
-                            <span data-campana-solo-fases="1,2" class="hidden">La fecha de Reyes es para la Península. </span>Baleares y Canarias: <a href="https://wa.me/34633936692" target="_blank" class="underline hover:text-gray-800">consúltanos el precio y el plazo por WhatsApp</a>.
+                            <span data-campana-solo-fases="1,2" class="hidden">La fecha de Reyes es para la Península. </span>Península gratis · Baleares 5 € · Canarias 20 €.
                         </p>
                         <p class="mt-2.5 text-xs text-gray-500 text-center leading-relaxed">
                             Producto personalizado: no admite devolución por desistimiento. Si llega con algún defecto, te lo solucionamos.
@@ -347,7 +348,7 @@
                         </li>
                         <li class="flex items-start">
                             <span class="text-green-600 mr-2">✔️</span>
-                            <span><strong>Envío Rápido y GRATIS:</strong> Se fabrica y envía en 2 a 3 días laborables (Península). Baleares y Canarias: <a href="https://wa.me/34633936692" target="_blank" class="underline text-gray-900">consúltanos el precio y el plazo por WhatsApp</a>.</span>
+                            <span><strong>Envío Rápido y GRATIS:</strong> Se fabrica y envía en 2 a 3 días laborables (Península). Península gratis · Baleares 5 € · Canarias 20 €.</span>
                         </li>
                     </ul>
                 </div>
@@ -386,7 +387,7 @@
                     </button>
                     <div class="faq-answer hidden pb-4 text-sm sm:text-base text-gray-700 leading-relaxed">
                         La fabricamos y la enviamos en 2–3 días laborables, con envío gratis a la Península.<span id="faq-plazo-campana" class="font-semibold text-gray-900"></span>
-                        <span data-campana-solo-fases="1,2" class="hidden"> La fecha de Reyes es para la Península.</span> Baleares y Canarias: <a href="https://wa.me/34633936692" target="_blank" class="underline text-gray-900 hover:text-red-600">consúltanos el precio y el plazo por WhatsApp</a>.
+                        <span data-campana-solo-fases="1,2" class="hidden"> La fecha de Reyes es para la Península.</span> Península gratis · Baleares 5 € · Canarias 20 €.
                     </div>
                 </div>
                 <!-- FAQ 3 -->
@@ -482,7 +483,7 @@
                         <span class="faq-icon text-xl font-bold text-gray-500 transition-transform duration-200 shrink-0">+</span>
                     </button>
                     <div class="faq-answer hidden pb-4 text-sm sm:text-base text-gray-700 leading-relaxed">
-                        Sí. Baleares y Canarias: <a href="https://wa.me/34633936692" target="_blank" class="underline font-semibold text-gray-900 hover:text-red-600">consúltanos el precio y el plazo por WhatsApp</a>.
+                        Sí. Península gratis, Baleares 5 € y Canarias 20 €. Para consultar el plazo en las islas, <a href="https://wa.me/34633936692" target="_blank" class="underline font-semibold text-gray-900 hover:text-red-600">escríbenos por WhatsApp</a>.
                     </div>
                 </div>
                 <!-- FAQ 12 -->
@@ -492,7 +493,7 @@
                         <span class="faq-icon text-xl font-bold text-gray-500 transition-transform duration-200 shrink-0">+</span>
                     </button>
                     <div class="faq-answer hidden pb-4 text-sm sm:text-base text-gray-700 leading-relaxed">
-                        Con tarjeta, Apple Pay, Klarna y los demás métodos que verás al pagar.
+                        Con tarjeta, Apple Pay y Google Pay.
                     </div>
                 </div>
             </div>
@@ -655,7 +656,7 @@
         </div>
     </footer>
 
-    <!-- Scripts (Carrusel, Tamaños, Cloudinary, Acordeón y Stripe) -->
+    <!-- Scripts (Carrusel, Tamaños, Cloudinary, Acordeón y Square) -->
     <script>
         // Lógica del Slider Visual
         let currentSlide = 0; const totalSlides = 3; const slider = document.getElementById('slider');
@@ -671,18 +672,26 @@
         function nextSlide() { currentSlide = (currentSlide + 1) % totalSlides; goToSlide(currentSlide); }
         function prevSlide() { currentSlide = (currentSlide - 1 + totalSlides) % totalSlides; goToSlide(currentSlide); }
 
-        // Lógica de Selección de Precios y Stripe Links (80 cm seleccionado por defecto)
+        // Lógica de Selección de Precios y Square Links (80 cm seleccionado por defecto)
         const sizeBtns = document.querySelectorAll('.size-btn');
         const priceDisplay = document.getElementById('price_display');
         const btnPriceDisplay = document.getElementById('btn_price_display');
         let selectedSize = '80';
 
-        // ENLACES DE STRIPE (UN ENLACE POR CADA TAMAÑO)
+        // ENLACES DE SQUARE (UN ENLACE POR CADA TAMAÑO)
+        const squareLinks = {
+            '70': 'https://square.link/u/CV8qSkNt',
+            '80': 'https://square.link/u/swbkMlQA',
+            '90': 'https://square.link/u/fkxMrhFN'
+        };
+
+        /* Enlaces anteriores de Stripe (guardados por si hay que volver atrás):
         const stripeLinks = {
             '70': 'https://buy.stripe.com/bJedRa6V5eaF9F07d9ejK01',
             '80': 'https://buy.stripe.com/bJedRabbl3w14kG695ejK03',
             '90': 'https://buy.stripe.com/4gM4gA93dc2x9F08hdejK02'
         };
+        */
 
         sizeBtns.forEach(btn => {
             btn.addEventListener('click', () => {
@@ -711,9 +720,43 @@
             });
         });
 
+        // Validación obligatoria de Nombre y Teléfono
+        const nombreInputEl = document.getElementById('nombre_cliente');
+        const telInputEl = document.getElementById('telefono_cliente');
+        const errorDatosEl = document.getElementById('error_datos_cliente');
+
+        function limpiarErrorDatos() {
+            if (errorDatosEl) errorDatosEl.classList.add('hidden');
+            if (nombreInputEl) nombreInputEl.classList.remove('border-red-500');
+            if (telInputEl) telInputEl.classList.remove('border-red-500');
+        }
+        if (nombreInputEl) nombreInputEl.addEventListener('input', limpiarErrorDatos);
+        if (telInputEl) telInputEl.addEventListener('input', limpiarErrorDatos);
+
+        function validarDatosCliente() {
+            const nombreVal = nombreInputEl ? nombreInputEl.value.trim() : '';
+            const telVal = telInputEl ? telInputEl.value.trim() : '';
+            const digitosTel = telVal.replace(/\D/g, '');
+            if (nombreVal === '' || digitosTel.length < 6) {
+                if (errorDatosEl) errorDatosEl.classList.remove('hidden');
+                if (nombreVal === '' && nombreInputEl) {
+                    nombreInputEl.classList.add('border-red-500');
+                    nombreInputEl.focus();
+                    nombreInputEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                } else if (telInputEl) {
+                    telInputEl.classList.add('border-red-500');
+                    telInputEl.focus();
+                    telInputEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+                return false;
+            }
+            limpiarErrorDatos();
+            return true;
+        }
+
         // Lógica de Cloudinary
         const CLOUDINARY_CLOUD_NAME = 'eno3mepx'; const CLOUDINARY_UPLOAD_PRESET = 'wz0o1bdv'; 
-        let fotoIdParaStripe = '';
+        let fotoIdParaPedido = '';
         let fotoNombreOriginal = '';
         const uploadBtn = document.getElementById('upload_widget');
         const successMessage = document.getElementById('success_message');
@@ -727,7 +770,7 @@
             text: { "es": { "or": "O", "menu": { "files": "Mis Archivos" }, "local": { "browse": "Buscar foto", "dd_title_single": "Arrastra tu foto aquí" } } }
         }, (error, result) => { 
             if (!error && result && result.event === "success") { 
-                fotoIdParaStripe = result.info.public_id.replace(/[^a-zA-Z0-9_-]/g, '-');
+                fotoIdParaPedido = result.info.public_id.replace(/[^a-zA-Z0-9_-]/g, '-');
                 if (result.info.original_filename) {
                     fotoNombreOriginal = result.info.original_filename.replace(/[^a-zA-Z0-9_-]/g, '_');
                 }
@@ -740,12 +783,15 @@
         });
 
         uploadBtn.addEventListener("click", () => {
-            const nombreVal = document.getElementById('nombre_cliente').value.trim();
-            const telInput = document.getElementById('telefono_cliente');
-            const telVal = telInput ? telInput.value.trim() : '';
+            if (!validarDatosCliente()) return;
+
+            const nombreVal = nombreInputEl.value.trim();
+            const telVal = telInputEl.value.trim();
             const checkWhatsapp = document.getElementById('acepto_whatsapp');
             const aceptaWhatsappVal = (checkWhatsapp && checkWhatsapp.checked) ? 'si' : 'no';
             const tamanoVal = selectedSize + 'cm';
+            const nombreLimpio = nombreVal.replace(/[^a-zA-Z0-9]/g, '_') || 'Cliente';
+            const telLimpio = telVal.replace(/[^a-zA-Z0-9]/g, '');
 
             // Etiquetas (tags) para Cloudinary
             let tagsList = ['pedido_web', 'tamano_' + tamanoVal, 'whatsapp_autorizado_' + aceptaWhatsappVal];
@@ -753,15 +799,17 @@
                 tagsList.push('cliente_' + nombreVal.replace(/[^a-zA-Z0-9_-]/g, '_'));
             }
             if (telVal !== '') {
-                tagsList.push('tel_' + telVal.replace(/[^a-zA-Z0-9]/g, ''));
+                tagsList.push('tel_' + telLimpio);
             }
 
             // Metadatos contextuales (context) para Cloudinary
             const contextData = {
-                nombre: nombreVal !== '' ? nombreVal : 'No indicado',
+                nombre: nombreVal.replace(/[|=]/g, ' '),
+                telefono: telVal.replace(/[|=]/g, ' '),
+                vehiculo: 'coche',
                 tamano: tamanoVal,
-                telefono: telVal !== '' ? telVal : 'No indicado',
-                autoriza_whatsapp: aceptaWhatsappVal === 'si' ? 'Si' : 'No'
+                autoriza_whatsapp: aceptaWhatsappVal === 'si' ? 'Si' : 'No',
+                referencia: (nombreLimpio + '__coche__' + tamanoVal + (telLimpio ? '__' + telLimpio : '')).slice(0, 200)
             };
 
             myWidget.update({
@@ -778,13 +826,13 @@
                 if (fotoPendienteCheck.checked) {
                     if (avisoFotoPendiente) avisoFotoPendiente.classList.remove('hidden');
                     if (uploadBtn) uploadBtn.classList.add('hidden');
-                    if (fotoSubidaBanner && fotoIdParaStripe === '') {
+                    if (fotoSubidaBanner && fotoIdParaPedido === '') {
                         fotoSubidaBanner.classList.add('hidden');
                     }
                     if (successMessage) successMessage.classList.remove('hidden');
                 } else {
                     if (avisoFotoPendiente) avisoFotoPendiente.classList.add('hidden');
-                    if (fotoIdParaStripe !== '') {
+                    if (fotoIdParaPedido !== '') {
                         if (fotoSubidaBanner) fotoSubidaBanner.classList.remove('hidden');
                         if (successMessage) successMessage.classList.remove('hidden');
                     } else {
@@ -795,7 +843,7 @@
             });
         }
         
-        // Validación de checkbox y pago con Stripe
+        // Validación de checkbox y pago con Square
         const checkboxEl = document.getElementById('acepto_condiciones');
         if (checkboxEl) {
             checkboxEl.addEventListener('change', () => {
@@ -807,6 +855,8 @@
         }
 
         document.getElementById("checkout_button").addEventListener("click", () => {
+            if (!validarDatosCliente()) return;
+
             const checkbox = document.getElementById('acepto_condiciones');
             const errorMsg = document.getElementById('error_condiciones');
             
@@ -818,18 +868,18 @@
             if (errorMsg) errorMsg.classList.add('hidden');
 
             const esFotoPendiente = fotoPendienteCheck && fotoPendienteCheck.checked;
-            if (fotoIdParaStripe !== '' || esFotoPendiente) {
-                const nombreInput = document.getElementById('nombre_cliente').value.trim();
+            if (fotoIdParaPedido !== '' || esFotoPendiente) {
+                const nombreInput = nombreInputEl.value.trim();
                 let nombreLimpio = nombreInput.replace(/[^a-zA-Z0-9]/g, '_'); 
                 if (nombreLimpio === '') nombreLimpio = 'Cliente';
 
                 let finalRefId = '';
-                if (esFotoPendiente && fotoIdParaStripe === '') {
+                if (esFotoPendiente && fotoIdParaPedido === '') {
                     finalRefId = nombreLimpio + '__Foto_pendiente_por_WhatsApp';
                 } else {
                     let refParts = [nombreLimpio];
                     if (fotoNombreOriginal) refParts.push(fotoNombreOriginal);
-                    refParts.push(fotoIdParaStripe);
+                    refParts.push(fotoIdParaPedido);
                     finalRefId = refParts.join('__');
                 }
                 finalRefId = finalRefId.slice(0, 200);
@@ -839,14 +889,13 @@
                         nombre: nombreInput || 'Cliente',
                         vehiculo: 'coche',
                         tamano: selectedSize + ' cm',
-                        fotoPendiente: esFotoPendiente && fotoIdParaStripe === '',
+                        fotoPendiente: esFotoPendiente && fotoIdParaPedido === '',
                         refId: finalRefId,
                         fecha: new Date().toISOString()
                     }));
                 } catch (e) {}
 
-                const finalStripeLink = stripeLinks[selectedSize];
-                window.location.href = finalStripeLink + '?client_reference_id=' + encodeURIComponent(finalRefId); 
+                window.location.href = squareLinks[selectedSize];
             }
         }, false);
 

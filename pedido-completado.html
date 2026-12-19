@@ -40,7 +40,7 @@
                 ¡Gracias por tu pedido!
             </h1>
             <p class="text-gray-600 text-base mb-6 leading-relaxed">
-                Tu pago se ha completado correctamente. En tu correo electrónico recibirás el recibo de Stripe con los detalles de la compra.
+                Tu pago se ha completado correctamente. En tu correo electrónico recibirás el recibo de Square con los detalles de la compra.
             </p>
 
             <!-- Bloque específico si la foto quedó pendiente por WhatsApp -->
@@ -59,8 +59,8 @@
                         <input type="text" id="pc-nombre" class="w-full bg-white border border-gray-300 rounded p-2.5 text-sm text-gray-900 focus:border-green-600 focus:outline-none">
                     </div>
                     <div>
-                        <label for="pc-numero" class="block text-xs font-bold text-gray-700 uppercase mb-1">Número de pedido</label>
-                        <input type="text" id="pc-numero" placeholder="Ej: cs_live_... o el del correo" class="w-full bg-white border border-gray-300 rounded p-2.5 text-sm text-gray-900 focus:border-green-600 focus:outline-none">
+                        <label for="pc-numero" class="block text-xs font-bold text-gray-700 uppercase mb-1">Número de pedido (opcional)</label>
+                        <input type="text" id="pc-numero" placeholder="Ej: el número de tu correo de Square" class="w-full bg-white border border-gray-300 rounded p-2.5 text-sm text-gray-900 focus:border-green-600 focus:outline-none">
                     </div>
                 </div>
 
@@ -112,8 +112,9 @@
 
             const nombreInicial = params.get('nombre') || (guardado && guardado.nombre) || 'Cliente';
             const vehiculo = params.get('vehiculo') || (guardado && guardado.vehiculo) || 'coche';
-            const sessionId = params.get('session_id') || params.get('pedido') || '';
-            const numeroInicial = sessionId ? sessionId.slice(-10).toUpperCase() : (guardado && guardado.refId ? guardado.refId : '');
+            const tamano = (guardado && guardado.tamano) ? String(guardado.tamano) : '';
+            // Square añade orderId y transactionId a la dirección al volver del pago
+            const numeroInicial = params.get('orderId') || params.get('transactionId') || params.get('pedido') || '';
 
             const bloquePendiente = document.getElementById('bloque-foto-pendiente');
             const bloqueRecibida = document.getElementById('bloque-foto-recibida');
@@ -143,9 +144,10 @@
 
                 function actualizarEnlaceWa() {
                     const n = (inputNombre && inputNombre.value.trim()) ? inputNombre.value.trim() : 'Cliente';
-                    const num = (inputNumero && inputNumero.value.trim()) ? inputNumero.value.trim() : '(ver correo de Stripe)';
+                    const num = inputNumero ? inputNumero.value.trim() : '';
+                    const silueta = 'silueta de ' + (vehiculo === 'moto' ? 'moto' : 'coche') + (tamano ? ' de ' + tamano : '');
                     const sustantivo = vehiculo === 'moto' ? 'de la moto' : 'del coche';
-                    const mensaje = `Hola, soy ${n}. Mi pedido es el ${num}. Os mando la foto ${sustantivo}`;
+                    const mensaje = `Hola, soy ${n}. Acabo de pagar una ${silueta}. Os mando la foto ${sustantivo}.${num ? ' Pedido: ' + num : ''}`;
                     if (btnWa) {
                         btnWa.href = `https://wa.me/34633936692?text=${encodeURIComponent(mensaje)}`;
                     }
