@@ -771,7 +771,7 @@
         const avisoFotoPendiente = document.getElementById('aviso_foto_pendiente');
 
         var myWidget = cloudinary.createUploadWidget({
-            cloudName: CLOUDINARY_CLOUD_NAME, uploadPreset: CLOUDINARY_UPLOAD_PRESET, sources: ['local', 'camera'], multiple: false, language: "es",
+            cloudName: CLOUDINARY_CLOUD_NAME, uploadPreset: CLOUDINARY_UPLOAD_PRESET, sources: ['local'], multiple: false, language: "es",
             styles: { palette: { window: "#111111", sourceBg: "#111111", windowBorder: "#333333", tabIcon: "#FFFFFF", inactiveTabIcon: "#888888", menuIcons: "#FFFFFF", link: "#FFFFFF", action: "#FFFFFF", inProgress: "#444444", complete: "#22c55e", error: "#ef4444", textDark: "#000000", textLight: "#FFFFFF" } },
             text: { "es": { "or": "O", "menu": { "files": "Mis Archivos" }, "local": { "browse": "Buscar foto", "dd_title_single": "Arrastra tu foto aquí" } } }
         }, (error, result) => { 
