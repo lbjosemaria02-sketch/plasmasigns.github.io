@@ -93,7 +93,7 @@ const CAMPANA = {
 
     if (barraMovil) {
       if (fase === 2) {
-        barraMovil.innerHTML = `👑 Pide antes del <span class="text-yellow-400 underline decoration-yellow-400">${reyesLarga}</span> y llega para Reyes ✨`;
+        barraMovil.innerHTML = `👑 Pide antes del <span class="text-yellow-400 underline decoration-yellow-400">${reyesLarga}</span> y llega para Reyes`;
       } else {
         barraMovil.remove();
       }

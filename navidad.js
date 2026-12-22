@@ -21,9 +21,16 @@ document.addEventListener('DOMContentLoaded', () => {
     const hoy = `${parts.find(p => p.type === 'year').value}-${parts.find(p => p.type === 'month').value}-${parts.find(p => p.type === 'day').value}`;
 
     if (hoy <= FECHA_LIMITE_REYES.fechaLimite) {
-        bannerEl.innerHTML = `<span class="mx-2 text-yellow-500/50 hidden md:inline">|</span><span>👑 Pide antes del <span class="text-yellow-400 underline decoration-yellow-400">${FECHA_LIMITE_REYES.textoFecha}</span> y llega para Reyes ✨</span>`;
+        bannerEl.innerHTML = `<span class="mx-2 text-yellow-500/50 hidden md:inline">|</span><span>👑 Pide antes del <span class="text-yellow-400 underline decoration-yellow-400">${FECHA_LIMITE_REYES.textoFecha}</span> y llega para Reyes</span>`;
         bannerEl.classList.remove('hidden');
     } else {
         bannerEl.remove();
     }
+
+    // El menú va justo debajo de la barra superior, ocupe una línea o dos
+    const barra = document.querySelector('body > div.fixed');
+    const menu = document.querySelector('nav');
+    const colocarMenu = () => { if (barra && menu) menu.style.top = `${barra.offsetHeight}px`; };
+    colocarMenu();
+    window.addEventListener('resize', colocarMenu);
 });
