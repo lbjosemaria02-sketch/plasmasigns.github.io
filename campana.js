@@ -1,7 +1,8 @@
 // ============================================================
 // CONFIGURACIÓN DE CAMPAÑA - PLASMA SIGNS
-// Cambia aquí la fecha límite de Reyes (formato AAAA-MM-DD).
-// La fecha es válida hasta las 23:59 de ese día (hora de España: Europe/Madrid).
+// Cambia aquí el último día para pedir en Reyes (formato AAAA-MM-DD) y también en navidad.js.
+// Se puede pedir hasta las 23:59 de ese día (hora de España: Europe/Madrid).
+// Los textos dicen "antes del" día siguiente: con 2026-12-28 se lee "antes del 29 de diciembre".
 // Modo de prueba: añade ?fecha=2026-12-20 (o 2026-12-29) a la URL.
 // ============================================================
 const CAMPANA = {
@@ -51,6 +52,11 @@ const CAMPANA = {
     return `${String(day).padStart(2, "0")}/${String(month).padStart(2, "0")}`;
   }
 
+  function diaSiguiente(fechaStr) {
+    const { year, month, day } = parsearISO(fechaStr);
+    return new Date(Date.UTC(year, month - 1, day + 1)).toISOString().slice(0, 10);
+  }
+
   function obtenerFase(hoyStr) {
     // Fase 2: Campaña de Reyes activa; Fase 3: campaña finalizada
     if (hoyStr <= CAMPANA.reyesLimite) return 2;
@@ -59,8 +65,8 @@ const CAMPANA = {
 
   const hoy = obtenerFechaHoyMadrid();
   const fase = obtenerFase(hoy);
-  const reyesLarga = formatearFechaLarga(CAMPANA.reyesLimite);
-  const reyesCorta = formatearFechaCorta(CAMPANA.reyesLimite);
+  const reyesLarga = formatearFechaLarga(diaSiguiente(CAMPANA.reyesLimite));
+  const reyesCorta = formatearFechaCorta(diaSiguiente(CAMPANA.reyesLimite));
   const fechaLimiteFase = fase === 2 ? reyesLarga : "";
 
   window.PLASMA_CAMPANA = {
@@ -115,7 +121,7 @@ const CAMPANA = {
       if (fase === 2) {
         bloqueRegaloEl.textContent = `🎁 ¿Para tu novio, tu padre o tu hijo? Mándanos una foto de su ${vehiculo} y te llega lista para regalar en Reyes.`;
       } else {
-        bloqueRegaloEl.textContent = `🎁 ¿Para tu novio, tu padre o tu hijo? Mándanos una foto de su ${vehiculo} y en 2–3 días laborables la tienes en casa.`;
+        bloqueRegaloEl.textContent = `🎁 ¿Para tu novio, tu padre o tu hijo? Mándanos una foto de su ${vehiculo}: la fabricamos y te la enviamos en 2–5 días laborables.`;
       }
     }
 
@@ -135,9 +141,9 @@ const CAMPANA = {
     const notaEnvioPagarEl = document.getElementById("nota-envio-pagar");
     if (notaEnvioPagarEl) {
       if (fase === 2) {
-        notaEnvioPagarEl.innerHTML = `📦 La fabricamos y la enviamos en 2–3 días laborables. <span class="block sm:inline font-semibold text-gray-700 mt-0.5 sm:mt-0">👑 Pide antes del ${reyesLarga} y llega para Reyes.</span>`;
+        notaEnvioPagarEl.innerHTML = `📦 La fabricamos y la enviamos en 2–5 días laborables. <span class="block sm:inline font-semibold text-gray-700 mt-0.5 sm:mt-0">👑 Pide antes del ${reyesLarga} y llega para Reyes.</span>`;
       } else {
-        notaEnvioPagarEl.textContent = "📦 La fabricamos y la enviamos en 2–3 días laborables.";
+        notaEnvioPagarEl.textContent = "📦 La fabricamos y la enviamos en 2–5 días laborables.";
       }
     }
 
@@ -162,7 +168,7 @@ const CAMPANA = {
             const extra = fase === 2
               ? ` Si pides antes del ${reyesLarga}, llega para Reyes. La fecha de Reyes es para la Península.`
               : "";
-            itemTiempo.acceptedAnswer.text = `La fabricamos y la enviamos en 2–3 días laborables, con envío gratis a la Península.${extra} Baleares y Canarias: consúltanos el precio y el plazo por WhatsApp.`;
+            itemTiempo.acceptedAnswer.text = `La fabricamos y la enviamos en 2–5 días laborables, con envío gratis a la Península.${extra} Península gratis · Baleares 5 € · Canarias 20 €.`;
             faqJsonEl.textContent = JSON.stringify(schema, null, 2);
           }
         }

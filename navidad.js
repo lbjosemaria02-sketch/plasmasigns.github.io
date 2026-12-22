@@ -1,10 +1,11 @@
 // ============================================================
 // CONFIGURACIÓN DE CAMPAÑA DE REYES (Páginas legales) - PLASMA SIGNS
-// Cambia la fecha límite aquí también si cambias reyesLimite en campana.js
+// Si cambias reyesLimite en campana.js, cambia también aquí fechaLimite (último día para pedir)
+// y textoFecha (el día siguiente, porque el texto dice "antes del")
 // ============================================================
 const FECHA_LIMITE_REYES = {
     fechaLimite: '2026-12-28',
-    textoFecha: '28 de diciembre'
+    textoFecha: '29 de diciembre'
 };
 
 document.addEventListener('DOMContentLoaded', () => {
