@@ -119,9 +119,9 @@ const CAMPANA = {
     if (bloqueRegaloEl) {
       const vehiculo = bloqueRegaloEl.dataset.vehiculo === "moto" ? "moto" : "coche";
       if (fase === 2) {
-        bloqueRegaloEl.textContent = `🎁 ¿Para tu novio, tu padre o tu hijo? Mándanos una foto de su ${vehiculo} y te llega lista para regalar en Reyes.`;
+        bloqueRegaloEl.textContent = `🎁 ¿Es un regalo? Nos vale una foto de su ${vehiculo}. Pide antes del ${reyesLarga} y llega para Reyes.`;
       } else {
-        bloqueRegaloEl.textContent = `🎁 ¿Para tu novio, tu padre o tu hijo? Mándanos una foto de su ${vehiculo}: la fabricamos y te la enviamos en 2–5 días laborables.`;
+        bloqueRegaloEl.textContent = `🎁 ¿Es un regalo? Nos vale una foto de su ${vehiculo}. La fabricamos y la enviamos en 2–5 días laborables.`;
       }
     }
 
@@ -168,7 +168,7 @@ const CAMPANA = {
             const extra = fase === 2
               ? ` Si pides antes del ${reyesLarga}, llega para Reyes. La fecha de Reyes es para la Península.`
               : "";
-            itemTiempo.acceptedAnswer.text = `La fabricamos y la enviamos en 2–5 días laborables, con envío gratis a la Península.${extra} Península gratis · Baleares 5 € · Canarias 20 €.`;
+            itemTiempo.acceptedAnswer.text = `La fabricamos y la enviamos en 2–5 días laborables, con envío gratis a la Península.${extra} Si vives en las islas, pregúntanos el plazo por WhatsApp.`;
             faqJsonEl.textContent = JSON.stringify(schema, null, 2);
           }
         }
