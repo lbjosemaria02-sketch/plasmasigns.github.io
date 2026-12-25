@@ -4,7 +4,7 @@
 // Si algo no carga, la página se queda con el botón de siempre, que lleva a Square.
 (function () {
     const CONFIG = {
-        activo: false,      // true = se paga dentro de la página. Con false, el botón de siempre.
+        activo: true,       // true = se paga dentro de la página. Con false, el botón de siempre.
         servidor: 'https://pago.lbjosemaria02.workers.dev', // Dirección del servidor de cobro
         appId: 'sq0idp-sTzj3zmX7iE8kR-evTsA2w', // ID público de la aplicación de Square
         localId: 'LT024X1NBAQ4H'
