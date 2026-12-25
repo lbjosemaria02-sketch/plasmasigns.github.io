@@ -284,22 +284,30 @@
 
     <!-- Detalles del Producto -->
     <div class="py-8 lg:py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
             
             <!-- Izquierda: Slider de Imágenes + Características en Desktop -->
-            <div class="flex flex-col gap-8">
+            <div class="lg:col-span-7 min-w-0 flex flex-col gap-5 lg:gap-8">
+                <div class="grid grid-cols-2 gap-1 sm:gap-3 -mx-4 sm:mx-0">
+                    <figure>
+                        <div class="relative">
+                            <picture><source media="(max-width: 639px)" srcset="imagenes-web/golf_foto_movil.webp" width="600" height="450"><img src="imagenes-web/golf_foto_compra.webp" width="900" height="675" fetchpriority="high" alt="Foto de un Volkswagen Golf GTI aparcado en la calle" class="w-full h-auto sm:rounded-lg"></picture>
+                            <span class="absolute z-10 top-1/2 right-0 -translate-y-1/2 translate-x-[calc(50%+2px)] sm:translate-x-[calc(50%+6px)] flex items-center justify-center w-10 h-10 sm:w-14 sm:h-14 rounded-full bg-yellow-400 text-tinta ring-[3px] sm:ring-4 ring-white"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="w-6 h-6 sm:w-9 sm:h-9"><path d="M4 12h15M13 5.5 19.5 12 13 18.5"/></svg></span>
+                        </div>
+                        <figcaption class="mt-2.5 sm:mt-3 text-center font-bold text-tinta text-[0.95rem] sm:text-lg">Nos mandas esta foto</figcaption>
+                    </figure>
+                    <figure>
+                        <div class="relative">
+                            <picture><source media="(max-width: 639px)" srcset="imagenes-web/golf_cartel_movil.webp" width="600" height="450"><img src="imagenes-web/golf_cartel_compra.webp" width="900" height="675" fetchpriority="high" alt="Silueta del mismo Golf GTI colgada en la pared" class="w-full h-auto sm:rounded-lg"></picture>
+                        </div>
+                        <figcaption class="mt-2.5 sm:mt-3 text-center font-bold text-tinta text-[0.95rem] sm:text-lg">Te llega esta silueta</figcaption>
+                    </figure>
+                </div>
                 <div class="-mx-4 sm:-mx-6 px-4 sm:px-6 lg:mx-0 lg:px-0 flex lg:grid lg:grid-cols-2 gap-3 lg:gap-4 overflow-x-auto lg:overflow-visible snap-x snap-mandatory">
-                    <div class="relative shrink-0 snap-center w-[86%] lg:w-auto overflow-hidden rounded-lg bg-pared aspect-[4/5] lg:aspect-auto lg:col-span-2 flex flex-col justify-between">
-                        <img src="imagenes-web/golf_en_pared.webp" srcset="imagenes-web/golf_en_pared_movil.webp 760w, imagenes-web/golf_en_pared.webp 1400w" sizes="(min-width: 1024px) 600px, 86vw" width="1400" height="931" fetchpriority="high" alt="Silueta de un Volkswagen Golf GTI colgada en una pared blanca" class="w-full h-auto">
-                        <figure class="-mt-6 lg:-mt-6 p-3 pt-0 sm:p-6 sm:pt-0 flex items-end gap-3 sm:gap-5">
-                            <img src="imagenes-web/golf_antes.webp" srcset="imagenes-web/golf_antes_movil.webp 720w, imagenes-web/golf_antes.webp 1028w" sizes="(min-width: 1024px) 330px, 54vw" width="720" height="540" alt="Foto del mismo Golf GTI aparcado en la calle" class="w-[62%] lg:w-[58%] h-auto border-4 border-white shadow-md">
-                            <figcaption class="pb-1 text-sm sm:text-lg leading-snug text-gray-700">La foto que nos mandaron</figcaption>
-                        </figure>
-                    </div>
-                    <div class="relative shrink-0 snap-center w-[86%] lg:w-auto overflow-hidden rounded-lg bg-pared aspect-[4/5] lg:aspect-square"><img src="imagenes-web/silueta_bmw_nombre_detalle.webp" loading="lazy" width="900" height="1200" alt="Silueta de un BMW con el nombre Adrián en la matrícula" class="w-full h-full object-cover"></div>
-                    <div class="relative shrink-0 snap-center w-[86%] lg:w-auto overflow-hidden rounded-lg bg-pared aspect-[4/5] lg:aspect-square"><img src="imagenes-web/silueta_4x4_en_la_mano.webp" loading="lazy" width="1200" height="1600" alt="Una persona sujeta la silueta de un 4x4" class="w-full h-full object-cover"></div>
-                    <div class="relative shrink-0 snap-center w-[86%] lg:w-auto overflow-hidden rounded-lg bg-pared aspect-[4/5] lg:aspect-square"><img src="imagenes-web/silueta_porsche_911_estanteria.webp" loading="lazy" width="1200" height="776" alt="Silueta de un Porsche 911 sobre una estantería" class="w-full h-full object-cover"></div>
-                    <div class="relative shrink-0 snap-center w-[86%] lg:w-auto overflow-hidden rounded-lg bg-pared aspect-[4/5] lg:aspect-square"><img src="imagenes-web/silueta_en_plastico_de_burbujas.webp" loading="lazy" width="900" height="1204" alt="Silueta terminada, con la tarjeta de la tienda, lista para embalar" class="w-full h-full object-cover"></div>
+                    <div class="relative shrink-0 snap-start scroll-ml-4 sm:scroll-ml-6 w-[40%] lg:w-auto overflow-hidden rounded-lg bg-pared aspect-square"><img src="imagenes-web/silueta_bmw_nombre_detalle.webp" loading="lazy" width="900" height="1200" alt="Silueta de un BMW con el nombre Adrián en la matrícula" class="w-full h-full object-cover"></div>
+                    <div class="relative shrink-0 snap-start scroll-ml-4 sm:scroll-ml-6 w-[40%] lg:w-auto overflow-hidden rounded-lg bg-pared aspect-square"><img src="imagenes-web/silueta_4x4_en_la_mano.webp" loading="lazy" width="1200" height="1600" alt="Una persona sujeta la silueta de un 4x4" class="w-full h-full object-cover"></div>
+                    <div class="relative shrink-0 snap-start scroll-ml-4 sm:scroll-ml-6 w-[40%] lg:w-auto overflow-hidden rounded-lg bg-pared aspect-square"><img src="imagenes-web/silueta_porsche_911_estanteria.webp" loading="lazy" width="1200" height="776" alt="Silueta de un Porsche 911 sobre una estantería" class="w-full h-full object-cover"></div>
+                    <div class="relative shrink-0 snap-start scroll-ml-4 sm:scroll-ml-6 w-[40%] lg:w-auto overflow-hidden rounded-lg bg-pared aspect-square"><img src="imagenes-web/silueta_en_plastico_de_burbujas.webp" loading="lazy" width="900" height="1204" alt="Silueta terminada, con la tarjeta de la tienda, lista para embalar" class="w-full h-full object-cover"></div>
                 </div>
 
                 <!-- Detalles en escritorio -->
@@ -315,7 +323,7 @@
             </div>
 
             <!-- Derecha: Título, Bloque Regalo y Zona de Compra -->
-            <div class="flex flex-col">
+            <div class="lg:col-span-5 min-w-0 flex flex-col">
                 <h1 class="font-titulo font-bold text-[1.85rem] leading-[1.1] sm:text-5xl tracking-tight text-balance text-tinta mb-3">Silueta personalizada de tu coche</h1>
                 <div class="mb-3">
                     <a href="#opiniones-clientes" class="inline-flex items-center gap-1.5 text-sm font-medium text-gray-600 hover:text-gray-600 transition-colors cursor-pointer group">

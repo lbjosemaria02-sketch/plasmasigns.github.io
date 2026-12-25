@@ -64,20 +64,28 @@
 
     <!-- Portada -->
     <section class="bg-pared">
-        <div class="max-w-7xl mx-auto px-5 lg:px-8 pt-7 pb-10 lg:py-16 grid gap-y-6 lg:grid-cols-12 lg:gap-x-12 items-center">
-            <h1 class="lg:col-span-5 lg:self-end font-titulo font-bold text-[1.85rem] leading-[1.1] sm:text-5xl lg:text-[3.1rem] tracking-tight text-tinta text-balance tracking-tight">Convertimos tu coche o tu moto en una silueta para la pared</h1>
-            <div class="relative lg:col-span-7 lg:row-span-2 lg:col-start-6 lg:row-start-1 pb-14 sm:pb-24">
-                <img src="imagenes-web/golf_en_pared.webp" srcset="imagenes-web/golf_en_pared_movil.webp 760w, imagenes-web/golf_en_pared.webp 1400w" sizes="(min-width: 1024px) 700px, 100vw" width="1400" height="931" fetchpriority="high" alt="Silueta de un Volkswagen Golf GTI colgada en una pared blanca" class="w-full h-auto">
-                <figure class="absolute left-0 bottom-0 flex items-end gap-3 sm:gap-4">
-                    <img src="imagenes-web/golf_antes_movil.webp" width="720" height="540" alt="Foto del mismo Golf GTI aparcado en la calle" class="w-28 sm:w-52 h-auto border-4 sm:border-[6px] border-white shadow-md">
-                    <figcaption class="pb-1 text-sm text-gray-600">La foto que nos mandaron</figcaption>
+        <div class="max-w-7xl mx-auto px-5 lg:px-8 pt-7 pb-10 lg:pt-9 lg:pb-14 grid gap-y-6 lg:gap-y-7 lg:grid-cols-12 lg:gap-x-12 items-center">
+            <h1 class="lg:col-span-8 font-titulo font-bold text-[1.85rem] leading-[1.1] sm:text-5xl lg:text-[2.7rem] tracking-tight text-tinta text-balance">Convertimos tu coche o tu moto en una silueta para la pared</h1>
+            <div class="grid grid-cols-2 gap-1 sm:gap-4 -mx-5 sm:mx-0 lg:col-span-12 lg:row-start-2">
+                <figure>
+                    <div class="relative">
+                        <picture><source media="(max-width: 639px)" srcset="imagenes-web/golf_foto_movil.webp" width="600" height="450"><img src="imagenes-web/golf_foto.webp" width="1000" height="667" fetchpriority="high" alt="Foto de un Volkswagen Golf GTI aparcado en la calle" class="w-full h-auto sm:rounded-lg"></picture>
+                        <span class="absolute z-10 top-1/2 right-0 -translate-y-1/2 translate-x-[calc(50%+2px)] sm:translate-x-[calc(50%+8px)] flex items-center justify-center w-10 h-10 sm:w-20 sm:h-20 rounded-full bg-yellow-400 text-tinta ring-[3px] sm:ring-[6px] ring-white"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="w-6 h-6 sm:w-12 sm:h-12"><path d="M4 12h15M13 5.5 19.5 12 13 18.5"/></svg></span>
+                    </div>
+                    <figcaption class="mt-2.5 sm:mt-4 text-center font-bold text-tinta text-[0.95rem] sm:text-2xl">Nos mandas esta foto</figcaption>
+                </figure>
+                <figure>
+                    <div class="relative">
+                        <picture><source media="(max-width: 639px)" srcset="imagenes-web/golf_cartel_movil.webp" width="600" height="450"><img src="imagenes-web/golf_cartel.webp" width="1000" height="667" fetchpriority="high" alt="Silueta del mismo Golf GTI colgada en la pared" class="w-full h-auto sm:rounded-lg"></picture>
+                    </div>
+                    <figcaption class="mt-2.5 sm:mt-4 text-center font-bold text-tinta text-[0.95rem] sm:text-2xl">Te llega esta silueta</figcaption>
                 </figure>
             </div>
-            <div class="lg:col-span-5 lg:self-start">
-                <p class="text-lg sm:text-xl text-gray-700">Nos mandas una foto y te llega lista para colgar. <strong class="text-tinta">Desde 49,99 €</strong>, con envío gratis a la Península.</p>
-                <div class="mt-5 grid grid-cols-2 gap-3 max-w-md">
-                    <a href="coche.html" class="flex items-center justify-center px-3 py-4 text-center bg-yellow-400 hover:bg-yellow-300 text-tinta font-bold rounded-md transition-colors">Tu coche</a>
-                    <a href="moto.html" class="flex items-center justify-center px-3 py-4 text-center font-bold rounded-md border-2 border-tinta text-tinta hover:bg-white transition-colors">Tu moto</a>
+            <div class="lg:col-span-4 lg:col-start-9 lg:row-start-1">
+                <p class="text-lg text-gray-700">Lista para colgar. <strong class="text-tinta">Desde 49,99 €</strong>, con envío gratis a la Península.</p>
+                <div class="mt-4 grid grid-cols-2 gap-3 max-w-md">
+                    <a href="coche.html" class="flex items-center justify-center px-3 py-4 lg:py-3.5 text-center bg-yellow-400 hover:bg-yellow-300 text-tinta font-bold rounded-md transition-colors">Tu coche</a>
+                    <a href="moto.html" class="flex items-center justify-center px-3 py-4 lg:py-3.5 text-center font-bold rounded-md border-2 border-tinta text-tinta hover:bg-white transition-colors">Tu moto</a>
                 </div>
             </div>
         </div>
