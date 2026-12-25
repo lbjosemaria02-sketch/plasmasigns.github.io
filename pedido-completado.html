@@ -5,28 +5,39 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pedido Completado | PLASMA SIGNS</title>
     <meta name="robots" content="noindex">
-    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="preload" href="fuentes/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="estilos.css">
 </head>
 <body class="bg-gray-50 text-gray-900 font-sans antialiased flex flex-col min-h-screen">
 
-    <!-- Cabecera fija superior -->
+    <!-- Cabecera fija -->
     <header class="sticky top-0 z-30 w-full shadow-lg">
-        <div class="bg-slate-900 text-yellow-500 text-center py-2 px-3 text-xs md:text-sm font-bold uppercase tracking-wider border-b border-yellow-500/20">
-            <div class="max-w-7xl mx-auto flex flex-col sm:flex-row flex-wrap items-center justify-center gap-x-2 gap-y-0.5 leading-snug">
-                <span>🚚 ENVÍO GRATIS A TODA LA PENÍNSULA</span>
-                <span id="barra-fase-texto-desktop" class="hidden sm:inline-flex items-center"></span>
-                <span id="barra-fase-texto-movil" class="sm:hidden text-white transition-opacity duration-500 text-[11px] font-semibold"></span>
+        <!-- Barra superior -->
+        <div class="bg-neutral-900 text-white py-2 px-3 text-xs md:text-sm font-medium">
+            <div class="max-w-7xl mx-auto flex items-center justify-center gap-x-4 md:gap-x-10 leading-snug whitespace-nowrap">
+                <span class="flex items-center gap-1.5"><span class="text-yellow-400"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7z"/><circle cx="7.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></svg></span>Envío gratis a la Península</span>
+                <span class="flex items-center gap-1.5"><span class="text-yellow-400"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>En 2–5 días laborables</span>
+                <span class="hidden md:flex items-center gap-1.5"><span class="text-yellow-400"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>Pago seguro</span>
             </div>
         </div>
+
+        <!-- Navegación -->
         <nav class="bg-black border-b border-gray-800">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="flex justify-between h-20 items-center">
-                    <a href="index.html" class="flex-shrink-0 flex items-center justify-center w-full md:w-auto h-full py-2 hover:opacity-80 transition-opacity">
-                        <img src="imagenes-web/Logo plasma signs.png" alt="PLASMA SIGNS" class="h-12 md:h-14 object-contain">
+                <div class="flex justify-between h-16 md:h-20 items-center">
+                    <a href="index.html" class="shrink-0 flex items-center hover:opacity-80 transition-opacity">
+                        <img src="imagenes-web/logo_plasma_signs.png" width="478" height="207" alt="PLASMA SIGNS" class="h-9 md:h-11 w-auto">
                     </a>
-                    <div class="hidden md:flex space-x-8">
-                        <a href="index.html" class="text-gray-300 hover:text-white px-3 py-2 text-sm font-medium uppercase tracking-wider">Volver al Inicio</a>
+                    <div class="flex items-center gap-2 lg:gap-6">
+                      <div class="hidden md:flex items-center gap-2 lg:gap-6">
+                        <a href="index.html" class="text-gray-300 hover:text-white px-2 py-2 text-sm font-medium transition-colors">Inicio</a>
+                        <a href="coche.html" class="text-gray-300 hover:text-white px-2 py-2 text-sm font-medium transition-colors">Coche</a>
+                        <a href="moto.html" class="text-gray-300 hover:text-white px-2 py-2 text-sm font-medium transition-colors">Moto</a>
+                        <a href="index.html#como-se-cuelga" class="text-gray-300 hover:text-white px-2 py-2 text-sm font-medium transition-colors">Cómo se cuelga</a>
+                      </div>
+                        <a href="index.html#productos" class="px-5 py-2.5 bg-yellow-400 hover:bg-yellow-300 text-black text-sm font-bold rounded-sm transition-colors">Pedir</a>
                     </div>
                 </div>
             </div>
@@ -38,7 +49,7 @@
             <div class="w-16 h-16 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-5 text-3xl">
                 ✅
             </div>
-            <h1 class="text-2xl sm:text-3xl font-extrabold text-gray-900 uppercase tracking-wide mb-3">
+            <h1 class="text-3xl sm:text-3xl font-titulo font-bold text-balance text-gray-900 uppercase tracking-wide mb-3">
                 ¡Gracias por tu pedido!
             </h1>
             <p class="text-gray-600 text-base mb-6 leading-relaxed">
@@ -47,8 +58,8 @@
 
             <!-- Bloque específico si la foto quedó pendiente por WhatsApp -->
             <div id="bloque-foto-pendiente" class="hidden bg-green-50 border-2 border-green-500 rounded-xl p-6 mb-6 text-left">
-                <h2 class="text-lg sm:text-xl font-extrabold text-gray-900 mb-2">
-                    📸 Último paso: mándanos la foto por WhatsApp
+                <h2 class="text-lg sm:text-xl font-titulo font-bold text-balance text-gray-900 mb-2">
+                    Último paso: mándanos la foto por WhatsApp
                 </h2>
                 <p class="text-sm text-gray-700 leading-relaxed mb-3">
                     Como elegiste enviarnos la foto después de pagar, solo tienes que pulsar el botón verde de abajo y adjuntar la foto de <span id="texto-vehiculo-foto">tu coche</span> (vale del móvil o de redes, mientras se vea entero).
@@ -88,18 +99,16 @@
 
     <footer class="bg-black py-10 border-t border-gray-900">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center">
-            <img src="imagenes-web/Logo plasma signs.png" alt="PLASMA SIGNS" class="h-12 opacity-90 mb-4">
+            <img loading="lazy" src="imagenes-web/logo_plasma_signs.png" width="478" height="207" alt="PLASMA SIGNS" class="h-14 w-auto mb-4">
             <div class="flex flex-wrap justify-center gap-4 md:gap-8 text-xs text-gray-400 mb-4 font-medium">
                 <a href="aviso-legal.html" class="hover:text-white transition-colors">Aviso Legal</a>
                 <a href="privacidad.html" class="hover:text-white transition-colors">Política de Privacidad</a>
                 <a href="cookies.html" class="hover:text-white transition-colors">Política de Cookies</a>
                 <a href="condiciones.html" class="hover:text-white transition-colors">Condiciones de Venta</a>
             </div>
-            <p class="text-gray-600 text-sm">&copy; 2026 PLASMA SIGNS. Todos los derechos reservados.</p>
+            <p class="text-gray-400 text-sm text-center">&copy; 2026 PLASMA SIGNS. Todos los derechos reservados.</p>
         </div>
     </footer>
-
-    <script src="campana.js"></script>
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             const params = new URLSearchParams(window.location.search);
