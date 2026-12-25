@@ -17,8 +17,8 @@
     const PROVINCIAS = ['', 'Álava', 'Albacete', 'Alicante', 'Almería', 'Ávila', 'Badajoz', 'Baleares', 'Barcelona', 'Burgos', 'Cáceres', 'Cádiz', 'Castellón', 'Ciudad Real', 'Córdoba', 'A Coruña', 'Cuenca', 'Girona', 'Granada', 'Guadalajara', 'Gipuzkoa', 'Huelva', 'Huesca', 'Jaén', 'León', 'Lleida', 'La Rioja', 'Lugo', 'Madrid', 'Málaga', 'Murcia', 'Navarra', 'Ourense', 'Asturias', 'Palencia', 'Las Palmas', 'Pontevedra', 'Salamanca', 'Santa Cruz de Tenerife', 'Cantabria', 'Segovia', 'Sevilla', 'Soria', 'Tarragona', 'Teruel', 'Toledo', 'Valencia', 'Valladolid', 'Bizkaia', 'Zamora', 'Zaragoza'];
     const WHATSAPP = 'https://wa.me/34633936692?text=' + encodeURIComponent('Hola, tengo un problema al pagar en la web');
 
-    const CAMPO = 'w-full bg-white text-gray-900 border border-gray-300 shadow-sm rounded p-3 focus:border-black focus:outline-none transition-colors';
-    const ETIQUETA = 'block mb-1 text-xs font-bold text-gray-700 uppercase';
+    const CAMPO = 'w-full bg-white text-gray-900 border border-gray-300 rounded-md p-3 focus:border-black focus:outline-none transition-colors';
+    const ETIQUETA = 'block mb-1 text-sm font-semibold text-gray-800';
     const ERROR = 'hidden mt-1 text-xs text-red-600 font-bold';
 
     const $ = (id) => document.getElementById(id);
@@ -39,7 +39,7 @@
         </div>
         <div class="grid grid-cols-5 gap-3 text-left">
             <div class="col-span-2">
-                <label for="cp_cliente" class="${ETIQUETA}">Cód. postal</label>
+                <label for="cp_cliente" class="${ETIQUETA}">Código postal</label>
                 <input type="text" id="cp_cliente" autocomplete="postal-code" inputmode="numeric" maxlength="5" placeholder="28001" class="${CAMPO}">
             </div>
             <div class="col-span-3">
@@ -49,16 +49,16 @@
         </div>
         <p id="error_cp" class="${ERROR} text-left"></p>
         <p id="error_ciudad" class="${ERROR} text-left">Escribe la localidad.</p>
-        <div class="my-5 rounded border border-gray-200 bg-gray-50 p-4 text-left text-sm text-gray-700">
+        <div class="my-5 rounded-md bg-pared p-4 text-left text-gray-700">
             <div class="flex justify-between gap-4"><span id="resumen_producto"></span><span id="resumen_precio" class="whitespace-nowrap"></span></div>
             <div class="mt-1 flex justify-between gap-4"><span id="resumen_zona">Envío</span><span id="resumen_envio" class="whitespace-nowrap"></span></div>
             <div id="resumen_linea_cupon" class="hidden mt-1 flex justify-between gap-4 text-green-700"><span id="resumen_cupon"></span><span id="resumen_descuento" class="whitespace-nowrap"></span></div>
-            <div class="mt-2 flex justify-between gap-4 border-t border-gray-200 pt-2 text-lg font-extrabold text-gray-900"><span>Total</span><span id="resumen_total" class="whitespace-nowrap"></span></div>
+            <div class="mt-2 flex justify-between gap-4 border-t border-gray-300 pt-2 text-xl font-bold text-tinta"><span>Total</span><span id="resumen_total" class="whitespace-nowrap"></span></div>
             <button type="button" id="abrir_cupon" class="mt-2 text-xs underline text-gray-600 hover:text-gray-900">¿Tienes un cupón?</button>
             <div id="caja_cupon" class="hidden mt-2">
                 <div class="flex gap-2">
                     <input type="text" id="cupon_cliente" aria-label="Cupón" autocomplete="off" autocapitalize="characters" maxlength="30" class="min-w-0 flex-1 bg-white text-gray-900 border border-gray-300 rounded p-2 uppercase focus:border-black focus:outline-none">
-                    <button type="button" id="aplicar_cupon" class="px-4 bg-black text-white text-sm font-bold rounded hover:bg-gray-800 transition-colors">Aplicar</button>
+                    <button type="button" id="aplicar_cupon" class="px-4 bg-tinta text-white text-sm font-bold rounded-md hover:bg-gray-700 transition-colors">Aplicar</button>
                 </div>
                 <p id="error_cupon" class="${ERROR}"></p>
             </div>
@@ -73,7 +73,7 @@
                 <div class="my-4 flex items-center gap-3 text-xs text-gray-500"><span class="h-px flex-1 bg-gray-200"></span>o con tarjeta<span class="h-px flex-1 bg-gray-200"></span></div>
             </div>
             <div id="campo_tarjeta" class="text-left"></div>
-            <button type="button" id="boton_pagar" class="w-full py-4 bg-yellow-400 text-black text-lg font-extrabold rounded-sm hover:bg-yellow-300 transition-colors shadow-lg">Pagar <span id="boton_pagar_total"></span></button>
+            <button type="button" id="boton_pagar" class="w-full py-4 bg-yellow-400 hover:bg-yellow-300 text-tinta text-lg font-bold rounded-md transition-colors">Pagar <span id="boton_pagar_total"></span></button>
         </div>
         <p id="aviso_pago" role="alert" class="hidden mt-3 rounded border border-red-200 bg-red-50 p-3 text-left text-sm font-semibold text-red-700"></p>
         <p id="otra_forma" class="hidden mt-3 text-sm text-gray-700">También puedes <button type="button" id="ir_a_square" class="font-bold underline">pagar en la página de Square</button>.</p>`;
@@ -375,7 +375,7 @@
                 style: {
                     input: { fontSize: '16px', color: '#111827' },
                     'input::placeholder': { color: '#6b7280' },
-                    '.input-container': { borderColor: '#d1d5db', borderRadius: '4px' },
+                    '.input-container': { borderColor: '#d1d5db', borderRadius: '6px' },
                     '.input-container.is-focus': { borderColor: '#000000' },
                     '.input-container.is-error': { borderColor: '#dc2626' }
                 }

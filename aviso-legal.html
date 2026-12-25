@@ -16,47 +16,33 @@
     <meta property="og:description" content="Datos del titular de plasmasigns.es, condiciones de uso de la web y propiedad intelectual.">
     <meta property="og:url" content="https://plasmasigns.es/aviso-legal.html">
     <meta property="og:image" content="https://plasmasigns.es/imagenes-web/compartir_silueta.jpg">
-    <link rel="preload" href="fuentes/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fuentes/archivo-titulos.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="estilos.css">
 </head>
-<body class="bg-gray-50 text-gray-900 font-sans antialiased flex flex-col min-h-screen">
+<body class="bg-white text-gray-900 font-sans antialiased flex flex-col min-h-screen">
 
     <!-- Cabecera fija -->
-    <header class="sticky top-0 z-30 w-full shadow-lg">
-        <!-- Barra superior -->
-        <div class="bg-neutral-900 text-white py-2 px-3 text-xs md:text-sm font-medium">
-            <div class="max-w-7xl mx-auto flex items-center justify-center gap-x-4 md:gap-x-10 leading-snug whitespace-nowrap">
-                <span class="flex items-center gap-1.5"><span class="text-yellow-400"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7z"/><circle cx="7.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></svg></span>Envío gratis a la Península</span>
-                <span class="flex items-center gap-1.5"><span class="text-yellow-400"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>En 2–5 días laborables</span>
-                <span class="hidden md:flex items-center gap-1.5"><span class="text-yellow-400"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>Pago seguro</span>
-            </div>
-        </div>
-
-        <!-- Navegación -->
-        <nav class="bg-black border-b border-gray-800">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="flex justify-between h-16 md:h-20 items-center">
-                    <a href="index.html" class="shrink-0 flex items-center hover:opacity-80 transition-opacity">
-                        <img src="imagenes-web/logo_plasma_signs.png" width="478" height="207" alt="PLASMA SIGNS" class="h-9 md:h-11 w-auto">
-                    </a>
-                    <div class="flex items-center gap-2 lg:gap-6">
-                      <div class="hidden md:flex items-center gap-2 lg:gap-6">
-                        <a href="index.html" class="text-gray-300 hover:text-white px-2 py-2 text-sm font-medium transition-colors">Inicio</a>
-                        <a href="coche.html" class="text-gray-300 hover:text-white px-2 py-2 text-sm font-medium transition-colors">Coche</a>
-                        <a href="moto.html" class="text-gray-300 hover:text-white px-2 py-2 text-sm font-medium transition-colors">Moto</a>
-                        <a href="index.html#como-se-cuelga" class="text-gray-300 hover:text-white px-2 py-2 text-sm font-medium transition-colors">Cómo se cuelga</a>
-                      </div>
-                        <a href="index.html#productos" class="px-5 py-2.5 bg-yellow-400 hover:bg-yellow-300 text-black text-sm font-bold rounded-sm transition-colors">Pedir</a>
-                    </div>
+    <header class="sticky top-0 z-30 w-full bg-white border-b border-gray-200">
+        <p class="bg-pared px-3 py-1.5 text-center text-xs md:text-sm text-gray-700">Envío gratis a la Península <span class="mx-1.5 text-gray-400" aria-hidden="true">|</span> En 2–5 días laborables</p>
+        <nav class="max-w-7xl mx-auto px-5 lg:px-8 flex h-16 items-center justify-between">
+            <a href="index.html" class="shrink-0"><img src="imagenes-web/logo_plasma_signs_negro.png" width="478" height="207" alt="PLASMA SIGNS" class="h-8 md:h-9 w-auto"></a>
+            <div class="flex items-center gap-7">
+                <div class="hidden md:flex items-center gap-7 text-[15px] font-medium text-gray-700">
+                    <a href="coche.html" class="hover:text-tinta hover:underline underline-offset-8 decoration-2 decoration-yellow-400">Coche</a>
+                    <a href="moto.html" class="hover:text-tinta hover:underline underline-offset-8 decoration-2 decoration-yellow-400">Moto</a>
+                    <a href="index.html#tamanos" class="hover:text-tinta hover:underline underline-offset-8 decoration-2 decoration-yellow-400">Tamaños</a>
+                    <a href="index.html#como-se-cuelga" class="hover:text-tinta hover:underline underline-offset-8 decoration-2 decoration-yellow-400">Cómo se cuelga</a>
+                    <a href="index.html#resenas" class="hover:text-tinta hover:underline underline-offset-8 decoration-2 decoration-yellow-400">Opiniones</a>
                 </div>
+                <a href="index.html#productos" class="px-5 py-2.5 text-[15px] bg-yellow-400 hover:bg-yellow-300 text-tinta font-bold rounded-md transition-colors">Pedir</a>
             </div>
         </nav>
     </header>
 
     <!-- Contenido Principal -->
     <main class="flex-grow pt-10 pb-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="bg-white p-8 md:p-12 rounded-xl shadow-lg border border-gray-200">
-            <h1 class="text-4xl md:text-5xl font-titulo font-bold text-balance uppercase tracking-wide text-gray-900 mb-8 border-b border-gray-200 pb-4">
+        <div class="">
+            <h1 class="text-[1.75rem] leading-tight sm:text-4xl font-titulo font-bold text-balance text-gray-900 mb-8 border-b border-gray-200 pb-4 tracking-tight">
                 Aviso Legal
             </h1>
 
@@ -68,9 +54,9 @@
                         <li><strong>Denominación comercial:</strong> PLASMASIGNS</li>
                         <li><strong>NIF:</strong> 09218546H</li>
                         <li><strong>Domicilio:</strong> Calle Altozano 10, Badajoz (España)</li>
-                        <li><strong>Correo electrónico de contacto:</strong> <a href="mailto:plasmasigns.contacto@gmail.com" class="text-red-600 underline">plasmasigns.contacto@gmail.com</a></li>
+                        <li><strong>Correo electrónico de contacto:</strong> <a href="mailto:plasmasigns.contacto@gmail.com" class="text-tinta underline">plasmasigns.contacto@gmail.com</a></li>
                         <li><strong>Teléfono / WhatsApp:</strong> +34 633 936 692</li>
-                        <li><strong>Sitio web:</strong> <a href="https://plasmasigns.es" class="text-red-600 underline">plasmasigns.es</a></li>
+                        <li><strong>Sitio web:</strong> <a href="https://plasmasigns.es" class="text-tinta underline">plasmasigns.es</a></li>
                     </ul>
                 </section>
 
@@ -98,42 +84,37 @@
                 <section>
                     <h2 class="text-xl font-bold text-gray-900 mb-3">6. Legislación Aplicable y Jurisdicción</h2>
                     <p>Para la resolución de todas las controversias o cuestiones relacionadas con el presente sitio web o de las actividades en él desarrolladas, será de aplicación la legislación española vigente. Las partes se someten, para la resolución de los conflictos y con renuncia expresa a cualquier otro fuero, a los juzgados y tribunales de la ciudad de Badajoz, salvo en los casos en que la normativa de defensa de los consumidores determine legalmente otro fuero imperativo.</p>
-                    <p class="mt-2">Conforme al Reglamento (UE) nº 524/2013, se informa al usuario de la existencia de una plataforma europea de resolución de litigios en línea en materia de consumo: <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener noreferrer" class="text-red-600 underline">https://ec.europa.eu/consumers/odr</a>.</p>
+                    <p class="mt-2">Conforme al Reglamento (UE) nº 524/2013, se informa al usuario de la existencia de una plataforma europea de resolución de litigios en línea en materia de consumo: <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener noreferrer" class="text-tinta underline">https://ec.europa.eu/consumers/odr</a>.</p>
                 </section>
             </div>
         </div>
     </main>
 
     <!-- Footer de Contacto Completo -->
-    <footer class="bg-black py-12 border-t border-gray-900">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center">
-            <img loading="lazy" src="imagenes-web/logo_plasma_signs.png" width="478" height="207" alt="PLASMA SIGNS" class="h-14 w-auto mb-8">
-            
-            <div class="flex flex-col md:flex-row gap-6 md:gap-12 items-center text-gray-300 mb-8 font-medium">
-                <a href="https://wa.me/34633936692" target="_blank" class="flex items-center hover:text-white transition-colors text-lg">
-                    <svg class="w-6 h-6 mr-3 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M12.031 0C5.385 0 0 5.385 0 12.031c0 2.115.55 4.175 1.597 5.996L.103 23.473l5.59-1.464c1.745.952 3.714 1.455 5.742 1.455h.005c6.645 0 12.03-5.384 12.03-12.03S18.675 0 12.031 0zm0 21.439c-1.802 0-3.564-.484-5.111-1.401l-.367-.217-3.799.996.985-3.705-.238-.378C2.568 15.178 2.02 13.626 2.02 12.033c0-5.526 4.498-10.024 10.027-10.024 2.678 0 5.197 1.042 7.09 2.936 1.892 1.893 2.935 4.412 2.935 7.089 0 5.527-4.497 10.024-10.025 10.024h-.005zm5.498-7.514c-.302-.15-1.787-.881-2.064-.982-.278-.1-.479-.15-.681.15-.202.3-.778.982-.954 1.183-.177.201-.354.226-.656.076-1.512-.751-2.585-1.472-3.568-3.136-.207-.35-.02-.538.13-.688.134-.135.302-.351.453-.526.15-.176.202-.302.302-.503.1-.202.05-.378-.026-.527-.076-.15-.681-1.642-.932-2.247-.245-.589-.493-.509-.681-.518-.176-.008-.378-.01-.579-.01-.2 0-.528.075-.805.376-.277.301-1.057 1.031-1.057 2.513 0 1.483 1.082 2.915 1.233 3.116.151.201 2.122 3.238 5.14 4.54.718.309 1.278.494 1.714.633.72.228 1.375.196 1.893.119.58-.087 1.787-.73 2.04-1.436.252-.705.252-1.309.176-1.436-.076-.126-.278-.202-.58-.352z"></path>
-                    </svg>
-                    +34 633 936 692
-                </a>
-                <a href="https://instagram.com/plasma_signs" target="_blank" class="flex items-center hover:text-white transition-colors text-lg">
-                    <svg class="w-6 h-6 mr-3 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg> @plasma_signs
-                </a>
-                <a href="mailto:plasmasigns.contacto@gmail.com" class="flex items-center hover:text-white transition-colors text-lg">
-                    <svg class="w-6 h-6 mr-3 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg> plasmasigns.contacto@gmail.com
-                </a>
+    <footer class="bg-pared">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8 pt-12 pb-10 grid gap-10 md:grid-cols-12">
+            <div class="md:col-span-4">
+                <img loading="lazy" src="imagenes-web/logo_plasma_signs_negro.png" width="478" height="207" alt="PLASMA SIGNS" class="h-10 w-auto">
+                <p class="mt-4 max-w-xs text-gray-600">Siluetas de coche y de moto para la pared. Diseñadas a mano y cortadas con láser en Extremadura.</p>
             </div>
-
-            <!-- Enlaces Legales -->
-            <div class="flex flex-wrap justify-center gap-4 md:gap-8 text-xs text-gray-400 mb-6 font-medium">
-                <a href="aviso-legal.html" class="text-white underline">Aviso Legal</a>
-                <a href="privacidad.html" class="hover:text-white transition-colors">Política de Privacidad</a>
-                <a href="cookies.html" class="hover:text-white transition-colors">Política de Cookies</a>
-                <a href="condiciones.html" class="hover:text-white transition-colors">Condiciones de Venta</a>
-            </div>
-
-            <p class="text-gray-400 text-sm text-center">&copy; 2026 PLASMA SIGNS. Todos los derechos reservados.</p>
+            <ul class="md:col-span-3 space-y-2.5 text-gray-700">
+                <li><a href="https://wa.me/34633936692" target="_blank" class="hover:underline">WhatsApp +34 633 936 692</a></li>
+                <li><a href="mailto:plasmasigns.contacto@gmail.com" class="hover:underline">plasmasigns.contacto@gmail.com</a></li>
+                <li><a href="https://instagram.com/plasma_signs" target="_blank" class="hover:underline">Instagram @plasma_signs</a></li>
+            </ul>
+            <ul class="md:col-span-3 space-y-2.5 text-gray-700">
+                <li><a href="regalos-amantes-coches.html" class="hover:underline">Regalos para amantes de los coches</a></li>
+                <li><a href="regalos-moteros.html" class="hover:underline">Regalos para moteros</a></li>
+                <li><a href="regalo-dia-del-padre.html" class="hover:underline">Regalo para un padre</a></li>
+            </ul>
+            <ul class="md:col-span-2 space-y-2.5 text-sm text-gray-600">
+                <li><a href="condiciones.html" class="hover:underline">Condiciones de venta</a></li>
+                <li><a href="privacidad.html" class="hover:underline">Privacidad</a></li>
+                <li><a href="cookies.html" class="hover:underline">Cookies</a></li>
+                <li><a href="aviso-legal.html" class="hover:underline">Aviso legal</a></li>
+            </ul>
         </div>
+        <p class="border-t border-gray-300 py-5 text-center text-sm text-gray-600">&copy; 2026 PLASMA SIGNS</p>
     </footer>
 </body>
 </html>

@@ -16,7 +16,7 @@
     <meta property="og:description" content="Tu moto en la pared, hecha a partir de una foto. MDF negro mate de 4 mm, en 70, 80 o 90 cm. Desde 49,99 € con envío gratis a Península y kit para colgarla.">
     <meta property="og:url" content="https://plasmasigns.es/moto.html">
     <meta property="og:image" content="https://plasmasigns.es/imagenes-web/compartir_silueta.jpg">
-    <link rel="preload" href="fuentes/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fuentes/archivo-titulos.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="estilos.css">
     <script type="application/ld+json">
     {
@@ -211,36 +211,22 @@
     }
     </script>
 </head>
-<body class="bg-gray-50 text-gray-900 font-sans antialiased">
+<body class="bg-white text-gray-900 font-sans antialiased">
 
     <!-- Cabecera fija -->
-    <header class="sticky top-0 z-30 w-full shadow-lg">
-        <!-- Barra superior -->
-        <div class="bg-neutral-900 text-white py-2 px-3 text-xs md:text-sm font-medium">
-            <div class="max-w-7xl mx-auto flex items-center justify-center gap-x-4 md:gap-x-10 leading-snug whitespace-nowrap">
-                <span class="flex items-center gap-1.5"><span class="text-yellow-400"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7z"/><circle cx="7.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></svg></span>Envío gratis a la Península</span>
-                <span class="flex items-center gap-1.5"><span class="text-yellow-400"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>En 2–5 días laborables</span>
-                <span class="hidden md:flex items-center gap-1.5"><span class="text-yellow-400"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>Pago seguro</span>
-            </div>
-        </div>
-
-        <!-- Navegación -->
-        <nav class="bg-black border-b border-gray-800">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="flex justify-between h-16 md:h-20 items-center">
-                    <a href="index.html" class="shrink-0 flex items-center hover:opacity-80 transition-opacity">
-                        <img src="imagenes-web/logo_plasma_signs.png" width="478" height="207" alt="PLASMA SIGNS" class="h-9 md:h-11 w-auto">
-                    </a>
-                    <div class="flex items-center gap-2 lg:gap-6">
-                      <div class="hidden md:flex items-center gap-2 lg:gap-6">
-                        <a href="index.html" class="text-gray-300 hover:text-white px-2 py-2 text-sm font-medium transition-colors">Inicio</a>
-                        <a href="coche.html" class="text-gray-300 hover:text-white px-2 py-2 text-sm font-medium transition-colors">Silueta de coche</a>
-                        <a href="#como-se-cuelga" class="text-gray-300 hover:text-white px-2 py-2 text-sm font-medium transition-colors">Cómo se cuelga</a>
-                        <a href="#preguntas-frecuentes" class="text-gray-300 hover:text-white px-2 py-2 text-sm font-medium transition-colors">Dudas</a>
-                      </div>
-                        <a href="#pedido" class="px-5 py-2.5 bg-yellow-400 hover:bg-yellow-300 text-black text-sm font-bold rounded-sm transition-colors">Pedir</a>
-                    </div>
+    <header class="sticky top-0 z-30 w-full bg-white border-b border-gray-200">
+        <p class="bg-pared px-3 py-1.5 text-center text-xs md:text-sm text-gray-700">Envío gratis a la Península <span class="mx-1.5 text-gray-400" aria-hidden="true">|</span> En 2–5 días laborables</p>
+        <nav class="max-w-7xl mx-auto px-5 lg:px-8 flex h-16 items-center justify-between">
+            <a href="index.html" class="shrink-0"><img src="imagenes-web/logo_plasma_signs_negro.png" width="478" height="207" alt="PLASMA SIGNS" class="h-8 md:h-9 w-auto"></a>
+            <div class="flex items-center gap-7">
+                <div class="hidden md:flex items-center gap-7 text-[15px] font-medium text-gray-700">
+                    <a href="coche.html" class="hover:text-tinta hover:underline underline-offset-8 decoration-2 decoration-yellow-400">Coche</a>
+                    <a href="moto.html" class="hover:text-tinta hover:underline underline-offset-8 decoration-2 decoration-yellow-400">Moto</a>
+                    <a href="index.html#tamanos" class="hover:text-tinta hover:underline underline-offset-8 decoration-2 decoration-yellow-400">Tamaños</a>
+                    <a href="index.html#como-se-cuelga" class="hover:text-tinta hover:underline underline-offset-8 decoration-2 decoration-yellow-400">Cómo se cuelga</a>
+                    <a href="index.html#resenas" class="hover:text-tinta hover:underline underline-offset-8 decoration-2 decoration-yellow-400">Opiniones</a>
                 </div>
+                <a href="#pedido" class="px-5 py-2.5 text-[15px] bg-yellow-400 hover:bg-yellow-300 text-tinta font-bold rounded-md transition-colors">Pedir</a>
             </div>
         </nav>
     </header>
@@ -251,25 +237,18 @@
             
             <!-- Izquierda: Slider de Imágenes + Características en Desktop -->
             <div class="flex flex-col gap-8">
-                <div class="relative w-full overflow-hidden rounded-lg shadow-md border border-gray-200 group aspect-[2/3]">
-                    <div id="slider" class="carousel-inner flex h-full w-full" style="width: 200%;">
-                        <div class="w-1/2 h-full flex-shrink-0">
-                            <img src="imagenes-web/silueta_moto_producto.webp" alt="Silueta de moto personalizada en MDF negro mate" class="w-full h-full object-cover">
-                        </div>
-                        <div class="w-1/2 h-full flex-shrink-0">
-                            <img src="imagenes-web/silueta_moto_en_la_mano.webp" alt="Detalle de silueta de moto cortada con láser" class="w-full h-full object-cover">
-                        </div>
+                <div class="-mx-4 sm:-mx-6 px-4 sm:px-6 lg:mx-0 lg:px-0 flex lg:grid lg:grid-cols-2 gap-3 lg:gap-4 overflow-x-auto lg:overflow-visible snap-x snap-mandatory">
+                    <div class="relative shrink-0 snap-center w-[86%] lg:w-auto overflow-hidden rounded-lg bg-pared aspect-square lg:aspect-[5/4] lg:col-span-2 flex items-center">
+                        <img src="imagenes-web/moto_clasica_en_pared.webp" width="999" height="750" fetchpriority="high" alt="Silueta de una moto clásica colgada en una pared blanca" class="w-full h-auto">
                     </div>
-                    <button onclick="prevSlide()" class="absolute top-1/2 left-4 -translate-y-1/2 bg-black/70 text-white w-10 h-10 flex items-center justify-center rounded-full hover:bg-black/90 transition-all opacity-75 group-hover:opacity-100 z-10 text-xl font-bold">&#10094;</button>
-                    <button onclick="nextSlide()" class="absolute top-1/2 right-4 -translate-y-1/2 bg-black/70 text-white w-10 h-10 flex items-center justify-center rounded-full hover:bg-black/90 transition-all opacity-75 group-hover:opacity-100 z-10 text-xl font-bold">&#10095;</button>
-                    <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex space-x-3 z-10 bg-black/60 rounded-full px-3 py-2">
-                        <span id="dot0" class="w-3 h-3 rounded-full bg-white opacity-100 cursor-pointer shadow-lg" onclick="goToSlide(0)"></span>
-                        <span id="dot1" class="w-3 h-3 rounded-full bg-white opacity-50 cursor-pointer shadow-lg" onclick="goToSlide(1)"></span>
-                    </div>
+                    <div class="relative shrink-0 snap-center w-[86%] lg:w-auto overflow-hidden rounded-lg bg-pared aspect-square"><img src="imagenes-web/silueta_moto_en_la_mano.webp" loading="lazy" width="900" height="1200" alt="Una mano sujeta la silueta de una moto trail" class="w-full h-full object-cover"></div>
+                    <div class="relative shrink-0 snap-center w-[86%] lg:w-auto overflow-hidden rounded-lg bg-pared aspect-square"><img src="imagenes-web/silueta_moto_en_casa.webp" loading="lazy" width="1000" height="1000" alt="Silueta de una moto trail en la pared de una casa" class="w-full h-full object-cover"></div>
+                    <div class="relative shrink-0 snap-center w-[86%] lg:w-auto overflow-hidden rounded-lg bg-pared aspect-square"><img src="imagenes-web/silueta_moto_trail_pared.webp" loading="lazy" width="900" height="1200" alt="Detalle de la rueda de una silueta de moto" class="w-full h-full object-cover"></div>
+                    <div class="relative shrink-0 snap-center w-[86%] lg:w-auto overflow-hidden rounded-lg bg-pared aspect-square"><img src="imagenes-web/silueta_casco_motocross.webp" loading="lazy" width="900" height="1292" alt="Silueta de un casco de motocross" class="w-full h-full object-cover"></div>
                 </div>
 
                 <!-- Detalles en escritorio -->
-                <div class="hidden lg:block bg-white p-6 rounded-lg border border-gray-200 shadow-md">
+                <div class="hidden lg:block border-t border-gray-200 pt-6">
                     <p class="text-xl font-bold text-gray-900 mb-3">Detalles</p>
                     <dl class="space-y-2 text-gray-700">
                         <div class="flex gap-3"><dt class="w-20 shrink-0 font-bold text-gray-900">Material</dt><dd>Madera MDF de 4 mm, negro mate</dd></div>
@@ -282,38 +261,38 @@
 
             <!-- Derecha: Título, Bloque Regalo y Zona de Compra -->
             <div class="flex flex-col">
-                <h1 class="text-4xl sm:text-5xl font-titulo font-bold text-balance uppercase tracking-wide text-gray-900 mb-1.5">Silueta personalizada de tu moto</h1>
+                <h1 class="font-titulo font-bold text-[1.85rem] leading-[1.1] sm:text-5xl tracking-tight text-balance text-tinta mb-3">Silueta personalizada de tu moto</h1>
                 <div class="mb-3">
                     <a href="#opiniones-clientes" class="inline-flex items-center gap-1.5 text-sm font-medium text-gray-600 hover:text-gray-600 transition-colors cursor-pointer group">
-                        <span class="text-yellow-400 text-base">★★★★★</span>
+                        <span class="text-yellow-500 text-base">★★★★★</span>
                         <span class="underline decoration-gray-300 group-hover:decoration-gray-600">Ver opiniones</span>
                     </a>
                 </div>
 
                                 <ul class="mb-4 space-y-1.5 text-gray-700">
-                    <li class="flex items-start gap-2"><span class="text-green-600 font-extrabold">✓</span><span>Hecha a partir de <strong>tu foto</strong></span></li>
-                    <li class="flex items-start gap-2"><span class="text-green-600 font-extrabold">✓</span><span>Con <strong>soportes, llavero y pegatinas</strong></span></li>
-                    <li class="flex items-start gap-2"><span class="text-green-600 font-extrabold">✓</span><span>Para la pared, <strong>en interior</strong></span></li>
+                    <li class="flex items-start gap-2"><span class="text-tinta font-bold">✓</span><span>Hecha a partir de <strong>tu foto</strong></span></li>
+                    <li class="flex items-start gap-2"><span class="text-tinta font-bold">✓</span><span>Con <strong>soportes, llavero y pegatinas</strong></span></li>
+                    <li class="flex items-start gap-2"><span class="text-tinta font-bold">✓</span><span>Para la pared, <strong>en interior</strong></span></li>
                 </ul>
-                <p class="border-l-4 border-yellow-400 bg-white rounded-r-lg p-3 mb-5 text-sm text-gray-800 leading-snug"><strong>¿Es un regalo?</strong> Nos vale una foto de su moto.</p>
+                <p class="mb-6 text-gray-700"><strong>¿Es un regalo?</strong> Nos vale una foto de su moto.</p>
 
                 <!-- Zona de Compra -->
-                <div id="pedido" class="bg-white p-5 sm:p-6 rounded-lg border border-gray-200 shadow-lg relative z-10 scroll-mt-28">
-                    <h2 class="font-bold text-2xl text-gray-900 mb-5">Haz tu pedido</h2>
+                <div id="pedido" class="bg-white p-5 sm:p-8 rounded-lg border border-gray-300 scroll-mt-28">
+                    <h2 class="font-titulo font-bold text-2xl tracking-tight text-tinta mb-6">Haz tu pedido</h2>
 
                     <!-- PASO 1: Elegir Tamaño -->
-                    <p class="mb-3 text-gray-900 text-lg font-extrabold">1. Elige el tamaño</p>
+                    <p class="mb-3 text-tinta text-lg font-bold">1. Elige el tamaño</p>
                     <div class="grid grid-cols-3 gap-2 sm:gap-3 mb-3 items-stretch">
-                        <button type="button" class="size-btn border-2 border-gray-300 bg-white text-gray-900 hover:border-gray-900 rounded py-2.5 px-1.5 text-center transition-all duration-200 shadow-sm hover:shadow-md flex flex-col items-center justify-center" data-size="70" data-price="49,99">
+                        <button type="button" class="size-btn border-2 border-gray-200 bg-white text-gray-900 hover:border-gray-400 rounded-md py-3 px-1.5 text-center transition-colors flex flex-col items-center justify-center" data-size="70" data-price="49,99">
                             <span class="font-bold text-xs sm:text-sm md:text-base"><span class="whitespace-nowrap">70 cm</span> <span class="hidden sm:inline">·</span> <span class="block sm:inline whitespace-nowrap">49,99 €</span></span>
                         </button>
-                        <button type="button" class="size-btn border-2 border-black bg-black text-white rounded py-2.5 px-1.5 text-center transition-all duration-200 shadow-md flex flex-col items-center justify-center" data-size="80" data-price="54,99">
+                        <button type="button" class="size-btn border-2 border-tinta bg-yellow-50 text-tinta rounded-md py-3 px-1.5 text-center transition-colors flex flex-col items-center justify-center" data-size="80" data-price="54,99">
                             <span class="font-bold text-xs sm:text-sm md:text-base"><span class="whitespace-nowrap">80 cm</span> <span class="hidden sm:inline">·</span> <span class="block sm:inline whitespace-nowrap">54,99 €</span></span>
-                            <span class="mt-1 inline-block text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wide bg-yellow-400 text-black px-1.5 py-0.5 rounded leading-tight">El más vendido</span>
+                            <span class="mt-1 block text-[11px] sm:text-xs font-semibold text-gray-700 leading-tight">El más vendido</span>
                         </button>
-                        <button type="button" class="size-btn border-2 border-gray-300 bg-white text-gray-900 hover:border-gray-900 rounded py-2.5 px-1.5 text-center transition-all duration-200 shadow-sm hover:shadow-md flex flex-col items-center justify-center" data-size="90" data-price="74,99">
+                        <button type="button" class="size-btn border-2 border-gray-200 bg-white text-gray-900 hover:border-gray-400 rounded-md py-3 px-1.5 text-center transition-colors flex flex-col items-center justify-center" data-size="90" data-price="74,99">
                             <span class="font-bold text-xs sm:text-sm md:text-base"><span class="whitespace-nowrap">90 cm</span> <span class="hidden sm:inline">·</span> <span class="block sm:inline whitespace-nowrap">74,99 €</span></span>
-                            <span class="size-sub mt-1 block text-[10px] sm:text-[11px] font-semibold text-gray-500 leading-tight">Ideal para paredes grandes</span>
+                            <span class="size-sub mt-1 block text-[11px] sm:text-xs font-medium text-gray-500 leading-tight">Ideal para paredes grandes</span>
                         </button>
                     </div>
                     <div class="mb-6 flex flex-wrap items-baseline gap-x-2 gap-y-1">
@@ -322,12 +301,12 @@
                     </div>
 
                     <!-- PASO 2: Datos del Pedido -->
-                    <p class="mb-3 text-gray-900 text-lg font-extrabold">2. Tus datos</p>
-                    <label for="nombre_cliente" class="block mb-1 text-xs font-bold text-gray-700 uppercase">Tu nombre</label>
-                    <input type="text" id="nombre_cliente" autocomplete="name" required placeholder="Ej: Juan Pérez..." class="w-full bg-white text-gray-900 border border-gray-300 shadow-sm rounded p-3 mb-4 focus:border-black focus:outline-none transition-colors">
+                    <p class="mb-3 text-tinta text-lg font-bold">2. Tus datos</p>
+                    <label for="nombre_cliente" class="block mb-1 text-sm font-semibold text-gray-800">Tu nombre</label>
+                    <input type="text" id="nombre_cliente" autocomplete="name" required placeholder="Ej: Juan Pérez..." class="w-full bg-white text-gray-900 border border-gray-300 rounded-md p-3 mb-4 focus:border-black focus:outline-none transition-colors">
 
-                    <label for="telefono_cliente" class="block mb-1 text-xs font-bold text-gray-700 uppercase">Tu teléfono (WhatsApp)</label>
-                    <input type="tel" id="telefono_cliente" autocomplete="tel" required placeholder="Ej: 612 345 678" class="w-full bg-white text-gray-900 border border-gray-300 shadow-sm rounded p-3 focus:border-black focus:outline-none transition-colors">
+                    <label for="telefono_cliente" class="block mb-1 text-sm font-semibold text-gray-800">Tu teléfono (WhatsApp)</label>
+                    <input type="tel" id="telefono_cliente" autocomplete="tel" required placeholder="Ej: 612 345 678" class="w-full bg-white text-gray-900 border border-gray-300 rounded-md p-3 focus:border-black focus:outline-none transition-colors">
                     <p class="mt-1 text-xs text-gray-500 mb-3">Para unir tu foto con tu pedido y avisarte si hace falta</p>
                     <p id="error_datos_cliente" class="hidden text-xs text-red-600 font-bold mb-3">Introduce tu nombre y un teléfono válido antes de continuar.</p>
 
@@ -339,22 +318,20 @@
                     </label>
 
                     <!-- PASO 3: Tu Foto -->
-                    <p class="mb-1 text-gray-900 text-lg font-extrabold">3. La foto</p>
+                    <p class="mb-1 text-tinta text-lg font-bold">3. La foto</p>
                     <p class="mb-3 text-sm text-gray-600">Que se vea la moto entera. Vale una hecha con el móvil.</p>
-                    <button id="upload_widget" class="w-full py-4 bg-black text-white font-bold uppercase tracking-wide rounded-sm hover:bg-gray-800 transition-colors mb-4">
-                        Subir foto de la moto
-                    </button>
+                    <button id="upload_widget" class="w-full py-6 flex items-center justify-center gap-3 rounded-md border-2 border-dashed border-gray-400 bg-pared hover:border-tinta text-tinta text-lg font-bold transition-colors mb-4"><svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l1.6-2.5h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.3" r="3.4"/></svg><span>Subir foto de la moto</span></button>
 
                     <div id="opciones_foto">
                     <!-- Opción: Pagar sin tener la foto todavía -->
-                    <div id="opcion_sin_foto_box" class="mb-4 bg-amber-50 border border-amber-200 rounded-lg p-3.5 text-left">
+                    <div id="opcion_sin_foto_box" class="mb-4 rounded-md border border-gray-200 p-3.5 text-left">
                         <label class="flex items-start gap-2.5 cursor-pointer select-none">
                             <input type="checkbox" id="foto_pendiente_whatsapp" class="mt-0.5 w-4 h-4 accent-black rounded border-gray-300 cursor-pointer shrink-0">
                             <span class="text-xs sm:text-sm font-semibold text-gray-800 leading-snug">
                                 No la tengo aún. La mando luego por WhatsApp
                             </span>
                         </label>
-                        <div id="aviso_foto_pendiente" class="hidden mt-2.5 text-xs text-gray-700 leading-relaxed pl-6 border-t border-amber-200/80 pt-2">
+                        <div id="aviso_foto_pendiente" class="hidden mt-2.5 text-xs text-gray-700 leading-relaxed pl-6 border-t border-gray-200 pt-2">
                             <p>Perfecto si es una sorpresa: vale una foto de su móvil o de sus redes, mientras se vea la moto entera. Mándanosla por WhatsApp con tu número de pedido.</p>
                         </div>
                     </div>
@@ -365,7 +342,7 @@
                         <div id="foto_subida_banner" class="bg-green-50 border border-green-600 text-green-900 font-semibold px-4 py-3 rounded mb-4">
                             ¡Foto subida con éxito! Lista para el taller.
                         </div>
-                        <p id="titulo_paso4" class="mt-4 mb-3 text-left text-gray-900 text-lg font-extrabold">4. Paga</p>
+                        <p id="titulo_paso4" class="mt-4 mb-3 text-left text-tinta text-lg font-bold">4. Paga</p>
                         <div id="zona_envio"></div>
 
                         <!-- Casilla obligatoria de condiciones y privacidad -->
@@ -380,7 +357,7 @@
                         </div>
 
                         <div id="zona_pago"></div>
-                        <button id="checkout_button" class="w-full py-4 bg-yellow-400 text-black text-lg font-extrabold rounded-sm hover:bg-yellow-300 transition-colors shadow-lg">
+                        <button id="checkout_button" class="w-full py-4 bg-yellow-400 hover:bg-yellow-300 text-tinta text-lg font-bold rounded-md transition-colors">
                             Pagar <span id="btn_price_display">54,99 €</span>
                         </button>
                         <!-- Línea de confianza -->
@@ -397,11 +374,11 @@
                             Producto personalizado: no admite devolución por desistimiento. Si llega con algún defecto, te lo solucionamos.
                         </p>
                     </div>
-                    <p id="paso4_pendiente" class="border-t border-gray-200 pt-4 text-gray-400 text-lg font-extrabold">4. Paga <span class="block text-sm font-normal text-gray-500">Se abre al subir la foto o marcar la casilla.</span></p>
+                    <p id="paso4_pendiente" class="border-t border-gray-200 pt-4 text-gray-500 text-lg font-bold">4. Paga <span class="block text-sm font-normal text-gray-500">Se abre al subir la foto o marcar la casilla.</span></p>
                 </div>
 
                 <!-- Detalles en móvil -->
-                <div class="lg:hidden mt-8 bg-white p-6 rounded-lg border border-gray-200 shadow-md">
+                <div class="lg:hidden mt-10 border-t border-gray-200 pt-6">
                     <h2 class="text-xl font-bold text-gray-900 mb-3">Detalles</h2>
                     <dl class="space-y-2 text-gray-700">
                         <div class="flex gap-3"><dt class="w-20 shrink-0 font-bold text-gray-900">Material</dt><dd>Madera MDF de 4 mm, negro mate</dd></div>
@@ -414,115 +391,67 @@
         </div>
 
         <!-- Qué viene en la caja -->
-        <section id="que-viene" class="mt-10 bg-white rounded-xl border border-gray-200 shadow-sm p-6 md:p-10">
-            <h2 class="text-3xl md:text-5xl font-titulo font-bold text-balance text-gray-900 text-center uppercase tracking-wide mb-6">Qué te llega</h2>
-            <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10 items-center">
-                <div>
-                    <picture>
-                        <source srcset="imagenes-web/que_viene_en_la_caja.webp" type="image/webp">
-                        <img src="imagenes-web/que_viene_en_la_caja.jpg" loading="lazy" alt="Silueta con sus soportes, un llavero y pegatinas" class="w-full aspect-[4/3] object-cover rounded-lg border border-gray-200">
-                    </picture>
-                </div>
-                <ul class="space-y-3 text-lg text-gray-600">
-                    <li class="flex items-start gap-3"><span class="shrink-0 text-green-600 font-extrabold">✓</span><span><strong class="text-gray-900">Tu silueta</strong> en madera MDF negro mate</span></li>
-                    <li class="flex items-start gap-3"><span class="shrink-0 text-green-600 font-extrabold">✓</span><span><strong class="text-gray-900">Los soportes</strong> para colgarla como un cuadro</span></li>
-                    <li class="flex items-start gap-3"><span class="shrink-0 text-green-600 font-extrabold">✓</span><span><strong class="text-gray-900">Un llavero</strong> de regalo</span></li>
-                    <li class="flex items-start gap-3"><span class="shrink-0 text-green-600 font-extrabold">✓</span><span><strong class="text-gray-900">Pegatinas</strong> de la marca</span></li>
+        <section id="que-viene" class="mt-16 md:mt-24 grid gap-8 md:grid-cols-2 md:gap-14 items-center scroll-mt-28">
+            <picture>
+                <source srcset="imagenes-web/que_viene_en_la_caja.webp" type="image/webp">
+                <img src="imagenes-web/que_viene_en_la_caja.jpg" loading="lazy" width="1024" height="1024" alt="Silueta con sus soportes, un llavero y pegatinas" class="w-full aspect-[4/3] object-cover rounded-lg">
+            </picture>
+            <div>
+                <h2 class="font-titulo font-bold text-[1.6rem] leading-tight sm:text-4xl tracking-tight text-tinta">Qué te llega</h2>
+                <ul class="mt-5 divide-y divide-gray-200 border-y border-gray-200 text-lg text-gray-600">
+                    <li class="py-3.5"><strong class="text-tinta">Tu silueta</strong> en madera MDF negro mate</li>
+                    <li class="py-3.5"><strong class="text-tinta">Los soportes</strong> para colgarla como un cuadro</li>
+                    <li class="py-3.5"><strong class="text-tinta">Un llavero</strong> de regalo</li>
+                    <li class="py-3.5"><strong class="text-tinta">Pegatinas</strong> de la marca</li>
                 </ul>
             </div>
         </section>
 
         <!-- Cómo se cuelga -->
-        <section id="como-se-cuelga" class="mt-8 bg-white rounded-xl border border-gray-200 shadow-sm p-6 md:p-10 scroll-mt-28">
-            <h2 class="text-3xl md:text-5xl font-titulo font-bold text-gray-900 text-center uppercase tracking-wide mb-6">Cómo se cuelga</h2>
-            <ol class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
-                <li class="bg-white rounded-lg overflow-hidden border border-gray-200 shadow-sm flex md:block">
-                    <img src="imagenes-web/colgar_1_soporte.webp" loading="lazy" width="800" height="600" alt="El soporte, dos tornillos y dos tuercas en la mano" class="w-2/5 md:w-full shrink-0 aspect-square md:aspect-[4/3] object-cover">
-                    <div class="p-4 md:p-5 flex flex-col md:flex-row justify-center md:justify-start items-start gap-2 md:gap-4">
-                        <span class="shrink-0 w-9 h-9 md:w-10 md:h-10 rounded-full bg-yellow-400 text-black text-lg font-extrabold flex items-center justify-center">1</span>
-                        <span><strong class="block text-lg text-gray-900">Abre la bolsita</strong><span class="block text-gray-600">Trae el soporte, los tornillos y las tuercas.</span></span>
-                    </div>
+        <section id="como-se-cuelga" class="mt-16 md:mt-24 scroll-mt-28">
+            <h2 class="font-titulo font-bold text-[1.6rem] leading-tight sm:text-4xl tracking-tight text-tinta">Cómo se cuelga</h2>
+            <ol class="mt-7 grid gap-5 md:grid-cols-3 md:gap-8">
+                <li class="flex gap-4 md:block">
+                    <img src="imagenes-web/colgar_1_soporte.webp" loading="lazy" width="800" height="600" alt="El soporte, dos tornillos y dos tuercas en la mano" class="w-2/5 md:w-full shrink-0 aspect-square md:aspect-[4/3] object-cover rounded-lg">
+                    <span class="md:mt-4 self-center block"><strong class="block text-lg text-tinta">1. Abre la bolsita</strong><span class="block text-gray-600">Trae el soporte, los tornillos y las tuercas.</span></span>
                 </li>
-                <li class="bg-white rounded-lg overflow-hidden border border-gray-200 shadow-sm flex md:block">
-                    <img src="imagenes-web/colgar_2_atornillar.webp" loading="lazy" width="800" height="600" alt="El soporte atornillado por detrás de la silueta" class="w-2/5 md:w-full shrink-0 aspect-square md:aspect-[4/3] object-cover">
-                    <div class="p-4 md:p-5 flex flex-col md:flex-row justify-center md:justify-start items-start gap-2 md:gap-4">
-                        <span class="shrink-0 w-9 h-9 md:w-10 md:h-10 rounded-full bg-yellow-400 text-black text-lg font-extrabold flex items-center justify-center">2</span>
-                        <span><strong class="block text-lg text-gray-900">Atornilla el soporte</strong><span class="block text-gray-600">Va por detrás, con dos tornillos.</span></span>
-                    </div>
+                <li class="flex gap-4 md:block">
+                    <img src="imagenes-web/colgar_2_atornillar.webp" loading="lazy" width="800" height="600" alt="El soporte atornillado por detrás de la silueta" class="w-2/5 md:w-full shrink-0 aspect-square md:aspect-[4/3] object-cover rounded-lg">
+                    <span class="md:mt-4 self-center block"><strong class="block text-lg text-tinta">2. Atornilla el soporte</strong><span class="block text-gray-600">Va por detrás, con dos tornillos.</span></span>
                 </li>
-                <li class="bg-white rounded-lg overflow-hidden border border-gray-200 shadow-sm flex md:block">
-                    <img src="imagenes-web/colgar_3_pared.webp" loading="lazy" width="800" height="600" alt="Una persona colgando la silueta de una moto en la pared" class="w-2/5 md:w-full shrink-0 aspect-square md:aspect-[4/3] object-cover">
-                    <div class="p-4 md:p-5 flex flex-col md:flex-row justify-center md:justify-start items-start gap-2 md:gap-4">
-                        <span class="shrink-0 w-9 h-9 md:w-10 md:h-10 rounded-full bg-yellow-400 text-black text-lg font-extrabold flex items-center justify-center">3</span>
-                        <span><strong class="block text-lg text-gray-900">Cuélgala</strong><span class="block text-gray-600">En un clavo, como un cuadro.</span></span>
-                    </div>
+                <li class="flex gap-4 md:block">
+                    <img src="imagenes-web/colgar_3_pared.webp" loading="lazy" width="800" height="600" alt="Una persona colgando la silueta de una moto en la pared" class="w-2/5 md:w-full shrink-0 aspect-square md:aspect-[4/3] object-cover rounded-lg">
+                    <span class="md:mt-4 self-center block"><strong class="block text-lg text-tinta">3. Cuélgala</strong><span class="block text-gray-600">En un clavo, como un cuadro.</span></span>
                 </li>
             </ol>
         </section>
 
-        <!-- Fotos reales -->
-        <section id="fotos-reales" class="mt-8 bg-white rounded-xl border border-gray-200 shadow-sm p-6 md:p-10">
-            <h2 class="text-3xl md:text-5xl font-titulo font-bold text-balance text-gray-900 text-center uppercase tracking-wide mb-6">Hechas en nuestro taller</h2>
-            <div class="grid grid-cols-2 max-w-2xl mx-auto gap-3 md:gap-6">
-                <div><img src="imagenes-web/silueta_moto_trail_pared.webp" loading="lazy" alt="Silueta de una moto trail en la pared" class="w-full aspect-square object-cover rounded-lg border border-gray-200 shadow-md"></div>
-                <div><img src="imagenes-web/silueta_casco_motocross.webp" loading="lazy" alt="Silueta de un casco de motocross" class="w-full aspect-square object-cover rounded-lg border border-gray-200 shadow-md"></div>
+        <!-- Lo que dicen nuestros clientes -->
+        <section id="opiniones-clientes" class="mt-16 md:mt-24 scroll-mt-28">
+            <h2 class="font-titulo font-bold text-[1.6rem] leading-tight sm:text-4xl tracking-tight text-tinta">Lo que dicen los clientes</h2>
+            <div class="mt-7 grid gap-10 md:grid-cols-3 md:gap-8">
+                <figure class="flex flex-col">
+                    <img src="imagenes-web/opinion_citroen_c15.webp" loading="lazy" alt="Silueta de Citroën C15" class="w-full aspect-[4/3] object-cover rounded-lg">
+                    <blockquote class="mt-4 text-lg leading-snug text-tinta">«Inmejorable, trato perfecto y muy rápido»</blockquote>
+                    <figcaption class="mt-2 text-gray-600"><span class="text-yellow-500" aria-label="5 estrellas">★★★★★</span> Patxi G., Citroën C15</figcaption>
+                </figure>
+                <figure class="flex flex-col">
+                    <img src="imagenes-web/opinion_toyota_gr_yaris.webp" loading="lazy" alt="Silueta de Toyota GR Yaris" class="w-full aspect-[4/3] object-cover rounded-lg">
+                    <blockquote class="mt-4 text-lg leading-snug text-tinta">«Genial, súper profesionales!!!»</blockquote>
+                    <figcaption class="mt-2 text-gray-600"><span class="text-yellow-500" aria-label="5 estrellas">★★★★★</span> Daniel, Toyota GR Yaris</figcaption>
+                </figure>
+                <figure class="flex flex-col">
+                    <img src="imagenes-web/opinion_bmw_e28.webp" loading="lazy" alt="Silueta de BMW E28" class="w-full aspect-[4/3] object-cover rounded-lg">
+                    <blockquote class="mt-4 text-lg leading-snug text-tinta">«Gran vendedor y sobretodo un profesional, me ha ido informando de todo y muy amable. Genial!»</blockquote>
+                    <figcaption class="mt-2 text-gray-600"><span class="text-yellow-500" aria-label="5 estrellas">★★★★★</span> Juan Antonio R., BMW E28</figcaption>
+                </figure>
             </div>
         </section>
 
-        <!-- Lo que dicen nuestros clientes -->
-        <div id="opiniones-clientes" class="mt-8 bg-white rounded-xl border border-gray-200 shadow-sm p-6 md:p-10 scroll-mt-28">
-            <div class="text-center mb-6">
-                <h2 class="text-3xl md:text-5xl font-titulo font-bold text-balance text-gray-900 uppercase tracking-wide">
-                    Lo que dicen los clientes
-                </h2>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <!-- Patxi G. -->
-                <div class="bg-gray-50 p-5 rounded-lg border border-gray-200 flex items-center justify-between shadow-md">
-                    <div class="flex-1 pr-4">
-                        <div class="flex text-yellow-400 mb-1 text-sm">★★★★★</div>
-                        <h3 class="font-bold text-gray-900 mb-1 text-base">Citroën C15</h3>
-                        <p class="text-gray-700 italic text-sm leading-snug">"Inmejorable, trato perfecto y muy rápido"</p>
-                        <p class="text-gray-600 text-xs mt-3">- Patxi G.</p>
-                    </div>
-                    <div class="w-24 h-24 shrink-0 rounded-md overflow-hidden border border-gray-300 bg-white">
-                        <img src="imagenes-web/opinion_citroen_c15.webp" alt="Silueta de Citroën C15 en pared de cliente" class="w-full h-full object-cover">
-                    </div>
-                </div>
-
-                <!-- Daniel -->
-                <div class="bg-gray-50 p-5 rounded-lg border border-gray-200 flex items-center justify-between shadow-md">
-                    <div class="flex-1 pr-4">
-                        <div class="flex text-yellow-400 mb-1 text-sm">★★★★★</div>
-                        <h3 class="font-bold text-gray-900 mb-1 text-base">Toyota GR Yaris</h3>
-                        <p class="text-gray-700 italic text-sm leading-snug">"Genial, súper profesionales!!!"</p>
-                        <p class="text-gray-600 text-xs mt-3">- Daniel.</p>
-                    </div>
-                    <div class="w-24 h-24 shrink-0 rounded-md overflow-hidden border border-gray-300 bg-white">
-                        <img src="imagenes-web/opinion_toyota_gr_yaris.webp" alt="Silueta de Toyota GR Yaris colgada en pared" class="w-full h-full object-cover">
-                    </div>
-                </div>
-
-                <!-- Juan Antonio R. -->
-                <div class="bg-gray-50 p-5 rounded-lg border border-gray-200 flex items-center justify-between shadow-md">
-                    <div class="flex-1 pr-4">
-                        <div class="flex text-yellow-400 mb-1 text-sm">★★★★★</div>
-                        <h3 class="font-bold text-gray-900 mb-1 text-base">BMW E28</h3>
-                        <p class="text-gray-700 italic text-sm leading-snug">"Gran vendedor y sobretodo un profesional, me ha ido informando de todo y muy amable. Genial!"</p>
-                        <p class="text-gray-600 text-xs mt-3">- Juan Antonio R.</p>
-                    </div>
-                    <div class="w-24 h-24 shrink-0 rounded-md overflow-hidden border border-gray-300 bg-white">
-                        <img src="imagenes-web/opinion_bmw_e28.webp" alt="Silueta de BMW E28 enviada a cliente" class="w-full h-full object-cover">
-                    </div>
-                </div>
-            </div>
-        </div>
-
         <!-- Preguntas frecuentes (acordeón) -->
-        <section id="preguntas-frecuentes" class="scroll-mt-28 mt-8 bg-white rounded-xl border border-gray-200 shadow-sm p-6 md:p-10">
-            <h2 class="text-3xl md:text-5xl font-titulo font-bold text-balance text-gray-900 text-center uppercase tracking-wide mb-6">Dudas frecuentes</h2>
-            <div class="max-w-4xl mx-auto divide-y divide-gray-200 border-t border-b border-gray-200">
+        <section id="preguntas-frecuentes" class="mt-16 md:mt-24 mb-8 grid gap-6 md:grid-cols-3 md:gap-14 scroll-mt-28">
+            <h2 class="font-titulo font-bold text-[1.6rem] leading-tight sm:text-4xl tracking-tight text-tinta">Dudas frecuentes</h2>
+            <div class="md:col-span-2 divide-y divide-gray-200 border-t border-b border-gray-200">
                 <div class="faq-item">
                     <button type="button" class="faq-toggle w-full py-4 text-left flex items-center justify-between gap-4 font-bold text-gray-900 hover:text-gray-600 transition-colors" aria-expanded="false">
                         <span>¿Qué foto sirve?</span>
@@ -591,60 +520,34 @@
     </div>
 
     <!-- Footer de Contacto Completo -->
-    <footer class="bg-black py-12 border-t border-gray-900 mt-4">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center">
-            <img loading="lazy" src="imagenes-web/logo_plasma_signs.png" width="478" height="207" alt="PLASMA SIGNS" class="h-14 w-auto mb-8">
-            
-            <div class="flex flex-col md:flex-row gap-6 md:gap-12 items-center text-gray-300 mb-8 font-medium">
-                <a href="https://wa.me/34633936692" target="_blank" class="flex items-center hover:text-white transition-colors text-lg">
-                    <svg class="w-6 h-6 mr-3 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M12.031 0C5.385 0 0 5.385 0 12.031c0 2.115.55 4.175 1.597 5.996L.103 23.473l5.59-1.464c1.745.952 3.714 1.455 5.742 1.455h.005c6.645 0 12.03-5.384 12.03-12.03S18.675 0 12.031 0zm0 21.439c-1.802 0-3.564-.484-5.111-1.401l-.367-.217-3.799.996.985-3.705-.238-.378C2.568 15.178 2.02 13.626 2.02 12.033c0-5.526 4.498-10.024 10.027-10.024 2.678 0 5.197 1.042 7.09 2.936 1.892 1.893 2.935 4.412 2.935 7.089 0 5.527-4.497 10.024-10.025 10.024h-.005zm5.498-7.514c-.302-.15-1.787-.881-2.064-.982-.278-.1-.479-.15-.681.15-.202.3-.778.982-.954 1.183-.177.201-.354.226-.656.076-1.512-.751-2.585-1.472-3.568-3.136-.207-.35-.02-.538.13-.688.134-.135.302-.351.453-.526.15-.176.202-.302.302-.503.1-.202.05-.378-.026-.527-.076-.15-.681-1.642-.932-2.247-.245-.589-.493-.509-.681-.518-.176-.008-.378-.01-.579-.01-.2 0-.528.075-.805.376-.277.301-1.057 1.031-1.057 2.513 0 1.483 1.082 2.915 1.233 3.116.151.201 2.122 3.238 5.14 4.54.718.309 1.278.494 1.714.633.72.228 1.375.196 1.893.119.58-.087 1.787-.73 2.04-1.436.252-.705.252-1.309.176-1.436-.076-.126-.278-.202-.58-.352z"></path>
-                    </svg>
-                    +34 633 936 692
-                </a>
-                <a href="https://instagram.com/plasma_signs" target="_blank" class="flex items-center hover:text-white transition-colors text-lg">
-                    <svg class="w-6 h-6 mr-3 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg> @plasma_signs
-                </a>
-                <a href="mailto:plasmasigns.contacto@gmail.com" class="flex items-center hover:text-white transition-colors text-lg">
-                    <svg class="w-6 h-6 mr-3 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg> plasmasigns.contacto@gmail.com
-                </a>
+    <footer class="bg-pared">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8 pt-12 pb-10 grid gap-10 md:grid-cols-12">
+            <div class="md:col-span-4">
+                <img loading="lazy" src="imagenes-web/logo_plasma_signs_negro.png" width="478" height="207" alt="PLASMA SIGNS" class="h-10 w-auto">
+                <p class="mt-4 max-w-xs text-gray-600">Siluetas de coche y de moto para la pared. Diseñadas a mano y cortadas con láser en Extremadura.</p>
             </div>
-
-            <!-- Ideas de regalo -->
-            <div class="flex flex-wrap justify-center gap-4 md:gap-8 text-sm text-gray-300 mb-6 font-medium">
-                <a href="regalos-amantes-coches.html" class="hover:text-white transition-colors">Regalos para amantes de los coches</a>
-                <a href="regalos-moteros.html" class="hover:text-white transition-colors">Regalos para moteros</a>
-                <a href="regalo-dia-del-padre.html" class="hover:text-white transition-colors">Regalo para un padre</a>
-            </div>
-
-            <!-- Enlaces Legales -->
-            <div class="flex flex-wrap justify-center gap-4 md:gap-8 text-xs text-gray-400 mb-6 font-medium">
-                <a href="aviso-legal.html" class="hover:text-white transition-colors">Aviso Legal</a>
-                <a href="privacidad.html" class="hover:text-white transition-colors">Política de Privacidad</a>
-                <a href="cookies.html" class="hover:text-white transition-colors">Política de Cookies</a>
-                <a href="condiciones.html" class="hover:text-white transition-colors">Condiciones de Venta</a>
-            </div>
-
-            <p class="text-gray-400 text-sm text-center">&copy; 2026 PLASMA SIGNS. Todos los derechos reservados.</p>
+            <ul class="md:col-span-3 space-y-2.5 text-gray-700">
+                <li><a href="https://wa.me/34633936692" target="_blank" class="hover:underline">WhatsApp +34 633 936 692</a></li>
+                <li><a href="mailto:plasmasigns.contacto@gmail.com" class="hover:underline">plasmasigns.contacto@gmail.com</a></li>
+                <li><a href="https://instagram.com/plasma_signs" target="_blank" class="hover:underline">Instagram @plasma_signs</a></li>
+            </ul>
+            <ul class="md:col-span-3 space-y-2.5 text-gray-700">
+                <li><a href="regalos-amantes-coches.html" class="hover:underline">Regalos para amantes de los coches</a></li>
+                <li><a href="regalos-moteros.html" class="hover:underline">Regalos para moteros</a></li>
+                <li><a href="regalo-dia-del-padre.html" class="hover:underline">Regalo para un padre</a></li>
+            </ul>
+            <ul class="md:col-span-2 space-y-2.5 text-sm text-gray-600">
+                <li><a href="condiciones.html" class="hover:underline">Condiciones de venta</a></li>
+                <li><a href="privacidad.html" class="hover:underline">Privacidad</a></li>
+                <li><a href="cookies.html" class="hover:underline">Cookies</a></li>
+                <li><a href="aviso-legal.html" class="hover:underline">Aviso legal</a></li>
+            </ul>
         </div>
+        <p class="border-t border-gray-300 py-5 text-center text-sm text-gray-600">&copy; 2026 PLASMA SIGNS</p>
     </footer>
 
     <!-- Scripts (Carrusel, Tamaños, Cloudinary, Acordeón y Square) -->
     <script>
-        // Lógica del Slider Visual
-        let currentSlide = 0; const totalSlides = 2; const slider = document.getElementById('slider');
-        function updateDots() {
-            for(let i=0; i<totalSlides; i++) {
-                document.getElementById('dot'+i).classList.remove('opacity-100');
-                document.getElementById('dot'+i).classList.add('opacity-50');
-            }
-            document.getElementById('dot'+currentSlide).classList.remove('opacity-50');
-            document.getElementById('dot'+currentSlide).classList.add('opacity-100');
-        }
-        function goToSlide(index) { currentSlide = index; slider.style.transform = `translateX(-${currentSlide * (100/totalSlides)}%)`; updateDots(); }
-        function nextSlide() { currentSlide = (currentSlide + 1) % totalSlides; goToSlide(currentSlide); }
-        function prevSlide() { currentSlide = (currentSlide - 1 + totalSlides) % totalSlides; goToSlide(currentSlide); }
-
         // Lógica de Selección de Precios y Square Links (80 cm seleccionado por defecto)
         const sizeBtns = document.querySelectorAll('.size-btn');
         const priceDisplay = document.getElementById('price_display');
@@ -670,19 +573,19 @@
             btn.addEventListener('click', () => {
                 // Quitar estilo activo a todos
                 sizeBtns.forEach(b => {
-                    b.className = 'size-btn border-2 border-gray-300 bg-white text-gray-900 hover:border-gray-900 rounded py-2.5 px-1.5 text-center transition-all duration-200 shadow-sm hover:shadow-md flex flex-col items-center justify-center';
+                    b.className = 'size-btn border-2 border-gray-200 bg-white text-gray-900 hover:border-gray-400 rounded-md py-3 px-1.5 text-center transition-colors flex flex-col items-center justify-center';
                     const sub = b.querySelector('.size-sub');
                     if (sub) {
-                        sub.classList.remove('text-gray-300');
+                        sub.classList.remove('text-gray-700');
                         sub.classList.add('text-gray-500');
                     }
                 });
                 // Poner estilo activo al clickeado
-                btn.className = 'size-btn border-2 border-black bg-black text-white rounded py-2.5 px-1.5 text-center transition-all duration-200 shadow-md flex flex-col items-center justify-center';
+                btn.className = 'size-btn border-2 border-tinta bg-yellow-50 text-tinta rounded-md py-3 px-1.5 text-center transition-colors flex flex-col items-center justify-center';
                 const activeSub = btn.querySelector('.size-sub');
                 if (activeSub) {
                     activeSub.classList.remove('text-gray-500');
-                    activeSub.classList.add('text-gray-300');
+                    activeSub.classList.add('text-gray-700');
                 }
                 
                 selectedSize = btn.dataset.size;
