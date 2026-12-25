@@ -53,8 +53,9 @@
                 ¡Gracias por tu pedido!
             </h1>
             <p class="text-gray-600 text-base mb-6 leading-relaxed">
-                Tu pago se ha completado correctamente. En tu correo electrónico recibirás el recibo de Square con los detalles de la compra.
+                Tu pago se ha completado correctamente. Te mandamos los detalles de la compra a tu correo electrónico.
             </p>
+            <p id="numero-pedido" class="hidden -mt-3 mb-6 text-gray-900">Número de pedido: <strong></strong> <a href="#" target="_blank" rel="noopener" class="hidden ml-2 underline text-gray-600 hover:text-gray-900">Ver recibo</a></p>
 
             <!-- Bloque específico si la foto quedó pendiente por WhatsApp -->
             <div id="bloque-foto-pendiente" class="hidden bg-green-50 border-2 border-green-500 rounded-xl p-6 mb-6 text-left">
@@ -125,7 +126,19 @@
             const vehiculo = params.get('vehiculo') || (guardado && guardado.vehiculo) || 'coche';
             const tamano = (guardado && guardado.tamano) ? String(guardado.tamano) : '';
             // Square añade orderId y transactionId a la dirección al volver del pago
-            const numeroInicial = params.get('orderId') || params.get('transactionId') || params.get('pedido') || '';
+            // El pago dentro de la web manda además un número corto en «pedido»
+            const numeroInicial = params.get('pedido') || params.get('orderId') || params.get('transactionId') || '';
+
+            const lineaNumero = document.getElementById('numero-pedido');
+            if (params.get('pedido')) {
+                lineaNumero.querySelector('strong').textContent = params.get('pedido');
+                const recibo = lineaNumero.querySelector('a');
+                if (guardado && guardado.numero === params.get('pedido') && /^https:\/\/squareup\.com\//.test(guardado.recibo)) {
+                    recibo.href = guardado.recibo;
+                    recibo.classList.remove('hidden');
+                }
+                lineaNumero.classList.remove('hidden');
+            }
 
             const bloquePendiente = document.getElementById('bloque-foto-pendiente');
             const bloqueRecibida = document.getElementById('bloque-foto-recibida');
