@@ -5,8 +5,8 @@
 (function () {
     const CONFIG = {
         activo: false,      // true = para todos. Con false solo se ve añadiendo ?pago=prueba a la dirección.
-        servidor: '',       // Dirección del servidor de cobro
-        appId: '',          // ID público de la aplicación de Square
+        servidor: 'https://pago.lbjosemaria02.workers.dev', // Dirección del servidor de cobro
+        appId: 'sq0idp-sTzj3zmX7iE8kR-evTsA2w', // ID público de la aplicación de Square
         localId: 'LT024X1NBAQ4H'
     };
     const PRUEBA = new URLSearchParams(window.location.search).get('pago') === 'prueba';
