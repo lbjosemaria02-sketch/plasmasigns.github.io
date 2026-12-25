@@ -78,7 +78,7 @@
                     <ul class="list-disc pl-6 mt-2 space-y-1.5">
                         <li><strong>Datos identificativos:</strong> Nombre y apellidos.</li>
                         <li><strong>Fotografía del vehículo:</strong> Imagen que subes a través de la web para el diseño del trazado y corte láser.</li>
-                        <li><strong>Datos de contacto y entrega:</strong> Dirección postal de envío, número de teléfono y correo electrónico (facilitados durante el pago seguro en Square).</li>
+                        <li><strong>Datos de contacto y entrega:</strong> Dirección postal de envío, número de teléfono y correo electrónico, que nos facilitas al hacer el pedido en la web.</li>
                         <li><strong>Comunicaciones directas:</strong> Mensajes remitidos a través de WhatsApp o correo electrónico para especificar detalles adicionales del diseño (tales como matrícula, textos a incorporar o peticiones especiales).</li>
                     </ul>
                 </section>
@@ -109,8 +109,10 @@
                     <h2 class="text-xl font-bold text-gray-900 mb-3">6. Destinatarios y Proveedores de Servicios (Terceros)</h2>
                     <p>Para poder prestar el servicio, compartimos datos estrictamente necesarios con los siguientes proveedores de confianza:</p>
                     <ul class="list-disc pl-6 mt-2 space-y-2">
-                        <li><strong>Square (Squareup International Limited, Irlanda):</strong> Pasarela de pago segura encargada del procesamiento económico. <em>En ningún momento PLASMASIGNS tiene acceso, visualiza ni almacena los datos de tu tarjeta bancaria</em>. Square gestiona el cobro bajo los más estrictos estándares de seguridad bancaria (PCI-DSS).</li>
+                        <li><strong>Square (Squareup International Limited, Irlanda):</strong> Pasarela de pago segura encargada del procesamiento económico. Los datos de la tarjeta se escriben en un campo de Square integrado en nuestra página y van directamente a sus servidores. <em>En ningún momento PLASMASIGNS tiene acceso, visualiza ni almacena los datos de tu tarjeta bancaria</em>. Square gestiona el cobro bajo los más estrictos estándares de seguridad bancaria (PCI-DSS).</li>
                         <li><strong>Cloudinary Inc.:</strong> Servicio técnico en la nube utilizado para que puedas subir la fotografía de tu vehículo desde tu dispositivo de forma segura y directa hacia el taller. La foto se guarda junto con tu nombre y tu teléfono para poder vincularla a tu pedido.</li>
+                        <li><strong>Cloudflare, Inc.:</strong> Servicio técnico que transmite tu pedido (nombre, teléfono, correo, dirección de envío y enlace a la foto) desde la web hasta Square en el momento de pagar. No recibe los datos de tu tarjeta.</li>
+                        <li><strong>Google Ireland Limited (Gmail):</strong> Servicio de correo con el que te enviamos la confirmación del pedido y atendemos tus mensajes.</li>
                         <li><strong>Proveedor de Alojamiento Web (GitHub Pages / Hosting):</strong> Infraestructura técnica donde se encuentra alojada la web plasmasigns.es.</li>
                         <li><strong>Empresas de Transporte y Paquetería:</strong> Empresas de mensajería urgente encargadas del traslado físico y entrega de tu paquete en tu domicilio (se les facilita tu nombre, dirección y teléfono de contacto para el reparto).</li>
                     </ul>
