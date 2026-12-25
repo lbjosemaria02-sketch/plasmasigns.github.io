@@ -4,15 +4,14 @@
 // Si algo no carga, la página se queda con el botón de siempre, que lleva a Square.
 (function () {
     const CONFIG = {
-        activo: false,      // true = para todos. Con false solo se ve añadiendo ?pago=prueba a la dirección.
+        activo: false,      // true = se paga dentro de la página. Con false, el botón de siempre.
         servidor: 'https://pago.lbjosemaria02.workers.dev', // Dirección del servidor de cobro
         appId: 'sq0idp-sTzj3zmX7iE8kR-evTsA2w', // ID público de la aplicación de Square
         localId: 'LT024X1NBAQ4H'
     };
-    const PRUEBA = new URLSearchParams(window.location.search).get('pago') === 'prueba';
     const SDK = 'https://web.squarecdn.com/v1/square.js';
     const VEHICULO = document.currentScript.dataset.vehiculo;
-    if (!CONFIG.servidor || !CONFIG.appId || !(CONFIG.activo || PRUEBA)) return;
+    if (!CONFIG.servidor || !CONFIG.appId || !CONFIG.activo) return;
 
     const PROVINCIAS = ['', 'Álava', 'Albacete', 'Alicante', 'Almería', 'Ávila', 'Badajoz', 'Baleares', 'Barcelona', 'Burgos', 'Cáceres', 'Cádiz', 'Castellón', 'Ciudad Real', 'Córdoba', 'A Coruña', 'Cuenca', 'Girona', 'Granada', 'Guadalajara', 'Gipuzkoa', 'Huelva', 'Huesca', 'Jaén', 'León', 'Lleida', 'La Rioja', 'Lugo', 'Madrid', 'Málaga', 'Murcia', 'Navarra', 'Ourense', 'Asturias', 'Palencia', 'Las Palmas', 'Pontevedra', 'Salamanca', 'Santa Cruz de Tenerife', 'Cantabria', 'Segovia', 'Sevilla', 'Soria', 'Tarragona', 'Teruel', 'Toledo', 'Valencia', 'Valladolid', 'Bizkaia', 'Zamora', 'Zaragoza'];
     const WHATSAPP = 'https://wa.me/34633936692?text=' + encodeURIComponent('Hola, tengo un problema al pagar en la web');
@@ -110,16 +109,16 @@
 
     function importes() {
         const boton = document.querySelector(`.size-btn[data-size="${selectedSize}"]`);
-        const silueta = PRUEBA ? 100 : Number(boton.dataset.price.replace(/\D/g, ''));
-        const envio = PRUEBA ? 0 : (zona().precio || 0);
-        const descuento = cupon && !PRUEBA ? Math.round((silueta + envio) * cupon.porcentaje / 100) : 0;
+        const silueta = Number(boton.dataset.price.replace(/\D/g, ''));
+        const envio = zona().precio || 0;
+        const descuento = cupon ? Math.round((silueta + envio) * cupon.porcentaje / 100) : 0;
         return { silueta, envio, descuento, total: silueta + envio - descuento };
     }
 
     function pintarResumen() {
         const i = importes();
         const z = zona();
-        $('resumen_producto').textContent = PRUEBA ? 'Pago de prueba' : `Silueta de ${VEHICULO}, ${selectedSize} cm`;
+        $('resumen_producto').textContent = `Silueta de ${VEHICULO}, ${selectedSize} cm`;
         $('resumen_precio').textContent = euros(i.silueta);
         $('resumen_zona').textContent = z.texto || 'Envío';
         $('resumen_envio').textContent = z.error ? '' : (i.envio ? euros(i.envio) : 'Gratis');
@@ -288,7 +287,6 @@
             carrito,
             reintento,
             total,
-            prueba: PRUEBA,
             vehiculo: VEHICULO,
             tamano: selectedSize,
             nombre,
@@ -301,7 +299,7 @@
             whatsapp: $('acepto_whatsapp').checked,
             foto: fotoUrl,
             referencia: refId,
-            cupon: cupon && !PRUEBA ? cupon.codigo : ''
+            cupon: cupon ? cupon.codigo : ''
         };
 
         const r = await cobrar(cuerpo);
