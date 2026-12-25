@@ -1,6 +1,7 @@
 from xml.sax.saxutils import escape as e
 B='https://plasmasigns.es/'
-P={70:'49.99',80:'54.99',90:'74.99'}
+# El de 70 cm va el último: Google enseña a veces solo el precio del último de cada grupo.
+P={90:'74.99',80:'54.99',70:'49.99'}
 T={
  'coche':dict(quien='amantes de los coches',cosa='coche',tipo='Regalos para amantes de los coches > Siluetas de coche personalizadas',
    img='imagenes-web/pedido_bmw_e46.jpg',extra='imagenes-web/silueta_bmw_nombre_detalle.webp'),
