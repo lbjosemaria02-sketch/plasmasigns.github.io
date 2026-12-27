@@ -222,6 +222,39 @@
         botonAntiguo.classList.remove('hidden');
     }
 
+    // ---------- Pago a medias ----------
+    // Si la página se cierra o se recarga con el pago a medias (por ejemplo, al ir a la app del
+    // banco), al volver a entrar se avisa de que el pedido no está hecho. Solo guarda el paso y la hora.
+    const A_MEDIAS = 'plasma_pago_a_medias';
+
+    function anotarPaso(paso) {
+        try {
+            if (paso) localStorage.setItem(A_MEDIAS, JSON.stringify({ paso, hora: Date.now() }));
+            else localStorage.removeItem(A_MEDIAS);
+        } catch (e) {}
+    }
+
+    function avisarPagoAMedias() {
+        let nota = null;
+        try { nota = JSON.parse(localStorage.getItem(A_MEDIAS)); } catch (e) {}
+        if (!nota || !(Date.now() - nota.hora < 24 * 3600 * 1000)) return anotarPaso('');
+        const enDuda = nota.paso === 'cobro';
+        const caja = document.createElement('div');
+        caja.id = 'aviso_a_medias';
+        caja.setAttribute('role', 'alert');
+        caja.className = 'border-b border-red-200 bg-red-50 p-3 text-center text-sm text-red-700';
+        caja.innerHTML = `
+            <p class="font-bold">${enDuda ? 'No sabemos si tu pago ha entrado' : 'Tu pedido no está hecho todavía'}</p>
+            <p class="mt-1">${enDuda ? 'La página se cerró mientras se cobraba. No vuelvas a pagar: escríbenos y lo miramos.' : 'El pago se quedó a medias y no se te ha cobrado nada. Vuelve a hacer el pedido, por favor.'}</p>
+            <p class="mt-2 flex justify-center gap-5 font-bold"><a href="${WHATSAPP}" target="_blank" class="underline">Escribir por WhatsApp</a><button type="button" class="font-bold underline">Cerrar aviso</button></p>`;
+        caja.querySelector('button').addEventListener('click', () => {
+            anotarPaso('');
+            caja.remove();
+        });
+        // Dentro de la cabecera fija: al recargar, el navegador vuelve a la mitad de la página.
+        document.querySelector('header').append(caja);
+    }
+
     // ---------- Cobro ----------
     async function llamar(ruta, cuerpo) {
         const control = new AbortController();
@@ -253,7 +286,11 @@
         avisar('');
         ocupar(true, 'Un momento…');
         const total = importes().total;
-        const esperaBanco = setTimeout(() => { $('boton_pagar').textContent = 'Esperando a tu banco…'; }, 8000);
+        anotarPaso('banco');
+        const esperaBanco = setTimeout(() => {
+            $('boton_pagar').textContent = 'Esperando a tu banco…';
+            avisar('Tu pedido no está hecho todavía. Si tu banco te pide confirmar el pago, hazlo y vuelve a esta página sin cerrarla.');
+        }, 8000);
         const esperaLarga = setTimeout(() => { $('otra_forma').classList.remove('hidden'); }, 25000);
 
         let codigo;
@@ -266,19 +303,24 @@
         clearTimeout(esperaBanco);
         clearTimeout(esperaLarga);
         if (abandonado) return;
+        avisar('');
         if (!codigo) {
+            anotarPaso('');
             ocupar(false);
             avisar('No hemos podido leer el pago. No se te ha cobrado nada. Vuelve a intentarlo.');
             $('otra_forma').classList.remove('hidden');
             return;
         }
         if (codigo.status !== 'OK') {
+            anotarPaso('');
             ocupar(false);
-            if (codigo.status !== 'Cancel' && codigo.status !== 'Abort') avisar('Revisa los datos de la tarjeta.');
+            const cancelado = codigo.status === 'Cancel' || codigo.status === 'Abort';
+            avisar(cancelado ? 'El pago no se ha confirmado. No se te ha cobrado nada y tu pedido no está hecho todavía.' : 'Revisa los datos de la tarjeta. Tu pedido no está hecho todavía.');
             return;
         }
 
         cobrando = true;
+        anotarPaso('cobro');
         ocupar(true, 'Confirmando el pago…');
         const { refId, nombre } = guardarPedidoLocal();
         const cuerpo = {
@@ -306,6 +348,7 @@
         reintento = true;
 
         if (r.ok) {
+            anotarPaso('');
             try {
                 const pedido = JSON.parse(localStorage.getItem('plasma_ultimo_pedido')) || {};
                 localStorage.setItem('plasma_ultimo_pedido', JSON.stringify({ ...pedido, numero: r.numero, recibo: r.recibo }));
@@ -321,8 +364,9 @@
             return;
         }
         cobrando = false;
+        anotarPaso('');
         ocupar(false);
-        avisar(r.mensaje || 'No se ha podido hacer el pago. No se te ha cobrado nada.');
+        avisar((r.mensaje || 'No se ha podido hacer el pago. No se te ha cobrado nada.') + ' Tu pedido no está hecho todavía.');
         $('aviso_pago').scrollIntoView({ behavior: 'smooth', block: 'center' });
         if (r.codigo === 'servidor') $('otra_forma').classList.remove('hidden');
     }
@@ -454,6 +498,7 @@
     $('ir_a_square').addEventListener('click', () => {
         if (cobrando) return;
         abandonado = true;
+        anotarPaso('');
         usarPaginaDeSquare();
     });
 
@@ -461,6 +506,7 @@
     $('nota_zonas').classList.add('hidden');
     botonAntiguo.classList.add('hidden');
     pintarResumen();
+    avisarPagoAMedias();
 
     const visible = () => !paso4.classList.contains('hidden');
     if (visible()) preparar();
