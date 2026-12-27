@@ -224,14 +224,67 @@
 
     // ---------- Pago a medias ----------
     // Si la página se cierra o se recarga con el pago a medias (por ejemplo, al ir a la app del
-    // banco), al volver a entrar se avisa de que el pedido no está hecho. Solo guarda el paso y la hora.
+    // banco), al volver a entrar se avisa de que el pedido no está hecho y se recupera lo escrito.
+    // El paso y la hora duran 24 horas; los datos, solo hasta terminar el pedido o cerrar la pestaña.
     const A_MEDIAS = 'plasma_pago_a_medias';
+    const BORRADOR = 'plasma_pedido_a_medias';
 
     function anotarPaso(paso) {
         try {
             if (paso) localStorage.setItem(A_MEDIAS, JSON.stringify({ paso, hora: Date.now() }));
             else localStorage.removeItem(A_MEDIAS);
         } catch (e) {}
+        try {
+            if (paso === 'banco') sessionStorage.setItem(BORRADOR, JSON.stringify(borrador()));
+            else sessionStorage.removeItem(BORRADOR);
+        } catch (e) {}
+    }
+
+    function borrador() {
+        return {
+            vehiculo: VEHICULO,
+            tamano: selectedSize,
+            nombre: nombreInputEl.value,
+            telefono: telInputEl.value,
+            whatsapp: $('acepto_whatsapp').checked,
+            correo: correo.value,
+            direccion: direccion.value,
+            cp: cp.value,
+            ciudad: ciudad.value,
+            cupon,
+            foto: { id: fotoIdParaPedido, nombre: fotoNombreOriginal, url: fotoUrl }
+        };
+    }
+
+    // Vuelve a poner los datos y la foto. La casilla de las condiciones se marca otra vez a mano.
+    function recuperarPedido() {
+        let d = null;
+        try { d = JSON.parse(sessionStorage.getItem(BORRADOR)); } catch (e) {}
+        if (!d || d.vehiculo !== VEHICULO) return false;
+        const tamano = document.querySelector(`.size-btn[data-size="${d.tamano}"]`);
+        if (tamano) tamano.click();
+        nombreInputEl.value = d.nombre;
+        telInputEl.value = d.telefono;
+        $('acepto_whatsapp').checked = d.whatsapp;
+        correo.value = d.correo;
+        direccion.value = d.direccion;
+        cp.value = d.cp;
+        ciudad.value = d.ciudad;
+        cupon = d.cupon;
+        $('abrir_cupon').classList.toggle('hidden', Boolean(cupon));
+        fotoIdParaPedido = d.foto.id;
+        fotoNombreOriginal = d.foto.nombre;
+        fotoUrl = d.foto.url;
+        fotoPendienteCheck.checked = !d.foto.id;
+        if (d.foto.id) {
+            ['upload_widget', 'opciones_foto'].forEach((id) => $(id).classList.add('hidden'));
+            paso4.classList.remove('hidden');
+        } else {
+            fotoPendienteCheck.dispatchEvent(new Event('change'));
+        }
+        $('otra_forma').classList.remove('hidden');
+        pintarResumen();
+        return true;
     }
 
     function avisarPagoAMedias() {
@@ -239,17 +292,27 @@
         try { nota = JSON.parse(localStorage.getItem(A_MEDIAS)); } catch (e) {}
         if (!nota || !(Date.now() - nota.hora < 24 * 3600 * 1000)) return anotarPaso('');
         const enDuda = nota.paso === 'cobro';
+        const recuperado = !enDuda && recuperarPedido();
+        const titulo = enDuda ? 'No sabemos si tu pago ha entrado' : recuperado ? 'Falta el pago para terminar tu pedido' : 'Tu pedido no está hecho todavía';
+        const texto = enDuda ? 'La página se cerró mientras se cobraba. No vuelvas a pagar: escríbenos y lo miramos.'
+            : recuperado ? `La página se recargó y no se te ha cobrado nada. Tus datos${fotoIdParaPedido ? ' y tu foto' : ''} siguen guardados.`
+            : 'El pago se quedó a medias y no se te ha cobrado nada. Vuelve a hacer el pedido, por favor.';
         const caja = document.createElement('div');
         caja.id = 'aviso_a_medias';
         caja.setAttribute('role', 'alert');
         caja.className = 'border-b border-red-200 bg-red-50 p-3 text-center text-sm text-red-700';
         caja.innerHTML = `
-            <p class="font-bold">${enDuda ? 'No sabemos si tu pago ha entrado' : 'Tu pedido no está hecho todavía'}</p>
-            <p class="mt-1">${enDuda ? 'La página se cerró mientras se cobraba. No vuelvas a pagar: escríbenos y lo miramos.' : 'El pago se quedó a medias y no se te ha cobrado nada. Vuelve a hacer el pedido, por favor.'}</p>
-            <p class="mt-2 flex justify-center gap-5 font-bold"><a href="${WHATSAPP}" target="_blank" class="underline">Escribir por WhatsApp</a><button type="button" class="font-bold underline">Cerrar aviso</button></p>`;
-        caja.querySelector('button').addEventListener('click', () => {
+            <p class="font-bold">${titulo}</p>
+            <p class="mt-1">${texto}</p>
+            ${recuperado ? '<button type="button" id="terminar_pedido" class="mt-2 w-full max-w-xs py-3 bg-yellow-400 hover:bg-yellow-300 text-tinta font-bold rounded-md transition-colors">Terminar mi pedido</button>' : ''}
+            <p class="mt-2 flex justify-center gap-5 font-bold"><a href="${WHATSAPP}" target="_blank" class="underline">Escribir por WhatsApp</a><button type="button" id="cerrar_a_medias" class="font-bold underline">Cerrar aviso</button></p>`;
+        caja.querySelector('#cerrar_a_medias').addEventListener('click', () => {
             anotarPaso('');
             caja.remove();
+        });
+        if (recuperado) caja.querySelector('#terminar_pedido').addEventListener('click', () => {
+            caja.remove();
+            $('acepto_condiciones').scrollIntoView({ behavior: 'smooth', block: 'center' });
         });
         // Dentro de la cabecera fija: al recargar, el navegador vuelve a la mitad de la página.
         document.querySelector('header').append(caja);
