@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Silueta personalizada de tu moto para pared | PLASMA SIGNS</title>
-    <meta name="description" content="Tu moto en la pared, hecha a partir de una foto. MDF negro mate de 4 mm, en 70, 80 o 90 cm. Desde 49,99 € con envío gratis a Península y kit para colgarla.">
+    <meta name="description" content="Tu moto en la pared, hecha a partir de una foto. En madera MDF o en metal, negro mate, de 70 a 90 cm. Desde 49,99 € con envío gratis a Península y kit para colgarla.">
     <meta name="robots" content="max-image-preview:large">
     <link rel="canonical" href="https://plasmasigns.es/moto.html">
     <link rel="icon" type="image/png" sizes="192x192" href="/icono-plasma-signs.png">
@@ -13,7 +13,7 @@
     <meta property="og:site_name" content="PLASMA SIGNS">
     <meta property="og:locale" content="es_ES">
     <meta property="og:title" content="Silueta personalizada de tu moto para pared | PLASMA SIGNS">
-    <meta property="og:description" content="Tu moto en la pared, hecha a partir de una foto. MDF negro mate de 4 mm, en 70, 80 o 90 cm. Desde 49,99 € con envío gratis a Península y kit para colgarla.">
+    <meta property="og:description" content="Tu moto en la pared, hecha a partir de una foto. En madera MDF o en metal, negro mate, de 70 a 90 cm. Desde 49,99 € con envío gratis a Península y kit para colgarla.">
     <meta property="og:url" content="https://plasmasigns.es/moto.html">
     <meta property="og:image" content="https://plasmasigns.es/imagenes-web/compartir_silueta.jpg">
     <link rel="preload" href="fuentes/archivo-titulos.woff2" as="font" type="font/woff2" crossorigin>
@@ -177,6 +177,14 @@
         },
         {
           "@type": "Question",
+          "name": "¿Madera MDF o metal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Los dos son negro mate y el diseño es el mismo. El MDF es madera de 4 mm. El metal es acero de 2 mm: es más duro y cuesta 20 € más."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "¿Qué tamaño elijo?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -222,6 +230,7 @@
                 <div class="hidden md:flex items-center gap-7 text-[15px] font-medium text-gray-700">
                     <a href="coche.html" class="hover:text-tinta hover:underline underline-offset-8 decoration-2 decoration-yellow-400">Coche</a>
                     <a href="moto.html" class="hover:text-tinta hover:underline underline-offset-8 decoration-2 decoration-yellow-400">Moto</a>
+                    <a href="otros-vehiculos.html" class="hover:text-tinta hover:underline underline-offset-8 decoration-2 decoration-yellow-400">Bici, camión y más</a>
                     <a href="index.html#tamanos" class="hover:text-tinta hover:underline underline-offset-8 decoration-2 decoration-yellow-400">Tamaños</a>
                     <a href="index.html#como-se-cuelga" class="hover:text-tinta hover:underline underline-offset-8 decoration-2 decoration-yellow-400">Cómo se cuelga</a>
                     <a href="index.html#resenas" class="hover:text-tinta hover:underline underline-offset-8 decoration-2 decoration-yellow-400">Opiniones</a>
@@ -251,7 +260,7 @@
                 <div class="hidden lg:block border-t border-gray-200 pt-6">
                     <p class="text-xl font-bold text-gray-900 mb-3">Detalles</p>
                     <dl class="space-y-2 text-gray-700">
-                        <div class="flex gap-3"><dt class="w-20 shrink-0 font-bold text-gray-900">Material</dt><dd>Madera MDF de 4 mm, negro mate</dd></div>
+                        <div class="flex gap-3"><dt class="w-20 shrink-0 font-bold text-gray-900">Material</dt><dd>Madera MDF de 4&nbsp;mm o acero de 2&nbsp;mm. Los dos en negro mate</dd></div>
                         <div class="flex gap-3"><dt class="w-20 shrink-0 font-bold text-gray-900">Medida</dt><dd>El largo de la silueta. Si es muy alta o cuadrada, la diagonal</dd></div>
                         <div class="flex gap-3"><dt class="w-20 shrink-0 font-bold text-gray-900">Plazo</dt><dd>La fabricamos y la enviamos en 2–5 días laborables</dd></div>
                         <div class="flex gap-3"><dt class="w-20 shrink-0 font-bold text-gray-900">Envío</dt><dd>Península gratis · Baleares 5&nbsp;€ · Canarias 20&nbsp;€</dd></div>
@@ -280,24 +289,35 @@
                 <div id="pedido" class="bg-white p-5 sm:p-8 rounded-lg border border-gray-300 scroll-mt-28">
                     <h2 class="font-titulo font-bold text-2xl tracking-tight text-tinta mb-6">Haz tu pedido</h2>
 
-                    <!-- PASO 1: Elegir Tamaño -->
-                    <p class="mb-3 text-tinta text-lg font-bold">1. Elige el tamaño</p>
-                    <div class="grid grid-cols-3 gap-2 sm:gap-3 mb-3 items-stretch">
-                        <button type="button" class="size-btn border-2 border-gray-200 bg-white text-gray-900 hover:border-gray-400 rounded-md py-3 px-1.5 text-center transition-colors flex flex-col items-center justify-center" data-size="70" data-price="49,99">
-                            <span class="font-bold text-xs sm:text-sm md:text-base"><span class="whitespace-nowrap">70 cm</span> <span class="hidden sm:inline">·</span> <span class="block sm:inline whitespace-nowrap">49,99 €</span></span>
+                    <!-- PASO 1: Elegir material y tamaño -->
+                    <p class="mb-3 text-tinta text-lg font-bold">1. Elige el material y el tamaño</p>
+                    <div class="grid grid-cols-2 gap-2 sm:gap-3 mb-2 sm:mb-3 items-stretch">
+                        <button type="button" class="material-btn border-2 border-tinta bg-yellow-50 text-tinta rounded-md py-3 px-1.5 text-center transition-colors flex flex-col items-center justify-center" data-material="mdf" aria-pressed="true">
+                            <span class="font-bold text-sm md:text-base">Madera MDF</span>
+                            <span class="mt-1 block text-[11px] sm:text-xs font-medium text-gray-700 leading-tight">4 mm, negro mate</span>
                         </button>
-                        <button type="button" class="size-btn border-2 border-tinta bg-yellow-50 text-tinta rounded-md py-3 px-1.5 text-center transition-colors flex flex-col items-center justify-center" data-size="80" data-price="54,99">
-                            <span class="font-bold text-xs sm:text-sm md:text-base"><span class="whitespace-nowrap">80 cm</span> <span class="hidden sm:inline">·</span> <span class="block sm:inline whitespace-nowrap">54,99 €</span></span>
+                        <button type="button" class="material-btn border-2 border-gray-200 bg-white text-gray-900 hover:border-gray-400 rounded-md py-3 px-1.5 text-center transition-colors flex flex-col items-center justify-center" data-material="metal" aria-pressed="false">
+                            <span class="font-bold text-sm md:text-base">Metal <span class="whitespace-nowrap">(20 € más)</span></span>
+                            <span class="mt-1 block text-[11px] sm:text-xs font-medium text-gray-700 leading-tight">Acero de 2 mm, negro mate</span>
+                        </button>
+                    </div>
+                    <div class="grid grid-cols-3 gap-2 sm:gap-3 mb-3 items-stretch">
+                        <button type="button" class="size-btn border-2 border-gray-200 bg-white text-gray-900 hover:border-gray-400 rounded-md py-3 px-1.5 text-center transition-colors flex flex-col items-center justify-center" data-size="70" data-price="49,99" data-price-mdf="49,99" data-price-metal="69,99">
+                            <span class="font-bold text-xs sm:text-sm md:text-base"><span class="whitespace-nowrap">70 cm</span> <span class="hidden sm:inline">·</span> <span class="size-precio block sm:inline whitespace-nowrap">49,99 €</span></span>
+                        </button>
+                        <button type="button" class="size-btn border-2 border-tinta bg-yellow-50 text-tinta rounded-md py-3 px-1.5 text-center transition-colors flex flex-col items-center justify-center" data-size="80" data-price="54,99" data-price-mdf="54,99" data-price-metal="74,99">
+                            <span class="font-bold text-xs sm:text-sm md:text-base"><span class="whitespace-nowrap">80 cm</span> <span class="hidden sm:inline">·</span> <span class="size-precio block sm:inline whitespace-nowrap">54,99 €</span></span>
                             <span class="mt-1 block text-[11px] sm:text-xs font-semibold text-gray-700 leading-tight">El más vendido</span>
                         </button>
-                        <button type="button" class="size-btn border-2 border-gray-200 bg-white text-gray-900 hover:border-gray-400 rounded-md py-3 px-1.5 text-center transition-colors flex flex-col items-center justify-center" data-size="90" data-price="74,99">
-                            <span class="font-bold text-xs sm:text-sm md:text-base"><span class="whitespace-nowrap">90 cm</span> <span class="hidden sm:inline">·</span> <span class="block sm:inline whitespace-nowrap">74,99 €</span></span>
+                        <button type="button" class="size-btn border-2 border-gray-200 bg-white text-gray-900 hover:border-gray-400 rounded-md py-3 px-1.5 text-center transition-colors flex flex-col items-center justify-center" data-size="90" data-price="74,99" data-price-mdf="74,99" data-price-metal="94,99">
+                            <span class="font-bold text-xs sm:text-sm md:text-base"><span class="whitespace-nowrap">90 cm</span> <span class="hidden sm:inline">·</span> <span class="size-precio block sm:inline whitespace-nowrap">74,99 €</span></span>
                             <span class="size-sub mt-1 block text-[11px] sm:text-xs font-medium text-gray-500 leading-tight">Ideal para paredes grandes</span>
                         </button>
                     </div>
                     <div class="mb-6 flex flex-wrap items-baseline gap-x-2 gap-y-1">
                         <span class="text-4xl font-extrabold text-gray-900" id="price_display">54,99 €</span>
                         <span class="text-sm text-gray-500 font-medium">IVA y envío incluido (Península)</span>
+                        <span id="nota_metal" class="hidden w-full text-sm text-gray-600">Las fotos de esta página son de siluetas de MDF. En metal, el diseño es el mismo.</span>
                     </div>
 
                     <!-- PASO 2: Datos del Pedido -->
@@ -358,7 +378,7 @@
 
                         <div id="zona_pago"></div>
                         <button id="checkout_button" class="w-full py-4 bg-yellow-400 hover:bg-yellow-300 text-tinta text-lg font-bold rounded-md transition-colors">
-                            Pagar <span id="btn_price_display">54,99 €</span>
+                            Pagar 54,99 €
                         </button>
                         <!-- Línea de confianza -->
                         <p class="mt-2.5 text-xs text-gray-500 font-normal text-center">
@@ -381,7 +401,7 @@
                 <div class="lg:hidden mt-10 border-t border-gray-200 pt-6">
                     <h2 class="text-xl font-bold text-gray-900 mb-3">Detalles</h2>
                     <dl class="space-y-2 text-gray-700">
-                        <div class="flex gap-3"><dt class="w-20 shrink-0 font-bold text-gray-900">Material</dt><dd>Madera MDF de 4 mm, negro mate</dd></div>
+                        <div class="flex gap-3"><dt class="w-20 shrink-0 font-bold text-gray-900">Material</dt><dd>Madera MDF de 4&nbsp;mm o acero de 2&nbsp;mm. Los dos en negro mate</dd></div>
                         <div class="flex gap-3"><dt class="w-20 shrink-0 font-bold text-gray-900">Medida</dt><dd>El largo de la silueta. Si es muy alta o cuadrada, la diagonal</dd></div>
                         <div class="flex gap-3"><dt class="w-20 shrink-0 font-bold text-gray-900">Plazo</dt><dd>La fabricamos y la enviamos en 2–5 días laborables</dd></div>
                         <div class="flex gap-3"><dt class="w-20 shrink-0 font-bold text-gray-900">Envío</dt><dd>Península gratis · Baleares 5&nbsp;€ · Canarias 20&nbsp;€</dd></div>
@@ -399,7 +419,7 @@
             <div>
                 <h2 class="font-titulo font-bold text-[1.6rem] leading-tight sm:text-4xl tracking-tight text-tinta">Qué te llega</h2>
                 <ul class="mt-5 divide-y divide-gray-200 border-y border-gray-200 text-lg text-gray-600">
-                    <li class="py-3.5"><strong class="text-tinta">Tu silueta</strong> en madera MDF negro mate</li>
+                    <li class="py-3.5"><strong class="text-tinta">Tu silueta</strong> en negro mate, de madera MDF o de metal</li>
                     <li class="py-3.5"><strong class="text-tinta">Los soportes</strong> para colgarla como un cuadro</li>
                     <li class="py-3.5"><strong class="text-tinta">Un llavero</strong> de regalo</li>
                     <li class="py-3.5"><strong class="text-tinta">Pegatinas</strong> de la marca</li>
@@ -481,6 +501,15 @@
                 </div>
                 <div class="faq-item">
                     <button type="button" class="faq-toggle w-full py-4 text-left flex items-center justify-between gap-4 font-bold text-gray-900 hover:text-gray-600 transition-colors" aria-expanded="false">
+                        <span>¿Madera MDF o metal?</span>
+                        <span class="faq-icon text-xl font-bold text-gray-500 transition-transform duration-200 shrink-0">+</span>
+                    </button>
+                    <div class="faq-answer hidden pb-4 text-sm sm:text-base text-gray-700 leading-relaxed">
+                        Los dos son negro mate y el diseño es el mismo. El MDF es madera de 4 mm. El metal es acero de 2 mm: es más duro y cuesta 20 € más.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button type="button" class="faq-toggle w-full py-4 text-left flex items-center justify-between gap-4 font-bold text-gray-900 hover:text-gray-600 transition-colors" aria-expanded="false">
                         <span>¿Qué tamaño elijo?</span>
                         <span class="faq-icon text-xl font-bold text-gray-500 transition-transform duration-200 shrink-0">+</span>
                     </button>
@@ -524,7 +553,7 @@
         <div class="max-w-7xl mx-auto px-5 lg:px-8 pt-12 pb-10 grid gap-10 md:grid-cols-12">
             <div class="md:col-span-4">
                 <img loading="lazy" src="imagenes-web/logo_plasma_signs_negro.png" width="478" height="207" alt="PLASMA SIGNS" class="h-10 w-auto">
-                <p class="mt-4 max-w-xs text-gray-600">Siluetas de coche y de moto para la pared. Diseñadas a mano y cortadas con láser en Extremadura.</p>
+                <p class="mt-4 max-w-xs text-gray-600">Siluetas de coches, motos y otros vehículos para la pared. Diseñadas a mano y cortadas con láser en Extremadura.</p>
             </div>
             <ul class="md:col-span-3 space-y-2.5 text-gray-700">
                 <li><a href="https://wa.me/34633936692" target="_blank" class="hover:underline">WhatsApp +34 633 936 692</a></li>
@@ -532,6 +561,7 @@
                 <li><a href="https://instagram.com/plasma_signs" target="_blank" class="hover:underline">Instagram @plasma_signs</a></li>
             </ul>
             <ul class="md:col-span-3 space-y-2.5 text-gray-700">
+                <li><a href="otros-vehiculos.html" class="hover:underline">Bici, camión, tractor y más</a></li>
                 <li><a href="regalos-amantes-coches.html" class="hover:underline">Regalos para amantes de los coches</a></li>
                 <li><a href="regalos-moteros.html" class="hover:underline">Regalos para moteros</a></li>
                 <li><a href="regalo-dia-del-padre.html" class="hover:underline">Regalo para un padre</a></li>
@@ -548,11 +578,13 @@
 
     <!-- Scripts (Carrusel, Tamaños, Cloudinary, Acordeón y Square) -->
     <script>
-        // Lógica de Selección de Precios y Square Links (80 cm seleccionado por defecto)
+        // Material, tamaño, precio y enlaces de Square (por defecto, MDF de 80 cm)
         const sizeBtns = document.querySelectorAll('.size-btn');
         const priceDisplay = document.getElementById('price_display');
-        const btnPriceDisplay = document.getElementById('btn_price_display');
+        const checkoutButton = document.getElementById('checkout_button');
+        const materialBtns = document.querySelectorAll('.material-btn');
         let selectedSize = '80';
+        let selectedMaterial = 'mdf';
 
         // ENLACES DE SQUARE (UN ENLACE POR CADA TAMAÑO)
         const squareLinks = {
@@ -589,17 +621,46 @@
                 }
                 
                 selectedSize = btn.dataset.size;
-                const newPrice = btn.dataset.price + ' €';
-                
-                if (priceDisplay) priceDisplay.textContent = newPrice;
-                if (btnPriceDisplay) btnPriceDisplay.textContent = newPrice;
+                pintarPrecio();
             });
         });
 
-        // Tamaño elegido desde la dirección (?tamano=70, 80 o 90)
-        const tamanoUrl = new URLSearchParams(window.location.search).get('tamano');
-        const btnTamanoUrl = Array.from(sizeBtns).find(b => b.dataset.size === tamanoUrl);
+        // Material: cambia el precio de los tres tamaños (data-price-mdf y data-price-metal)
+        materialBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                selectedMaterial = btn.dataset.material;
+                materialBtns.forEach(b => {
+                    b.className = 'material-btn ' + (b === btn
+                        ? 'border-2 border-tinta bg-yellow-50 text-tinta rounded-md py-3 px-1.5 text-center transition-colors flex flex-col items-center justify-center'
+                        : 'border-2 border-gray-200 bg-white text-gray-900 hover:border-gray-400 rounded-md py-3 px-1.5 text-center transition-colors flex flex-col items-center justify-center');
+                    b.setAttribute('aria-pressed', String(b === btn));
+                });
+                sizeBtns.forEach(b => {
+                    b.dataset.price = selectedMaterial === 'metal' ? b.dataset.priceMetal : b.dataset.priceMdf;
+                    b.querySelector('.size-precio').textContent = b.dataset.price + ' €';
+                });
+                document.getElementById('nota_metal').classList.toggle('hidden', selectedMaterial !== 'metal');
+                pintarPrecio();
+            });
+        });
+
+        // Los enlaces de Square solo cobran siluetas de MDF: para lo demás, el botón lleva a WhatsApp.
+        function enlaceSquare() {
+            return selectedMaterial === 'mdf' ? squareLinks[selectedSize] : '';
+        }
+
+        function pintarPrecio() {
+            const precio = document.querySelector(`.size-btn[data-size="${selectedSize}"]`).dataset.price + ' €';
+            priceDisplay.textContent = precio;
+            checkoutButton.textContent = enlaceSquare() ? 'Pagar ' + precio : 'Terminar el pedido por WhatsApp';
+        }
+
+        // Tamaño y material elegidos desde la dirección (?tamano=70, 80 o 90 y ?material=metal)
+        const paramsUrl = new URLSearchParams(window.location.search);
+        const btnTamanoUrl = Array.from(sizeBtns).find(b => b.dataset.size === paramsUrl.get('tamano'));
         if (btnTamanoUrl) btnTamanoUrl.click();
+        const btnMaterialUrl = Array.from(materialBtns).find(b => b.dataset.material === paramsUrl.get('material'));
+        if (btnMaterialUrl) btnMaterialUrl.click();
 
         // Validación obligatoria de Nombre y Teléfono
         const nombreInputEl = document.getElementById('nombre_cliente');
@@ -679,7 +740,7 @@
             const telLimpio = telVal.replace(/[^a-zA-Z0-9]/g, '');
 
             // Etiquetas (tags) para Cloudinary
-            let tagsList = ['pedido_web', 'tamano_' + tamanoVal, 'whatsapp_autorizado_' + aceptaWhatsappVal];
+            let tagsList = ['pedido_web', 'tamano_' + tamanoVal, 'material_' + selectedMaterial, 'whatsapp_autorizado_' + aceptaWhatsappVal];
             if (nombreVal !== '') {
                 tagsList.push('cliente_' + nombreVal.replace(/[^a-zA-Z0-9_-]/g, '_'));
             }
@@ -693,8 +754,9 @@
                 telefono: telVal.replace(/[|=]/g, ' '),
                 vehiculo: 'moto',
                 tamano: tamanoVal,
+                material: selectedMaterial,
                 autoriza_whatsapp: aceptaWhatsappVal === 'si' ? 'Si' : 'No',
-                referencia: (nombreLimpio + '__moto__' + tamanoVal + (telLimpio ? '__' + telLimpio : '')).slice(0, 200)
+                referencia: (nombreLimpio + '__moto__' + tamanoVal + '__' + selectedMaterial + (telLimpio ? '__' + telLimpio : '')).slice(0, 200)
             };
 
             myWidget.update({
@@ -762,6 +824,7 @@
                     nombre: nombreInput || 'Cliente',
                     vehiculo: 'moto',
                     tamano: selectedSize + ' cm',
+                    material: selectedMaterial,
                     fotoPendiente: esFotoPendiente && fotoIdParaPedido === '',
                     refId: finalRefId,
                     fecha: new Date().toISOString()
@@ -770,7 +833,14 @@
             return { refId: finalRefId, nombre: nombreInput };
         }
 
-        document.getElementById("checkout_button").addEventListener("click", () => {
+        // Pedido por WhatsApp, para cuando no se puede pagar en la web y no hay enlace de Square
+        function mensajePedido() {
+            const material = selectedMaterial === 'metal' ? 'metal' : 'madera MDF';
+            const foto = fotoUrl ? ' Mi foto: ' + fotoUrl : ' La foto os la mando por aquí.';
+            return `Hola, soy ${nombreInputEl.value.trim()}. Quiero una silueta de moto de ${selectedSize} cm en ${material} (${priceDisplay.textContent}).${foto}`;
+        }
+
+        checkoutButton.addEventListener("click", () => {
             if (!validarDatosCliente()) return;
 
             const checkbox = document.getElementById('acepto_condiciones');
@@ -785,8 +855,12 @@
 
             const esFotoPendiente = fotoPendienteCheck && fotoPendienteCheck.checked;
             if (fotoIdParaPedido !== '' || esFotoPendiente) {
+                if (!enlaceSquare()) {
+                    window.location.href = 'https://wa.me/34633936692?text=' + encodeURIComponent(mensajePedido());
+                    return;
+                }
                 guardarPedidoLocal();
-                window.location.href = squareLinks[selectedSize];
+                window.location.href = enlaceSquare();
             }
         }, false);
 
@@ -802,6 +876,6 @@
             });
         });
     </script>
-    <script src="pago.js" data-vehiculo="moto"></script>
+    <script src="pago.js?v=2" data-vehiculo="moto"></script>
 </body>
 </html>

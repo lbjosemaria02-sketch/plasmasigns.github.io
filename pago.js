@@ -1,7 +1,8 @@
 // Pago con tarjeta, Apple Pay y Google Pay dentro de la página del pedido.
 // Usa el SDK oficial de Square (los datos de la tarjeta van directos a Square)
 // y un servidor propio que crea el pedido y lo cobra.
-// Si algo no carga, la página se queda con el botón de siempre, que lleva a Square.
+// Si algo no carga, la página se queda con el botón de siempre: lleva a Square si la
+// silueta es de coche o moto en MDF, y a WhatsApp si no hay enlace de Square para ella.
 (function () {
     const CONFIG = {
         activo: true,       // true = se paga dentro de la página. Con false, el botón de siempre.
@@ -11,6 +12,7 @@
     };
     const SDK = 'https://web.squarecdn.com/v1/square.js';
     const VEHICULO = document.currentScript.dataset.vehiculo;
+    const NOMBRE_VEHICULO = VEHICULO === 'otro' ? 'vehículo' : VEHICULO;
     if (!CONFIG.servidor || !CONFIG.appId || !CONFIG.activo) return;
 
     const PROVINCIAS = ['', 'Álava', 'Albacete', 'Alicante', 'Almería', 'Ávila', 'Badajoz', 'Baleares', 'Barcelona', 'Burgos', 'Cáceres', 'Cádiz', 'Castellón', 'Ciudad Real', 'Córdoba', 'A Coruña', 'Cuenca', 'Girona', 'Granada', 'Guadalajara', 'Gipuzkoa', 'Huelva', 'Huesca', 'Jaén', 'León', 'Lleida', 'La Rioja', 'Lugo', 'Madrid', 'Málaga', 'Murcia', 'Navarra', 'Ourense', 'Asturias', 'Palencia', 'Las Palmas', 'Pontevedra', 'Salamanca', 'Santa Cruz de Tenerife', 'Cantabria', 'Segovia', 'Sevilla', 'Soria', 'Tarragona', 'Teruel', 'Toledo', 'Valencia', 'Valladolid', 'Bizkaia', 'Zamora', 'Zaragoza'];
@@ -23,7 +25,7 @@
     const $ = (id) => document.getElementById(id);
     const paso4 = $('success_message');
     const botonAntiguo = $('checkout_button');
-    if (!paso4 || !botonAntiguo || !$('zona_envio') || !$('zona_pago')) return;
+    if (!paso4 || !botonAntiguo || !$('zona_envio') || !$('zona_pago') || !document.querySelector('.material-btn')) return;
 
     $('zona_envio').innerHTML = `
         <div class="text-left mb-4">
@@ -75,7 +77,7 @@
             <button type="button" id="boton_pagar" class="w-full py-4 bg-yellow-400 hover:bg-yellow-300 text-tinta text-lg font-bold rounded-md transition-colors">Pagar <span id="boton_pagar_total"></span></button>
         </div>
         <p id="aviso_pago" role="alert" class="hidden mt-3 rounded border border-red-200 bg-red-50 p-3 text-left text-sm font-semibold text-red-700"></p>
-        <p id="otra_forma" class="hidden mt-3 text-sm text-gray-700">También puedes <button type="button" id="ir_a_square" class="font-bold underline">pagar en la página de Square</button>.</p>`;
+        <p id="otra_forma" class="hidden mt-3 text-sm text-gray-700">También puedes <button type="button" id="ir_a_square" class="font-bold underline"></button>.</p>`;
 
     const correo = $('correo_cliente');
     const direccion = $('direccion_cliente');
@@ -87,7 +89,7 @@
     let reintento = false;     // Ya ha llegado al servidor algún intento de cobro
     let ocupado = false;
     let cobrando = false;      // El código de pago ya se ha mandado al servidor
-    let abandonado = false;    // Ha preferido pagar en la página de Square
+    let abandonado = false;    // Ha preferido el botón de siempre
     let iniciado = false;
     let solicitudRapida = null;
 
@@ -118,7 +120,8 @@
     function pintarResumen() {
         const i = importes();
         const z = zona();
-        $('resumen_producto').textContent = `Silueta de ${VEHICULO}, ${selectedSize} cm`;
+        $('resumen_producto').textContent = `Silueta de ${NOMBRE_VEHICULO} en ${selectedMaterial === 'metal' ? 'metal' : 'MDF'}, ${selectedSize} cm`;
+        $('ir_a_square').textContent = enlaceSquare() ? 'pagar en la página de Square' : 'terminar el pedido por WhatsApp';
         $('resumen_precio').textContent = euros(i.silueta);
         $('resumen_zona').textContent = z.texto || 'Envío';
         $('resumen_envio').textContent = z.error ? '' : (i.envio ? euros(i.envio) : 'Gratis');
@@ -213,12 +216,12 @@
         if (!si) pintarResumen();
     }
 
-    // Vuelve al botón de siempre, que lleva a la página de pago de Square.
-    function usarPaginaDeSquare() {
+    // Vuelve al botón de siempre, que lleva a Square o a WhatsApp.
+    function usarBotonAntiguo() {
         $('zona_envio').classList.add('hidden');
         $('zona_pago').classList.add('hidden');
         $('nota_zonas').classList.remove('hidden');
-        $('titulo_paso4').textContent = '4. Paga';
+        $('titulo_paso4').textContent = '4. Termina el pedido';
         botonAntiguo.classList.remove('hidden');
     }
 
@@ -243,6 +246,7 @@
     function borrador() {
         return {
             vehiculo: VEHICULO,
+            material: selectedMaterial,
             tamano: selectedSize,
             nombre: nombreInputEl.value,
             telefono: telInputEl.value,
@@ -261,8 +265,10 @@
         let d = null;
         try { d = JSON.parse(sessionStorage.getItem(BORRADOR)); } catch (e) {}
         if (!d || d.vehiculo !== VEHICULO) return false;
-        const tamano = document.querySelector(`.size-btn[data-size="${d.tamano}"]`);
-        if (tamano) tamano.click();
+        [`.material-btn[data-material="${d.material}"]`, `.size-btn[data-size="${d.tamano}"]`].forEach((s) => {
+            const boton = document.querySelector(s);
+            if (boton) boton.click();
+        });
         nombreInputEl.value = d.nombre;
         telInputEl.value = d.telefono;
         $('acepto_whatsapp').checked = d.whatsapp;
@@ -393,6 +399,7 @@
             reintento,
             total,
             vehiculo: VEHICULO,
+            material: selectedMaterial,
             tamano: selectedSize,
             nombre,
             telefono: telInputEl.value,
@@ -491,7 +498,7 @@
             $('pago_listo').removeAttribute('style');
             prepararPagosRapidos(pagos);
         } catch (e) {
-            usarPaginaDeSquare();
+            usarBotonAntiguo();
         }
     }
 
@@ -557,12 +564,12 @@
         campo.addEventListener('blur', () => { if (campo.value.trim()) comprobar[nombre](); });
         campo.addEventListener('input', () => campo.classList.contains('border-red-500') && comprobar[nombre]());
     });
-    document.querySelectorAll('.size-btn').forEach((b) => b.addEventListener('click', pintarResumen));
+    document.querySelectorAll('.size-btn, .material-btn').forEach((b) => b.addEventListener('click', pintarResumen));
     $('ir_a_square').addEventListener('click', () => {
         if (cobrando) return;
         abandonado = true;
         anotarPaso('');
-        usarPaginaDeSquare();
+        usarBotonAntiguo();
     });
 
     $('titulo_paso4').textContent = '4. Envío y pago';
